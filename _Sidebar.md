@@ -1,6 +1,6 @@
-### [Icestudio-Digital Home](https://github.com/Obijuan/Icestudio-Digital/wiki)  
+### [Icestudio-Digital: HOME](https://github.com/Obijuan/Icestudio-Digital/wiki)  
 
-### [Icetudio](https://github.com/FPGAwars/icestudio/wiki)  
+### [ICESTUDIO](https://github.com/FPGAwars/icestudio/wiki)  
 
 ---
 
