@@ -36,7 +36,7 @@ En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa
 
 🚧 TODO 🚧  
 
-* Icestudio
+* [Icestudio](https://github.com/FPGAwars/icestudio/wiki)  
 * Alhambra-II
 * AP-LED8
 * Colección iceK
