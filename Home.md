@@ -9,3 +9,4 @@ Explora los **circuitos digitales**, desde sus principios más fundamentales, ut
 
 
 * [Proyecto Russell](https://github.com/Obijuan/Russell/wiki): Cimientos de los circuitos digitales  
+* Enlaces y documentación incrementales...
