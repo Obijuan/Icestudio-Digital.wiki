@@ -8,6 +8,6 @@
 
 # Descripción
 
-El circuito *ax-bit* introduce el primero de los **elementos primitivos** para crear **circuitos digitales**: El bit constante a 1. Este componentes se encuentra en 
+El circuito *ax-bit* introduce el primero de los **elementos primitivos** para crear **circuitos digitales**: El bit constante a 1. Este componentes se encuentra en la colección [iceK](https://github.com/FPGAwars/iceK/wiki), por eso lo denotamos como **icek.bit1**
 
 🚧 TODO 🚧  
