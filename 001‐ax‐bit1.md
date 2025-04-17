@@ -29,5 +29,12 @@ En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa
 * AP-LED8
 * Colección iceK
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 🚧 TODO 🚧  
