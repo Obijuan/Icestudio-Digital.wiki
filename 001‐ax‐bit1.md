@@ -10,7 +10,7 @@
 
 El circuito **ax-bit1** es nuestro **primer circuito**, cuya misión es sacar un valor constante `1` por el **pin de salida** `D0` de la tarjeta Alhambra-II. Este circuito es el **hola mundo** de la electrónica, y como tal se usa para **comprobar** que nuestro **entorno de desarrollo** lo tenemos operativo: somos capaces de **sintetizar** el circuito y cargarlo en la **FPGA**
 
-
+En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa periférica **AP-LED8** que conecta 8 LEDs en los pines de salida desde el D0 hasta el D7, siendo el D0 el de menor peso (LED situado más a la derecha). Se usa esta placa ver los resultados con mayor claridad (los leds son más grandes y están en posición horizontal)  
 
 # Conceptos introducidos en este circuito:
 
