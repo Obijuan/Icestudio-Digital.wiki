@@ -8,3 +8,4 @@ Explora los **circuitos digitales**, desde sus principios más fundamentales, ut
 🚧 TODO 🚧  
 
 
+* [Proyecto Russell](https://github.com/Obijuan/Russell/wiki): Cimientos de los circuitos digitales  
