@@ -22,4 +22,12 @@ En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa
 * **Tarjeta AP-LED8**
 * Encendido de un LED
 
+# Enlaces
+
+* Icestudio
+* Alhambra-II
+* AP-LED8
+* Colección iceK
+
+
 🚧 TODO 🚧  
