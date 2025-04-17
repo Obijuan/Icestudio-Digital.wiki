@@ -8,4 +8,6 @@
 
 # Descripción
 
+El circuito *ax-bit* introduce el primero de los **elementos primitivos** para crear **circuitos digitales**: El bit constante a 1. Este componentes se encuentra en 
+
 🚧 TODO 🚧  
