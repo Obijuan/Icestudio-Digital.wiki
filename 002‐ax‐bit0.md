@@ -5,3 +5,4 @@
 
 🚧 TODO 🚧
 
+* Sacar foto a la Alhambra-II, con circuito ax-bit0 cargado
