@@ -13,7 +13,7 @@ El circuito **ax-bit1** es nuestro **primer circuito**, cuya misión es sacar un
 
 El resultado es que se **enciende un LED**, de manera indefinida, hasta que se quite la alimentación del circuito
 
-En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA), se utiliza la placa periférica [AP-LED8](https://github.com/FPGAwars/AP-LED8-THT) que conecta 8 LEDs en los pines de salida desde el D0 hasta el D7, siendo el D0 el de menor peso (LED situado más a la derecha). Se usa esta placa ver los resultados con mayor claridad (los leds son más grandes y están en posición horizontal)  
+En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA), se utiliza la placa periférica [AP-LED8](https://github.com/FPGAwars/AP-LED8-THT) que conecta 8 LEDs en los pines de salida desde el **D0** hasta el **D7**, siendo el D0 el de menor peso (LED situado más a la derecha). Se usa esta placa ver los resultados con mayor claridad (los leds son más grandes y están en posición horizontal)  
 
 🚧 TODO 🚧  
 
