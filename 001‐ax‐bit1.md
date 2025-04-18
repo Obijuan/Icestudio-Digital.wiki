@@ -31,13 +31,12 @@ En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa
 
 # Enlaces
 
-🚧 TODO 🚧  
-
 * [Icestudio](https://github.com/FPGAwars/icestudio/wiki)  
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
 * [Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II). Puesta en marcha
 * [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA): Repositorio en Github  
-* AP-LED8
-* Colección iceK
+* [Placa AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT): Github. Placa periférica con 8 LEDs, para la Alhambra-II
+* [Cuaderno Técnico de FPGAs Libre Número 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
 
 # Autor
 
