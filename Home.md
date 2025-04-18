@@ -10,5 +10,12 @@ Listado de circuitos para Icestudio, comenzando desde los **principios fundament
 
 Explora los **circuitos digitales**, desde sus principios más fundamentales, utilizando **FPGAs Libres** y [Icestudio](https://github.com/FPGAwars/icestudio/wiki)  
 
-🚧 TODO 🚧  
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
