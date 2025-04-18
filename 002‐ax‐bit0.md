@@ -5,4 +5,30 @@
 
 🚧 TODO 🚧
 
+# Descargas
+
+🚧 TODO 🚧
+
+* **Circuito Icestudio**: [ax-bit1.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/002-ax-bit0/ax-bit0.ice)  
+* **Ficha circuito**: ([SVG]()) ([PDF]()) ([PNG]())  
+
+# Descripción
+
+🚧 TODO 🚧
+
+# Enlaces
+
+🚧 TODO 🚧
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+🚧 TODO 🚧
+
 * Sacar foto a la Alhambra-II, con circuito ax-bit0 cargado
