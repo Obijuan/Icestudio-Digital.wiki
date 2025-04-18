@@ -1,4 +1,4 @@
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/000%E2%80%90Ini) | 🔵  |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/000%E2%80%90Ini) | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)  |
 |----|----|
 
 # Ficha
