@@ -5,7 +5,7 @@
 # Descargas
 
 * **Circuito Icestudio**: [ax-bit1.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/001-ax-bit1/ax-bit1.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/001-ax-bit1/ax-bit-1.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.png))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/001-ax-bit1/ax-bit-1.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.png?raw=true))  
 
 # Descripción
 
