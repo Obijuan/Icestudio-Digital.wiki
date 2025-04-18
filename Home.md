@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/logo-icestudio-digital.svg)  
+
 # ICESTUDIO-DIGITAL
 
 Colección de circuitos para Icestudio, comenzando desde los **principios fundamentales**
