@@ -31,7 +31,7 @@ En vez de usar los **LEDs nativos** de la placa Alhambra-II, se utiliza la placa
 
 # Enlaces
 
-* [Icestudio](https://github.com/FPGAwars/icestudio/wiki)  
+* [Icestudio](https://github.com/FPGAwars/icestudio/wiki): Herramienta de diseño digital para FPGAs
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
 * [Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II). Puesta en marcha
 * [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA): Repositorio en Github  
