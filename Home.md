@@ -4,4 +4,5 @@ Colección de circuitos para Icestudio, comenzando desde los **principios fundam
 
 Explora los **circuitos digitales**, desde sus principios más fundamentales, utilizando **FPGAs Libres** y [Icestudio](https://github.com/FPGAwars/icestudio/wiki)  
 
+🚧 TODO 🚧  
 
