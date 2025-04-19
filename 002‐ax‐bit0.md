@@ -10,7 +10,7 @@
 🚧 TODO 🚧
 
 * **Circuito Icestudio**: [ax-bit0.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/002-ax-bit0/ax-bit0.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.svg)) ([PDF]()) ([PNG]())  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.png?raw=true))  
 
 # Descripción
 
