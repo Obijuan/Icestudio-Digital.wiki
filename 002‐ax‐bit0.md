@@ -29,7 +29,8 @@ El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (ha
 |  LC      |  2       |  7680  | Celdas lógicas |
 |  IO      |  1       |  256   | Bloques de E/S |
 
-Este circuito debería ocupar lo mismo que el **ax-bit1**, pero no es así. Ocupa 2 celdas lógicas. Hay que consultar el manual para entender mejor los detalles
+> [!WARNING]
+> Este circuito debería ocupar lo mismo que el **ax-bit1**, pero no es así. Ocupa 2 celdas lógicas. Hay que consultar el manual para entender mejor los detalles
 
 # Conceptos nuevos
 
