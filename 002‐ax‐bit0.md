@@ -36,7 +36,7 @@ El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (ha
 
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
-* **Bit constante a 0**. En un **elemento primitivo**. Está localizado en la colección [iceK](https://github.com/FPGAwars/iceK/wiki), por eso lo denotamos como **icek.bit0**. El bit `0` es igual a **apagado**, **off**, **desactivas**... cuando trabajamos en lógica positivoa
+* **Bit constante a 0**. En un **elemento primitivo**. Está localizado en la colección [iceK](https://github.com/FPGAwars/iceK/wiki), por eso lo denotamos como **icek.bit0**. El bit `0` es igual a **apagado**, **off**, **desactivado**... cuando trabajamos en lógica positiva
 
 # Enlaces
 
