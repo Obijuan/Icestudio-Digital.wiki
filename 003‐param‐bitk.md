@@ -1,2 +1,48 @@
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0) | 🔵  |
+|----|----|
+
+# Ficha
+
 🚧 TODO 🚧  
+
+![]()  
+
+# Descargas
+
+* **Circuito Icestudio**: []()  
+* **Ficha circuito**: ([SVG]()) ([PDF]()) ([PNG]())  
+
+# Descripción
+
+
+# Cronograma
+
+
+# Recursos
+
+| Recurso  | Candidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  1       |  256   | Bloques de E/S |
+
+
+# Conceptos nuevos
+
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
+
+
 
