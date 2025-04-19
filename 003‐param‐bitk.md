@@ -14,6 +14,9 @@
 
 # Descripción
 
+🚧 TODO 🚧  
+* Probar el QR
+
 
 # Cronograma
 
