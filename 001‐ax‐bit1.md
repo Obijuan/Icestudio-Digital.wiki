@@ -22,6 +22,15 @@ En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com
 
 Para representar la **evolución de las salidas** del circuito con **el tiempo** utilizamos una representación gráfica que llamamos [cronograma](https://es.wikipedia.org/wiki/Diagrama_de_tiempos). En este primer cicuito de ejemplo vemos que el pin de salida **D0** permanece al valor constante 1 durante todo el tiempo (hasta el infinito). Por eso la señal D0 es **plana**. NO HAY VARIACIONES
 
+# Recursos
+
+| Recurso  | Candidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  1       |  256   | Bloques de E/S |
+
+La tarjeta Alhambra-II tiene la FPGA ICE40HX8K de Lattice que tiene un total de 7680 céldas lógicas (LC), 256 bloques de E/S (IO) y 32 bloques de RAM
+
 # Resumen de conceptos
 
 Este es el primer circuito. Se introducen los siguientes **conceptos**, que serán utilizados en los circuitos sucesivos
