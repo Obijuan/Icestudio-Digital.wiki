@@ -3,11 +3,11 @@
 
 # Ficha
 
-🚧 TODO 🚧  
-
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.svg)  
 
 # Descargas
+
+🚧 TODO 🚧  
 
 * **Circuito Icestudio**: []()  
 * **Ficha circuito**: ([SVG]()) ([PDF]()) ([PNG]())  
