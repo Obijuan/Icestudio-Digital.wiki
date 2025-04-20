@@ -48,6 +48,10 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 # Créditos
 
+* [Metamath](https://us.metamath.org/). ICESTUDIO-DIGITAL está fuertemente inspirando en el proyecto Metamath. Por eso es logo también está inpirado en el de Metamath  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/04-Intro-logos.svg)  
+
 🚧 TODO 🚧  
 
 # Enlaces
