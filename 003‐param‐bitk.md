@@ -16,7 +16,7 @@
 
 🚧 TODO 🚧  
 * Probar el QR
-
+* Documentar el "cable virtual vertical" para asignar valores al parámetro
 
 # Cronograma
 
