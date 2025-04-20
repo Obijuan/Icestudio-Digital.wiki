@@ -65,6 +65,8 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 * [Icestudio](https://github.com/FPGAwars/icestudio/wiki). Herramienta de diseño digital para FPGAs Libres  
 * [Mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki). Página de la asignatura de Mecatrónica que se imparte en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software) en la [EIF-URJC](https://www.urjc.es/eif)  
+* [Freecad-Mechanical](https://github.com/Obijuan/Freecad-Mechanical/wiki). Ejercicios del libro "Autocad Mechanical" utilizando **FreeCAD 1.0**  
+
 
 🚧 TODO 🚧  
 
