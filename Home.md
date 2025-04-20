@@ -2,7 +2,7 @@
 |----|----|
 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/logo-icestudio-digital.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Home/logo-icestudio-digital.svg)  
 
 # ICESTUDIO-DIGITAL
 
