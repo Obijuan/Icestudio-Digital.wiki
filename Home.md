@@ -43,7 +43,7 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/03-Intro-Metamath.png)  
 
-¿No sería increible tener algo parecido con Electrónica digital? Empezar por los **elementos primitivos** y construir **circuitos reales** que se sintetizan en una FPGA. Son circuitos que podemos replicar y verificar fácilmente. Ir conociendo cómo van apareciendo conceptos nuevos según aumentamos la complejidad de los circuitos...
+¿No sería increible tener algo parecido con Electrónica digital? Empezar por los **elementos primitivos** y construir **circuitos reales** que se sintetizan en una **FPGA Libre**. Son circuitos que podemos replicar y verificar fácilmente. Ir conociendo cómo van apareciendo conceptos nuevos según aumentamos la complejidad de los circuitos...
 
 **ICESTUDIO-DIGITAL** es una mezcla de ambos mundos: el de ingeniería mecánica y el de las matemáticas, pero aplicado a la Electrónica digital. Partir de los circuitos fundamentales (axiomas) presentados en forma de láminas o fichas visuales para que los estudiantes los entiendas, los repliquen en Icestudio (Nuestra herramienta CAD) y los prueben en una FPGA Libre real
 
