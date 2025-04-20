@@ -28,6 +28,12 @@ Para aprender dibujo técnico se emplean láminas ya terminadas que representan 
 
 Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a partir de unos conceptos iniciales muy básicos, se construyen los teoremas de la matemática. Todo empieza a partir de unos pocos axiomas de la lógica. En el proyecto [Metamath](https://us.metamath.org/) han creado una herramienta para verificar teoremas. Y están reconstruyendo las matemáticas desde 0, desde sus principios más fundamentales, enunciando los teoremas y verificándolos con su herramientas. Todo empieza incluso antes de los axiomas, con las primeras definiciones. Su viaje empieza en este enlace: [Primera definición: fórmula bien formada](https://us.metamath.org/mpeuni/wn.html)  
 
+(Dibujo metamath)  
+
+¿No sería increible tener algo parecido con Electrónica digital? Empezar por los elementos primitivos y construir circuitos reales que se sintetizan en una FPGA. Son circuitos que podemos replicar y verificar fácilmente. Ir conociendo cómo van apareciendo conceptos nuevos según aumentamos la complejidad de los circuitos...
+
+**ICESTUDIO-DIGITAL** es una mezcla de ambos mundos: el de ingeniería mecánica y el de las matemáticas, pero aplicado a la Electrónica digital. Partir de los circuitos fundamentales (axiomas) presentados en forma de láminas o fichas visuales para que los estudiantes los entiendas, los repliquen en Icestudio (Nuestra herramienta CAD) y los prueben en una FPGA Libre real
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
