@@ -16,7 +16,7 @@ Listado de circuitos para [Icestudio](https://github.com/FPGAwars/icestudio/wiki
 
 # Organización 
 
-Este proyecto está organizado en **circuitos**. Cada circuito tiene un **nombre** y un **número**. Hay una página de la wiki por cada circuito. Cada circuito tiene una **Lámina** o **Ficha** con un resumen de la información más relevante: Dibujo del circuito, cronograma, pruebas... En la wiki cada circuito se explican más detalles del circuito y se encuentra información que relaciona cada circuito con **sus dependencias**
+Este proyecto está organizado en **circuitos**. Cada circuito tiene un **nombre** y un **número**. Hay una página de la wiki por cada circuito. Cada circuito tiene una **Lámina** o **Ficha** con un resumen de la información más relevante: Dibujo del circuito, cronograma, pruebas... En la wiki de cada circuito se explican más detalles del circuito y se encuentra información que relaciona cada circuito con **sus dependencias**
 
 En todas las láminas hay un **código QR** que apunta a su página en la wiki
 
