@@ -20,8 +20,11 @@
 
 # Cronograma
 
+🚧 TODO 🚧  
 
 # Recursos
+
+🚧 TODO 🚧  
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -31,6 +34,14 @@
 
 # Conceptos nuevos
 
+🚧 TODO 🚧  
+
+* Parámetro del circuito
+  * Nombre del parámetro
+  * Valor del parámetro
+* bloque icek.generic
+* Bloque basic.constante
+* "Cable virtual" de asignación
 
 # Enlaces
 
