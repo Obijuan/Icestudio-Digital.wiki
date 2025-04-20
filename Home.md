@@ -8,6 +8,7 @@
 * [Organización](#organizaci%C3%B3n)  
 * [Motivación](#motivaci%C3%B3n)  
 * [Créditos](#cr%C3%A9ditos)  
+* [Enlaces](#enlaces)  
 
 # ICESTUDIO-DIGITAL
 
