@@ -18,6 +18,12 @@ Listado de circuitos para [Icestudio](https://github.com/FPGAwars/icestudio/wiki
 
 # Organización 
 
+Este proyecto está organizado en **circuitos**. Cada circuito tiene un **nombre** y un **número**. Hay una página de la wiki por cada circuito. Cada circuito tiene una **Lámina** o **Ficha** con un resumen de la información más relevante: Dibujo del circuito, cronograma, pruebas... En la wiki cada circuito se explican más detalles del circuito y se encuentra información que relaciona cada circuito con **sus dependencias**
+
+Cada circuito introduce **conceptos nuevos**, y utiliza conceptos definidos en circuitos previos. A estos circuitos los denominamos **dependencias**. Esto nos permite estudiar la evolución de los conceptos, y seguir las pista a conceptos complicados para entender sus **fundamentos**
+
+Los circuitos al tener un número están ordenados **linealmente**. Esto nos permite listarlos y recorrerlos linealmente hacia adelante y hacia atrás aprendiendo conceptos nuevos o revisando conceptos anteriores. En la ordenación usada se garantiza que los circuitos con números mayores siempre dependerán de los conceptos introducidos en circuitos de menor número, pero NUNCA al revés. Si estamos analizando el circuito N, está garantizado que los conceptos de los que dependen estarán definidos en circuitos con número menor a N
+
 🚧 TODO 🚧  
 
 # Motivación
