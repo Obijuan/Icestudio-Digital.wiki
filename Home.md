@@ -4,7 +4,8 @@
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/06-Encabezado.svg)  
 
 # Contenido
-* [ICESTUDIO-DIGITAL]()  
+* [ICESTUDIO-DIGITAL](https://github.com/Obijuan/Icestudio-Digital/wiki#icestudio-digital)  
+* [Organización]()  
 
 # ICESTUDIO-DIGITAL
 
