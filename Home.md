@@ -36,6 +36,8 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 # Enlaces
 
+🚧 TODO 🚧  
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
