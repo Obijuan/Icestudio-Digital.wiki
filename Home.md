@@ -7,6 +7,7 @@
 * [ICESTUDIO-DIGITAL](https://github.com/Obijuan/Icestudio-Digital/wiki#icestudio-digital)  
 * [Organización](#organizaci%C3%B3n)  
 * [Motivación](#motivaci%C3%B3n)  
+* [Créditos](#cr%C3%A9ditos)  
 
 # ICESTUDIO-DIGITAL
 
