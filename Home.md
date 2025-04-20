@@ -20,7 +20,7 @@ Listado de circuitos para [Icestudio](https://github.com/FPGAwars/icestudio/wiki
 
 Para aprender **dibujo técnico** orientado a **Mecánica** se emplean **láminas** ya terminadas que representan **piezas**. Los estudiantes las estudian para ver cómo debe quedar el resultado final. Y las **replican** usando **herramientas CAD** para aprender su manejo. Por ejemplo, estas son las láminas que he migrado a **FreeCAD** para los estudiantes de [Mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki) en la Escuela de Ingeniería de Fuenlabrada de la URJC: [FreeCAD Mechanical](https://github.com/Obijuan/Freecad-Mechanical/wiki)  
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/01-Intro-Mechanical.png)  
 
 ¿Por qué no hacer algo similar con la **Electrónica Digital**? Ese es el objetivo de ICESTUDIO-DIGITAL
 
