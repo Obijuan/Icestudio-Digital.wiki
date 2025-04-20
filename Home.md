@@ -63,7 +63,7 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 # Enlaces
 
-* [Icestudio](https://github.com/FPGAwars/icestudio/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio/wiki). Herramienta de diseño digital para FPGAs Libres  
 
 🚧 TODO 🚧  
 
