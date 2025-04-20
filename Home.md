@@ -22,7 +22,7 @@ Para aprender **dibujo técnico** orientado a **Mecánica** se emplean **lámina
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/01-Intro-Mechanical.png)  
 
-¿Por qué no hacer algo similar con la **Electrónica Digital**? Ese es el objetivo de ICESTUDIO-DIGITAL
+¿Por qué no hacer algo similar con la **Electrónica Digital**? Ese es el objetivo de ICESTUDIO-DIGITAL. En las láminas se incluye, además del circuito, información adicional sobre el funcionamiento y las pruebas
 
 (Dibujo)  
 
