@@ -67,7 +67,7 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 * [Mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki). Página de la asignatura de Mecatrónica que se imparte en el grado de [Robótica Software](https://www.urjc.es/estudios/grado/3099-ingenieria-de-robotica-software) en la [EIF-URJC](https://www.urjc.es/eif)  
 * [Freecad-Mechanical](https://github.com/Obijuan/Freecad-Mechanical/wiki). Ejercicios del libro "Autocad Mechanical" utilizando **FreeCAD 1.0**  
 * [Proyecto Metamath](https://us.metamath.org/). Construcción de las matemáticas desde cero, empezando por sus principios más fundamentales
-* [Metamath. Primera definición. Not](https://us.metamath.org/mpeuni/wn.html)  
+* [Metamath. Primera definición. Not](https://us.metamath.org/mpeuni/wn.html). Comienza el viaje por los fundamentos de las matemáticas desde lo más básico: la definición del operador lógico ¬ (not)  
 
 # Autor
 
