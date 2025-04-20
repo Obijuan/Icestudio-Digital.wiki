@@ -1,5 +1,5 @@
-| 🔵 | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/000%E2%80%90Ini)   |
-|----|----|
+| 🔵 | Navega por los circuitos   |[Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/000%E2%80%90Ini)   |
+|----|----|----------|
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/06-Encabezado.svg)  
 
