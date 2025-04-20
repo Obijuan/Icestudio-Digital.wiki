@@ -34,6 +34,8 @@ Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a p
 
 **ICESTUDIO-DIGITAL** es una mezcla de ambos mundos: el de ingeniería mecánica y el de las matemáticas, pero aplicado a la Electrónica digital. Partir de los circuitos fundamentales (axiomas) presentados en forma de láminas o fichas visuales para que los estudiantes los entiendas, los repliquen en Icestudio (Nuestra herramienta CAD) y los prueben en una FPGA Libre real
 
+# Enlaces
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
