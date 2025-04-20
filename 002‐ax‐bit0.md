@@ -12,7 +12,7 @@
 
 # Descripción
 
-El circuito **ax-bit0** saca un valor constante `0` por el **pin de salida** `D0`. El resultado es que se **Apaga un LED**, de manera indefinida. La misión del circuito es presentar el elmento **bit 0**. La prueba en circuito real no tiene mucho sentido porque antes de cargar el circuito los LEDs están ya apagados, por lo que no se notará nada al cargarlo
+El circuito **ax-bit0** saca un valor constante `0` por el **pin de salida** `D0`. El resultado es que se **Apaga un LED**, de manera indefinida. La misión del circuito es presentar el elemento primitivo **bit 0**. La prueba en circuito real no tiene mucho sentido porque antes de cargar el circuito los LEDs están ya apagados, por lo que no se notará nada al cargarlo
 
 En realidad los pines de la FPGA que no se usan están en alta-impedancia porque lo que los LEDs de la placa AP-LED8 conectados a los piens D1-D7 lucirán tímidamente, salvo el conectado a D0 que está apagado del todo
 
