@@ -5,7 +5,7 @@
 
 # Contenido
 * [ICESTUDIO-DIGITAL](https://github.com/Obijuan/Icestudio-Digital/wiki#icestudio-digital)  
-* [Organización]()  
+* [Organización](#organizaci%C3%B3n)  
 
 # ICESTUDIO-DIGITAL
 
