@@ -28,7 +28,7 @@ Para aprender **dibujo técnico** orientado a **Mecánica** se emplean **lámina
 
 ¿Por qué no hacer algo similar con la **Electrónica Digital**? Ese es el objetivo de ICESTUDIO-DIGITAL. En las láminas se incluye, además del circuito, información adicional sobre el funcionamiento y las pruebas
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/02-Intro-Icestudio-digital.png)  
 
 Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a partir de unos conceptos iniciales muy básicos, se construyen los teoremas de la matemática. Todo empieza a partir de unos pocos axiomas de la lógica. En el proyecto [Metamath](https://us.metamath.org/) han creado una herramienta para verificar teoremas. Y están reconstruyendo las matemáticas desde 0, desde sus principios más fundamentales, enunciando los teoremas y verificándolos con su herramientas. Todo empieza incluso antes de los axiomas, con las primeras definiciones. Su viaje empieza en este enlace: [Primera definición: fórmula bien formada](https://us.metamath.org/mpeuni/wn.html)  
 
