@@ -20,7 +20,13 @@ Listado de circuitos para [Icestudio](https://github.com/FPGAwars/icestudio/wiki
 
 Para aprender dibujo técnico se emplean láminas ya terminadas que representan piezas mecánicas. Los estudiantes las estudian para ver cómo debe quedar el resultado final. Y las **replican** usando **herramientas CAD** para aprender su manejo. Por ejemplo, estas son las láminas que he migrado a **FreeCAD** para los estudiantes de [Mecatrónica](https://github.com/myTeachingURJC/Mecatronica/wiki) en la Escuela de Ingeniería de Fuenlabrada de la URJC: [FreeCAD Mechanical](https://github.com/Obijuan/Freecad-Mechanical/wiki)  
 
+(Dibujo)  
+
 ¿Por qué no hacer algo similar con la **Electrónica Digital**? Ese es el objetivo de ICESTUDIO-DIGITAL
+
+(Dibujo)  
+
+Los fundamentos de las matemáticas me apasionan. Me encanta entender cómo, a partir de unos conceptos iniciales muy básicos, se construyen los teoremas de la matemática. Todo empieza a partir de unos pocos axiomas de la lógica. En el proyecto [Metamath](https://us.metamath.org/) han creado una herramienta para verificar teoremas. Y están reconstruyendo las matemáticas desde 0, desde sus principios más fundamentales, enunciando los teoremas y verificándolos con su herramientas. Todo empieza incluso antes de los axiomas, con las primeras definiciones. Su viaje empieza en este enlace: [Primera definición: fórmula bien formada](https://us.metamath.org/mpeuni/wn.html)  
 
 # Autor
 
