@@ -54,8 +54,6 @@ La tarjeta Alhambra-II viene con la FPGA **ICE40HX8K** de Lattice que tiene un t
 
 # Resumen de conceptos
 
-🚧 TODO 🚧
-
 Este es el primer circuito. Se introducen los siguientes **conceptos**, que serán utilizados en los circuitos sucesivos
 
 * **Bit constante a 1**. En un **elemento primitivo**. Está localizado en la colección [iceK](https://github.com/FPGAwars/iceK/wiki), por eso lo denotamos como **icek.bit1**. El bit `1` es la base de la **lógica positiva**. En esta lógica se considera que `1` es igual a **encendido**, **on**, **activado**...
