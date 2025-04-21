@@ -50,7 +50,7 @@ Para representar la **evolución de las salidas** del circuito con **el tiempo**
 |  LC      |  1       |  7680  | Celdas lógicas |
 |  IO      |  1       |  256   | Bloques de E/S |
 
-La tarjeta Alhambra-II tiene la FPGA **ICE40HX8K** de Lattice que tiene un total de **7680 céldas lógicas** (LC), **256 bloques de E/S** (IO) y **32 bloques de RAM**. El circuito **ax-bit1**, el hola mundo, sólo consume **una celda lógica** y un bloque de entrada salida, porque sólo tiene 1 pin de salida
+La tarjeta Alhambra-II viene con la FPGA **ICE40HX8K** de Lattice que tiene un total de **7680 céldas lógicas** (LC), **256 bloques de E/S** (IO) y **32 bloques de RAM**. El circuito **ax-bit1**, el hola mundo, sólo consume **una celda lógica** y un bloque de entrada salida, porque sólo tiene 1 pin de salida
 
 # Resumen de conceptos
 
