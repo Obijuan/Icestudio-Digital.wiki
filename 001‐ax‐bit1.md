@@ -29,11 +29,15 @@ En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com
 
 # Circuito: LEDON-INF
 
-🚧 TODO 🚧
+El circuito **LEDON-INF** es una **abstracción** que representa un circuito digital que **enciende un LED** indefinidamente. Esto es, el LED estará encendido mientras el circuito esté **alimentado**. En cuando se quita la alimentación el LED se apaga
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ledon-inf.svg)  
 
+El circuito **001-ax-bit1** presentado en esta lámina es **la primera implementación** de **LEDON-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+
 # Cronograma
+
+🚧 TODO 🚧
 
 Para representar la **evolución de las salidas** del circuito con **el tiempo** utilizamos una representación gráfica que llamamos [cronograma](https://es.wikipedia.org/wiki/Diagrama_de_tiempos). En este primer cicuito de ejemplo vemos que el pin de salida **D0** permanece al valor constante 1 durante todo el tiempo (hasta el infinito). Por eso la señal D0 es **plana**. NO HAY VARIACIONES
 
