@@ -23,6 +23,7 @@
 🚧 TODO 🚧  
 * Probar el QR
 * Documentar el "cable virtual vertical" para asignar valores al parámetro
+* Concepto Metacircuito y circuito Real
 
 # Cronograma
 
