@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Bit genérico constante. Parámetro](#ficha-bit-gen%C3%A9rico-constante-par%C3%A1metro)  
+
 🚧 TODO 🚧  
 
 # Ficha: Bit genérico constante. Parámetro
