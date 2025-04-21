@@ -3,7 +3,7 @@
 
 # Contenido
 
-* [Ficha: Elemento fundamental: Bit-1](#ficha-elemento-fundamental-bit-1)  
+* [Ficha: Elemento primitivo: Bit-1](#ficha-elemento-fundamental-bit-1)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
@@ -14,7 +14,7 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-# Ficha: Elemento fundamental: Bit-1
+# Ficha: Elemento primitivo: Bit-1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.svg)  
 
