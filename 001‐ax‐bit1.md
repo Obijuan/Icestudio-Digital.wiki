@@ -5,6 +5,7 @@
 
 * [Ficha: Elemento fundamental: Bit-1](#ficha-elemento-fundamental-bit-1)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 🚧 TODO 🚧
 
