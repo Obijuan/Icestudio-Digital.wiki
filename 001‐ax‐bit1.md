@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧
 
