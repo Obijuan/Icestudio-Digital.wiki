@@ -27,11 +27,15 @@ En realidad los pines de la FPGA que no se usan están en **alta-impedancia** po
 
 # Circuito: LEDOFF-INF
 
-🚧 TODO 🚧
+El circuito **LEDOFF-INF** es una **abstracción** que representa un circuito digital que **apaga un LED** indefinidamente. Esto es, el LED estará apagado mientras el circuito esté **alimentado**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ledoff-inf.svg)  
 
+El circuito **002-ax-bit0** presentado en esta lámina es **la primera implementación** de **LEDOFF-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+
 # Cronograma
+
+🚧 TODO 🚧
 
 El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (hasta el infinito). Por eso el cronograma es una línea horizontal en el valor 0. NO hay variaciones
 
