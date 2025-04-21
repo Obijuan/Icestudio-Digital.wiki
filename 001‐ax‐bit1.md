@@ -10,6 +10,9 @@
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
 * [Resumen de conceptos](#resumen-de-conceptos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 🚧 TODO 🚧
 
