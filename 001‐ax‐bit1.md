@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
 * [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
 
 🚧 TODO 🚧
 
@@ -38,11 +39,11 @@ El circuito **001-ax-bit1** presentado en esta lámina es **la primera implement
 
 # Cronograma
 
-🚧 TODO 🚧
-
 Para representar la **evolución de las salidas** del circuito con **el tiempo** utilizamos una representación gráfica que llamamos [cronograma](https://es.wikipedia.org/wiki/Diagrama_de_tiempos). En este primer cicuito de ejemplo vemos que el pin de salida **D0** permanece al valor constante 1 durante todo el tiempo (hasta el infinito). Por eso la señal D0 es **plana**. NO HAY VARIACIONES
 
 # Recursos
+
+🚧 TODO 🚧
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
