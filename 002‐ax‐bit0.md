@@ -36,11 +36,11 @@ El circuito **002-ax-bit0** presentado en esta lámina es **la primera implement
 
 # Cronograma
 
-🚧 TODO 🚧
-
 El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (hasta el infinito). Por eso el cronograma es una línea horizontal en el valor 0. NO hay variaciones
 
 # Recursos
+
+🚧 TODO 🚧
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
