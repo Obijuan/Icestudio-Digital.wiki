@@ -6,6 +6,7 @@
 * [Ficha: Elemento fundamental: Bit-1](#ficha-elemento-fundamental-bit-1)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Circuito LEDON-INF](#circuito-ledon-inf)  
 
 🚧 TODO 🚧
 
@@ -26,7 +27,7 @@ El resultado es que se **enciende un LED**, de manera indefinida, hasta que se q
 
 En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA), se utiliza la placa periférica [AP-LED8](https://github.com/FPGAwars/AP-LED8-THT) que conecta 8 LEDs en los pines de salida desde el **D0** hasta el **D7**, siendo el D0 el de menor peso (LED situado más a la derecha). Se usa esta placa para ver los resultados con mayor claridad, ya que los leds son más grandes y están en posición horizontal. Pero este mismo ejemplo se puede utilizar con los LEDs nativos sin más que cambiar el pin D0 por LED0  
 
-# Circuito: ledon-inf
+# Circuito: LEDON-INF
 
 🚧 TODO 🚧
 
