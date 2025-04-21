@@ -9,6 +9,7 @@
 * [Circuito LEDOFF-INF](#circuito-ledoff-inf)  
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
 
 🚧 TODO 🚧
 
@@ -50,8 +51,6 @@ El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (ha
 > Este circuito debería ocupar lo mismo que el **ax-bit1**, pero no es así. Ocupa 2 celdas lógicas. Hay que consultar el manual para entender mejor los detalles
 
 # Conceptos nuevos
-
-🚧 TODO 🚧
 
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
