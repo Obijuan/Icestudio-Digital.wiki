@@ -3,7 +3,7 @@
 
 # Contenido
 
-* [Ficha: Elemento primitivo: Bit-1](#ficha-elemento-fundamental-bit-0)  
+* [Ficha: Elemento primitivo: Bit-1](#ficha-elemento-primitivo-bit-0)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 
