@@ -26,6 +26,10 @@ El resultado es que se **enciende un LED**, de manera indefinida, hasta que se q
 
 En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA), se utiliza la placa periférica [AP-LED8](https://github.com/FPGAwars/AP-LED8-THT) que conecta 8 LEDs en los pines de salida desde el **D0** hasta el **D7**, siendo el D0 el de menor peso (LED situado más a la derecha). Se usa esta placa para ver los resultados con mayor claridad, ya que los leds son más grandes y están en posición horizontal. Pero este mismo ejemplo se puede utilizar con los LEDs nativos sin más que cambiar el pin D0 por LED0  
 
+# Circuito: ledon-inf
+
+🚧 TODO 🚧
+
 # Cronograma
 
 Para representar la **evolución de las salidas** del circuito con **el tiempo** utilizamos una representación gráfica que llamamos [cronograma](https://es.wikipedia.org/wiki/Diagrama_de_tiempos). En este primer cicuito de ejemplo vemos que el pin de salida **D0** permanece al valor constante 1 durante todo el tiempo (hasta el infinito). Por eso la señal D0 es **plana**. NO HAY VARIACIONES
