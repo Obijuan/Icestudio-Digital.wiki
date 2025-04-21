@@ -16,8 +16,8 @@
 
 🚧 TODO 🚧  
 
-* **Circuito Icestudio**: []()  
-* **Ficha circuito**: ([SVG]()) ([PDF]()) ([PNG]())  
+* **Circuito Icestudio**: [param-bitk.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.ice)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.png?raw=true))  
 
 # Descripción
 
