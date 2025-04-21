@@ -81,3 +81,8 @@ Este es el primer circuito. Se introducen los siguientes **conceptos**, que ser�
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
+# TODO
+
+🚧 TODO 🚧
+
+* Notas históricas. ¿En qué taller o documentación se hizo este circuito por primera vez en Icestudio?
