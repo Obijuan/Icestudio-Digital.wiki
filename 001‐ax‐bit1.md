@@ -56,10 +56,9 @@ Este es el primer circuito. Se introducen los siguientes **conceptos**, que ser�
 
 # Enlaces
 
-* [Icestudio](https://github.com/FPGAwars/icestudio/wiki): Herramienta de diseño digital para FPGAs
-* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
-* [Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II). Puesta en marcha
-* [Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA): Repositorio en Github  
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes. Incluye el elemento **bit-1** que es el elemento fundamental que se usa en este circuito
+* [Placa Alhambra-II](https://github.com/FPGAwars/Alhambra-II-FPGA): Placa con FPGA Alhambra-II. Repositorio en Github  
+* [Placa Alhambra-II](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-27:-FPGA:-La-placa-Alhambra-II). Puesta en marcha de la placa Alhambra-II
 * [Placa AP-LED8-THT](https://github.com/FPGAwars/AP-LED8-THT): Github. Placa periférica con 8 LEDs, para la Alhambra-II
 * [Cuaderno Técnico de FPGAs Libre Número 16: Conexión de LEDs en la Alhambra II. Placa AP‐LED8‐THT](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.16:-Conexi%C3%B3n-de-LEDs-en-la-Alhambra-II.-Placa-AP%E2%80%90LED8%E2%80%90THT)  
 
