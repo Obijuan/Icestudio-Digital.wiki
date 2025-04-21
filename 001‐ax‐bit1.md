@@ -3,7 +3,7 @@
 
 # Contenido
 
-* [Ficha: Elemento primitivo: Bit-1](#ficha-elemento-fundamental-bit-1)  
+* [Ficha: Elemento primitivo: Bit-1](#ficha-elemento-primitivo-bit-1)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
