@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Elemento fundamental: Bit-1](#ficha-elemento-fundamental-bit-1)  
+
 🚧 TODO 🚧
 
 # Ficha: Elemento fundamental: Bit-1
