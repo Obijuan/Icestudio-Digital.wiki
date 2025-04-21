@@ -29,6 +29,8 @@ En realidad los pines de la FPGA que no se usan están en **alta-impedancia** po
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ledoff-inf.svg)  
+
 # Cronograma
 
 El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (hasta el infinito). Por eso el cronograma es una línea horizontal en el valor 0. NO hay variaciones
