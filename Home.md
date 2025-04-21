@@ -10,6 +10,7 @@
 * [Créditos](#cr%C3%A9ditos)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
+* [Licencia](#licencia)   
 
 
 # ICESTUDIO-DIGITAL
