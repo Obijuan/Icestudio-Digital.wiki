@@ -1,7 +1,11 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/003%E2%80%90param%E2%80%90bitk)  |
 |----|----|----|
 
-# Ficha
+# Contenido
+
+🚧 TODO 🚧
+
+# Ficha:  Elemento fundamental: Bit-0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.svg)  
 
