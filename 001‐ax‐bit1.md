@@ -59,7 +59,6 @@ Este es el primer circuito. Se introducen los siguientes **conceptos**, que ser�
 
 * **Bit constante a 1**. En un **elemento primitivo**. Está localizado en la colección [iceK](https://github.com/FPGAwars/iceK/wiki), por eso lo denotamos como **icek.bit1**. El bit `1` es la base de la **lógica positiva**. En esta lógica se considera que `1` es igual a **encendido**, **on**, **activado**...
 * **Cable**: Es otro **elemento primitivo**. Se empleado para conectar el bloque Bit-1 y el **pin de salida**
-* **Pin de salida**: Es la pata de la FPGA por donde sale la información hacia el exterior, y por donde se conecta al LED. Este bloque es **Obligatorio**. Para considerarlo como un circuito útil, tiene que existir al menos siempre un pin de salida por donde sale la información generada por este circuito
 * **Cronograma**: Representación gráfica de las salidas del circuito con el tiempo del sistema (ciclos)
 * **Tarjeta Alhambra II**: Es la tarjeta con FPGA que se ha utilizado para sintentizar y validar este circuito. Por supuesto, este circuito se puede sintetizar en cualquier otra placa, sin más que cambiar el pin de salida
 * **Tarjeta AP-LED8-THT**: Placa periférico con 8 LEDs
