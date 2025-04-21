@@ -24,6 +24,10 @@ El circuito **ax-bit0** saca un valor constante `0` por el **pin de salida** `D0
 
 En realidad los pines de la FPGA que no se usan están en **alta-impedancia** por lo que los LEDs de la placa AP-LED8 conectados a los pines D1-D7 lucirán tímidamente, salvo el conectado a D0 que está apagado del todo
 
+# Circuito: LEDOFF-INF
+
+🚧 TODO 🚧
+
 # Cronograma
 
 El pin de salida **D0** permance al valor constante 0 durante todo el tiempo (hasta el infinito). Por eso el cronograma es una línea horizontal en el valor 0. NO hay variaciones
