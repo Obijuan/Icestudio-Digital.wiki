@@ -61,8 +61,10 @@ Este es el primer circuito. Se introducen los siguientes **conceptos**, que ser�
 * **Cable**: Es otro **elemento primitivo**. Se empleado para conectar el bloque Bit-1 y el **pin de salida**
 * **Cronograma**: Representación gráfica de las salidas del circuito con el tiempo del sistema (ciclos)
 * **Text en bloque de salida**: El bloque **Pin de salida** tiene un desplegable para seleccionar el pin de salida mediante su nombre. Además, se le puede asociar un **Texto** que sirva como documentación para indicar qué es lo que está conectado en ese pin. En este circuito el nombre es **LED** por que en el pin **D0** se ha conectado un LED de la tarjeta **AP-LED8**
+* **Sintetizar**: Es el proceso mediante el cual el circuito gráfico dibujado en Icestudio se transforma en un **circuito real** que se puede cargar en la FPGA. Lo que se genera en la síntesis es el **bitstream**. Es un fichero que contiene los bits necesarios para interconectar todos los elementos de la FPGA y que se forme el circuito
+* **Cargar**: Es el proceso mediante el cual se envía nuestro diseño (bitstream) a la FPGA, y al cabo de unos segundos aparece el circuito. El proceso completo de Síntesis+Carga se realiza en **Icestudio** directamente al apretar el botón de **Upload**
 * **Tarjeta Alhambra II**: Es la tarjeta con FPGA que se ha utilizado para sintentizar y validar este circuito. Por supuesto, este circuito se puede sintetizar en cualquier otra placa, sin más que cambiar el pin de salida
-* **Tarjeta AP-LED8-THT**: Placa periférico con 8 LEDs
+* **Tarjeta AP-LED8-THT**: Placa periférico con 8 LEDs para la Tarjeta Alhambra-II
 
 # Enlaces
 
