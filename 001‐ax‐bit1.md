@@ -9,6 +9,7 @@
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
+* [Resumen de conceptos](#resumen-de-conceptos)  
 
 🚧 TODO 🚧
 
