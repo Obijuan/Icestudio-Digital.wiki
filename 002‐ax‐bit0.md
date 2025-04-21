@@ -9,7 +9,7 @@
 
 🚧 TODO 🚧
 
-# Ficha: Elemento fundamental: Bit-0
+# Ficha: Elemento primitivo: Bit-0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.svg)  
 
