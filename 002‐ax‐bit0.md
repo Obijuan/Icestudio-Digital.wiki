@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDOFF-INF](#circuito-ledoff-inf)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧
 
