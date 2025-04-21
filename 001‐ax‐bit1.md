@@ -33,7 +33,7 @@ En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com
 
 # Circuito: LEDON-INF
 
-El circuito **LEDON-INF** es una **abstracción** que representa un circuito digital que **enciende un LED** indefinidamente. Esto es, el LED estará encendido mientras el circuito esté **alimentado**. En cuando se quita la alimentación el LED se apaga
+El circuito **LEDON-INF** es una **abstracción** que representa un circuito digital que **enciende un LED** indefinidamente. Esto es, el LED estará encendido mientras el circuito esté **alimentado**. En cuanto se quita la alimentación el LED se apaga
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ledon-inf.svg)  
 
