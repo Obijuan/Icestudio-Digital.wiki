@@ -12,6 +12,7 @@
 * [Circuitos LEDON-INF y LEDOFF-INF](#circuitos-ledon-inf-y-ledoff-inf)  
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
 
 🚧 TODO 🚧  
 
