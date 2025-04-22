@@ -113,14 +113,13 @@ Los recursos consumidos dependen del **circuito real** sintetizado
 
 # Conceptos nuevos
 
-🚧 TODO 🚧  
-
-* Parámetro del circuito
-  * Nombre del parámetro
-  * Valor del parámetro
-* bloque icek.generic
-* Bloque basic.constante
-* "Cable virtual" de asignación
+* **Metacircuito**
+* **Circuito Real**
+* **Bit genérico**: Bloque icek.generic
+* **Parámetro**: Creado con el bloque Basic.contant
+  * **Nombre del parámetro**
+  * **Valor del parámetro
+* **Falso cable**: Asignación de nombre y valor a un bit genérico, conectando los bloques Basic.constant con icek.generic
 
 # Enlaces
 
