@@ -41,7 +41,7 @@ Para definir el nombre de la constante y asignarle un valor, utilizamos el bloqu
 
 El circuito **param-bitk** es en realidad un **Metacircuito**. El dibujo NO coincide con el **circuito real** que se implementa en la FPGA, sino que describe **2 circuitos reales diferentes** según el valor de la **constante Test**. Como ya hemos visto anteriormente, si $Test=1$ el circuito real es [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Pero si $Test=0$, el circuito real ahora es [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
 
-Esta conversión en un circuito u otro se produce en el momento de la **síntesis**. El sintetizador lee el valor del parámetro y genera el circuito correspondiente, que es el que se carga en la FPGA. Esta ideas se muestra en la siguiente figura:
+Esta **conversión** del **metacircuito** en un circuito u otro se produce en el momento de la **síntesis**. El sintetizador lee el valor del parámetro y **genera** el circuito correspondiente, que es el que se carga en la FPGA. Esta ideas se muestra en la siguiente figura:
 
 (Dibujo)  
 
