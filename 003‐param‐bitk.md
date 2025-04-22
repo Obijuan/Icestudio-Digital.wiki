@@ -6,7 +6,7 @@
 * [Ficha: Bit genérico constante. Parámetro](#ficha-bit-gen%C3%A9rico-constante-par%C3%A1metro)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Metacircuitos](#metacircuitos-y-circuitos-reales)  
+* [Metacircuitos y circuitos reales](#metacircuitos-y-circuitos-reales)  
 
 🚧 TODO 🚧  
 
