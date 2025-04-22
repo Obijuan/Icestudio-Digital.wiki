@@ -13,8 +13,9 @@
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos)  
-
-🚧 TODO 🚧  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Bit genérico constante. Parámetro
 
