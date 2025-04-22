@@ -75,7 +75,12 @@ Esa será la **semántica** que utilizaremos en los circuitos futuros: **Bit gen
 
 # Circuitos LEDON-INF y LEDOFF-INF
 
-El (Meta)circuito **param-bitk** agrupa en un sólo esquema las implementaciones de los dos circuitos que ya conocemos: LEDON-INF, que enciende un LED indefinidamente y LEDOFF-INF que lo mantiene apagado
+El (Meta)circuito **param-bitk** agrupa en un sólo esquema las **implementaciones** de los dos circuitos que ya conocemos: LEDON-INF, que enciende un LED indefinidamente y LEDOFF-INF que lo mantiene apagado
+
+* El circuito **param-bitk(Test=1)** es una implementación de LEDON-INF
+* El circuito **param-bitk(Test=0)** es una implementación de LEDOFF-INF
+
+(Dibujo)  
 
 🚧 TODO 🚧  
 
