@@ -27,7 +27,7 @@ $$LED = Test$$
 
 Es decir, que saca por el LED el valor definido en Test (que es un bit que vale 0 ó 1)
 
-De esta forma, el **comportamiento del circuito** depende del valor asignado al parámetro Test
+De esta forma, el **comportamiento del circuito** depende del valor asignado al **parámetro Test**
 
 * Cuando $Test = 1$ el circuito es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). El LED está encendido indefinidamente
 * Cuando $Test = 0$ el circuito es equivalente a [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). El LED está apagado siempre
