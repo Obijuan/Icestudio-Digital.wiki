@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Metacircuitos y circuitos reales](#metacircuitos-y-circuitos-reales)  
+* [Utilidad de los parámetros](#utilidad-de-los-par%C3%A1metros)  
 
 🚧 TODO 🚧  
 
