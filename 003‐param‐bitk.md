@@ -48,6 +48,8 @@ Esta **conversión** del **metacircuito** en un circuito u otro se produce en el
 🚧 TODO 🚧  
 * Documentar el "cable virtual vertical" para asignar valores al parámetro
 * Concepto Metacircuito y circuito Real
+* Metacircuitos son una herramienta muy potente. Nos permite ahorrar tiempo y describir con un esquema simple varios circuitos reales. Facilita la vida al diseñador. PERO OJO! los metacircuitos existen en la etapa de diseño, pero NO son circutos reales!
+* Distinción entre metacircuitos y circutos reales: Metacircutos en la fase de diseño, circuito real es el circuito que se implementa en la fpga, una vez asignados los valores correspondientes a las constantes, en la fase de síntesis
 
 # Cronograma
 
