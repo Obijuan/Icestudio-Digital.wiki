@@ -88,7 +88,7 @@ El (Meta)circuito **param-bitk** agrupa en un sólo esquema las **implementacion
 Dado el que circuito **param-bitk** en realidad representa dos circuitos reales diferentes, en el cronograma se han incluido ambos. Se ha dibujado su señale de salida, **D0** para ambos circuitos, que se diferencian en el valor del **parámetro Test**
 
 * Con $Test=1$ el cronograma es el mismo que el del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
-* Test $Test=0$ l cronograma es el mismo que el del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
+* Test $Test=0$ el cronograma es el mismo que el del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
 
 # Recursos
 
