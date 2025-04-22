@@ -93,7 +93,16 @@ Dado el que circuito **param-bitk** en realidad representa dos circuitos reales 
 
 # Recursos
 
-🚧 TODO 🚧  
+Los recursos consumidos dependen del **circuito real** sintetizado
+
+* Parámetro $Test=1$. Circuito Real:  [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
+
+| Recurso  | Candidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  1       |  256   | Bloques de E/S |
+
+* Parámetro $Test=0$. Circuito Real:  [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)  
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
