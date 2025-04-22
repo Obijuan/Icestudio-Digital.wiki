@@ -55,10 +55,12 @@ Lo que utilizamos en los diseños son normalmente **metacircuitos**, pero nunca 
 
 # Falso cable
 
-🚧 TODO 🚧  
+El bit genérico se especifica mediante **2 bloques** en Icestudio. Por un lado tenemos el bloque **icek.generic** que representa un **bit genérico**. Por otro lado usamos el bloque **Basic.constant** de Icestudio para definir un **nombre** y un **valor** para el bit genérico
 
+La **asignación** de un nombre y valor al bit genérico se realiza uniendo ambos bloques mediante un **cable**. Pero en realidad, este cable es un **Falso cable**. Sólo existe en el Metacircuito, pero desaparece en el circuito real
 
-* Documentar el "cable virtual vertical" para asignar valores al parámetro
+En Icestudio **distinguimos** los falsos cables de los cables reales porque los primeros entran siempre por la **parte superior** de los bloques, mientras que los **cables reales** llegan al bloque por la **izquierda** y salen por la **derecha**. Pero ambos cables se dibujan igual, con el mismo color y grosor
+
 
 # Utilidad de los parámetros
 
