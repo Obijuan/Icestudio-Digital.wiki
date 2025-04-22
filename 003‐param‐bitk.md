@@ -45,11 +45,14 @@ Esta **conversión** del **metacircuito** en un circuito u otro se produce en el
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/metacircuitos.svg)  
 
+Los metacircuitos son herramientas muy potentes. Se utilizan en la **fase de diseño** y nos permiten ahorrar tiempo y describir con un esquema simple varios circuitos reales. El sintetizador lee el valor de los parámetros del metacircuito, asigna los valores correspondientes, construye el **circuito real** y lo sintetiza en la FPGA
+
+Si mediante "Rayos x" pudiésemos ver el circuito que hay dentro de la FPGA, no aparecería nada relacionado con los parámetros. En el ejemplo del circuito **param-bitk** no veríamos nada del parámetro Test. Sólo veríamos el circuito real: **ax-bit1** ó **ax-bit0**
+
+Lo que utilizamos en los diseños son normalmente **metacircuitos**, pero nunca empleamos ese término. **Siempre los llamamos circuitos**, porque en nuestra cabeza estamos pensando en el circuito real que se generará a partir del metacircuito
+
 🚧 TODO 🚧  
 * Documentar el "cable virtual vertical" para asignar valores al parámetro
-* Concepto Metacircuito y circuito Real
-* Metacircuitos son una herramienta muy potente. Nos permite ahorrar tiempo y describir con un esquema simple varios circuitos reales. Facilita la vida al diseñador. PERO OJO! los metacircuitos existen en la etapa de diseño, pero NO son circutos reales!
-* Distinción entre metacircuitos y circutos reales: Metacircutos en la fase de diseño, circuito real es el circuito que se implementa en la fpga, una vez asignados los valores correspondientes a las constantes, en la fase de síntesis
 
 # Cronograma
 
