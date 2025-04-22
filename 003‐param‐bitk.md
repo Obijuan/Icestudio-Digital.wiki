@@ -51,6 +51,8 @@ Si mediante "Rayos x" pudiésemos ver el circuito que hay dentro de la FPGA, no 
 
 Lo que utilizamos en los diseños son normalmente **metacircuitos**, pero nunca empleamos ese término. **Siempre los llamamos circuitos**, porque en nuestra cabeza estamos pensando en el circuito real que se generará a partir del metacircuito
 
+# Utilidad de los parámetros
+
 🚧 TODO 🚧  
 * Documentar el "cable virtual vertical" para asignar valores al parámetro
 
