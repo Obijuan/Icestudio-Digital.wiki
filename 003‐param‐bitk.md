@@ -80,9 +80,7 @@ El (Meta)circuito **param-bitk** agrupa en un sólo esquema las **implementacion
 * El circuito **param-bitk(Test=1)** es una implementación de LEDON-INF
 * El circuito **param-bitk(Test=0)** es una implementación de LEDOFF-INF
 
-(Dibujo)  
-
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/ledon-ledoff.svg)  
 
 # Cronograma
 
