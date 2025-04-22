@@ -37,7 +37,7 @@ Las constante genéricas, que representan un bit constante, se implementan en Ic
 
 Para definir el nombre de la constante y asignarle un valor, utilizamos el bloque de Icestudio **Constant** accesible desde el **menú Basic**. Lo denotamos como **basic.constant**
 
-# Metacircuitos
+# Metacircuitos y circuitos reales
 
 El circuito **param-bitk** es en realidad un **Metacircuito**. El dibujo NO coincide con el **circuito real** que se implementa en la FPGA, sino que describe **2 circuitos reales diferentes** según el valor de la **constante Test**. Como ya hemos visto anteriormente, si $Test=1$ el circuito real es [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Pero si $Test=0$, el circuito real ahora es [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
 
