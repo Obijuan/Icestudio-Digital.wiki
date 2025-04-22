@@ -119,7 +119,7 @@ Los recursos consumidos dependen del **circuito real** sintetizado
 * **Bit genérico**: Bloque icek.generic
 * **Parámetro**: Creado con el bloque Basic.contant
   * **Nombre del parámetro**
-  * **Valor del parámetro
+  * **Valor del parámetro**
 * **Falso cable**: Asignación de nombre y valor a un bit genérico, conectando los bloques Basic.constant con icek.generic
 
 # Enlaces
