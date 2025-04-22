@@ -22,7 +22,15 @@
 
 Este circuito saca un **Bit genérico** por el **pin de salida**, donde hay conectado un **LED**. Es el primer circuito donde que utiliza un **parámetro** para definir este bit genérico. El parámetro empleado se ha denominado **Test**, y lo que hace este circuito es enviar este parámetro **TEST** al LED de salida. Como el valor usado para **Test** es **1**, el circuito **enciende el LED**. Se comporta exactamente igual que el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Decimos que son **circuitos equivalentes**
 
- Matemáticamente podríamos describir este circuito como el que realiza esta asignación $LED = Test$. Es
+ Matemáticamente podríamos describir este circuito como el que realiza esta asignación 
+$$LED = Test$$
+
+Es decir, que saca por el LED el valor definido en Test (que es un bit que vale 0 ó 1)
+
+De esta forma, el **comportamiento del circuito** depende del valor asignado al parámetro Test
+
+* Cuando $Test = 1$ el circuito es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). El LED está encendido indefinidamente
+* Cuando $Test = 0$ el circuito es equivalente a [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). El LED está apagado siempre
 
 🚧 TODO 🚧  
 * Documentar el "cable virtual vertical" para asignar valores al parámetro
