@@ -10,6 +10,7 @@
 * [Falso cable](#falso-cable)   
 * [Utilidad de los parámetros](#utilidad-de-los-par%C3%A1metros)  
 * [Circuitos LEDON-INF y LEDOFF-INF](#circuitos-ledon-inf-y-ledoff-inf)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧  
 
