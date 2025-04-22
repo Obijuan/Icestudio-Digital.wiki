@@ -52,6 +52,13 @@ Si mediante "Rayos x" pudiésemos ver el circuito que hay dentro de la FPGA, no 
 
 Lo que utilizamos en los diseños son normalmente **metacircuitos**, pero nunca empleamos ese término. **Siempre los llamamos circuitos**, porque en nuestra cabeza estamos pensando en el circuito real que se generará a partir del metacircuito
 
+# Falso cable
+
+🚧 TODO 🚧  
+
+
+* Documentar el "cable virtual vertical" para asignar valores al parámetro
+
 # Utilidad de los parámetros
 
 Ya hemos visto cómo en nuestros (Meta)circuitos podemos definir **valores genéricos de bits**, a los que les asignamos un nombre y un valor. ¿Qué utilidad tiene esto?. Muchas. El uso principal de **parámetros de bits** es para **configurar** partes de nuestro circuito. Típicamente se usan para **activar o no** partes del circuito. Como esto se hace en la **fase de síntesis**, si hemos deshabilitado una parte del circuito, porque no la vamos a usar, NO SE SINTETIZA. Y por tanto no consume recursos
@@ -62,8 +69,9 @@ En icestudio podríamos optar por **no usar bits genéricos** y sustituirlos dir
 
 Esa será la **semántica** que utilizaremos en los circuitos futuros: **Bit genérico con parámetro** para indicar que ese valor **se puede cambiar**. Bloques **Bit-0** y **Bit-1** para indicar que **NO se puede cambiar**
 
+# Circuitos LEDON-INF y LEDOFF-INF
+
 🚧 TODO 🚧  
-* Documentar el "cable virtual vertical" para asignar valores al parámetro
 
 # Cronograma
 
