@@ -124,7 +124,7 @@ Los recursos consumidos dependen del **circuito real** sintetizado
 
 # Enlaces
 
-* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes. Cotiene el bloque **generic** usado para definir constantes genéricas de 1 bit
 
 # Autor
 
