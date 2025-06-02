@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: etiquetas](#ficha-etiquetas)  
+
 # Ficha: Etiquetas
 
  🚧 TODO 🚧  
