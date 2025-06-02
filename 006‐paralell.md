@@ -27,7 +27,7 @@
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  1       |  7680  | Celdas lógicas |
-|  IO      |  1       |  256   | Bloques de E/S |
+|  IO      |  2       |  256   | Bloques de E/S |
 
 
 
