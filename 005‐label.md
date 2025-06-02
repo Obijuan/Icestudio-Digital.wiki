@@ -8,6 +8,12 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Etiquetas](#etiquetas)  
 * [Circuito LED-INF](#circuito-led-inf)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Etiquetas
 
@@ -45,6 +51,44 @@ Como regla nemotécnica sólo hay que saber que las **etiquetas de entrada** son
 # Circuito: LED-INF
 
 Este circuito es la **tercera implementación** de LED-INF: el circuito que mantiene encendido un LED indefinidamente
+
+# Cronograma
+
+En el diagrama se ha representado una **transición** desde el botón NO apretado a pulsado. En los primeros 3 ciclos de reloj, el botón NO está apretado, por lo que por la entrada se recibe el bit `0`. En los siguientes 5 ciclos el botón sí está apretado y por la entrada se recibe `1`
+
+Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. Ambas señales son iguales
+
+# Recursos
+
+| Recurso  | Candidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entrada y otro de salida
+
+# Conceptos nuevos
+
+Conceptos nuevos que no estaban en los circuitos anteriores:
+
+* **Pin de entrada**. Lugar por el que entra información digital a nuestros circuitos, desde el exterior
+* **Pulsador digital**. Dispositivo que genera bits para nuestros circuitos. Si NO está apretado, produce un `0`. Si está apretado genera un `1` 
+* **Basic.input**. Bloque de Icestudio para incorporar un pin de entrada
+* **SW1**. Nombre del pulsador 1 de la placa Alhambra-II
+
+# Enlaces
+
+* Ninguno a destacar
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
  🚧 TODO 🚧  
 
