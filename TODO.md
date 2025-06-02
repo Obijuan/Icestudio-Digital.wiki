@@ -1,6 +1,5 @@
 🚧 TODO 🚧
 
-- [ ] 004-input
 - [ ] 005-label
 - [ ] 006-paralell
 - [ ] 007-Dup
