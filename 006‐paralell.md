@@ -4,6 +4,8 @@
 # Contenido
 
 * [Ficha: Paralelismo](#ficha-paralelismo)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Paralelismo
 
