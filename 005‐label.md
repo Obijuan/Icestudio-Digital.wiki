@@ -29,6 +29,7 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 # Etiquetas
 
+¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. 
 
  🚧 TODO 🚧  
 
