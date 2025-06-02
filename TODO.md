@@ -1,6 +1,10 @@
 🚧 TODO 🚧
 
 - [ ] 006-paralell
+  * Principio de paralelismo
+  * Regla: No puede haber 2 circuitos en paralelo con el mismo pin de salida. Cada uno con el suyo (diferentes)
+  * Dos circuitos ax-bit1 en paralelo
+  * Principio de superposición / paralelismos
 - [ ] 007-Dup
 - [ ] 008-Label2: Etiqueta con duplicación (2 puntos de salida)
   * Regla: Solo una etiqueta de entrada por cable. Pero todas las etiquetas de salida que se quieran (con mismo nombre)
