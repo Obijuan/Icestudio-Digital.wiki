@@ -6,7 +6,7 @@
 * [Ficha: etiquetas](#ficha-etiquetas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Etiqueta](#etiqueta)  
+* [Etiquetas](#etiquetas)  
 
 # Ficha: Etiquetas
 
@@ -27,7 +27,7 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 (Dibujo)  
 
-# Etiqueta
+# Etiquetas
 
 
  🚧 TODO 🚧  
