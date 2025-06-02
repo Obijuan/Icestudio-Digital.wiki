@@ -31,10 +31,15 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 ¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. PERO en la mayoría de los diseños hay MUCHOS cables y muy largos, lo que complica mucho el diseño y su visualización. Recordemos que los cables son uno de los **elementos básicos** de los circuitos digitales
 
-
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-01.jpg)  
 
 Por ello, en el diseño, se hace esta **abstracción** de las etiquetas. Los diseños quedan mucho más **limpios** y **fáciles de entender**
+
+Las etiquetas siempre vienen al menos por **pares**: la etiqueta izquierda y la derecha. Ambas deben tener siempre el **mismo nombre**, o de lo contrario se referirán a cables diferentes. Para colocarlas bien se ponen individualmente los bloques en el menú `basic.output label` y `basic.input label`. Una opción más cómoda es usar la opción `basic.paired labels`, que permite poner las dos etiquetas, de entrada y salida, con el mismo nombre
+
+Como regla nemotécnica sólo hay que saber que las **etiquetas de entrada** son similares a los **pines de entrada** y las **etiquetas de salida** a los **pines de salida**
+
+(Dibujo)  
 
  🚧 TODO 🚧  
 
