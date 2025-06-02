@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Etiquetas](#etiquetas)  
+* [Circuito LED-INF](#circuito-led-inf)  
 
 # Ficha: Etiquetas
 
