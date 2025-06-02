@@ -6,6 +6,7 @@
 * [Ficha: Paralelismo](#ficha-paralelismo)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Principio de superposición o paralelismo](#principio-de-superposici%C3%B3n-o-paralelismo)  
 
 # Ficha: Paralelismo
 
