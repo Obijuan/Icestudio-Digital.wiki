@@ -3,6 +3,7 @@
 
 # Contenido
 
+* [Ficha: Paralelismo](#ficha-paralelismo)  
 
 # Ficha: Paralelismo
 
