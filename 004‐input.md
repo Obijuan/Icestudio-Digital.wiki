@@ -6,6 +6,7 @@
 * [Ficha: Entrada](#ficha-entrada)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Circuito LEDBTN](#circuito-ledbtn)  
 
 🚧 TODO 🚧
 
