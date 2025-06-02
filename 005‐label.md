@@ -39,7 +39,8 @@ Las etiquetas siempre vienen al menos por **pares**: la etiqueta izquierda y la 
 
 Como regla nemotécnica sólo hay que saber que las **etiquetas de entrada** son similares a los **pines de entrada** y las **etiquetas de salida** a los **pines de salida**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-02.svg)  
+
 
  🚧 TODO 🚧  
 
