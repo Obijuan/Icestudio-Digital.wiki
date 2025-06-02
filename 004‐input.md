@@ -64,7 +64,8 @@ Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entr
 
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
-* **xxx**. 
+* **Pin de entrada**. Lugar por el que entra información digital a nuestros circuitos, desde el exterior
+* **Pulsador digital**. Dispositivo que genera bits para nuestros circuitos. Si NO está apretado, produce un `0`. Si está apretado genera un `1` 
 
 # Enlaces
 
