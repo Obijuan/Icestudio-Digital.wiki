@@ -25,7 +25,7 @@ Una **etiqueta** es un **elemento FICTICIO**, o META-ELEMENTO, que representa **
 
 El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en el mismo circuito que [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Si mirásemos con rayos x el interior de la FPGA NO veríamos ninguna etiqueta. Lo que vemos son sus **cables** equivalente
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/descripcion-01.svg)  
 
 # Etiquetas
 
