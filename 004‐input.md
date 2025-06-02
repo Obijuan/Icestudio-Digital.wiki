@@ -34,5 +34,7 @@ El **pin de entrada** lo situamos desde icestudio a través del menú **basic/In
 
 También es el primer circuito **NO determinista**, ya que no se puede conocer a priori cuál será la salida de este circuito. Esta salida depende de lo que llegue por la entrada, y por tanto de la voluntad del usuario
 
+# Circuito LEDBTN
+
 🚧 TODO 🚧
 
