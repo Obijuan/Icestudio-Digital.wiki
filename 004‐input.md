@@ -20,5 +20,13 @@
 
 # Descripción
 
+Este circuito **lee** información digital (bits) desde el **pin de entrada** y los transporta directamente hacia el pin de salida. Es decir, conecta un pin de entrada con uno de salida, mediante un cable. No hay manipulación de los bits, sólo transporte
+
+El resultado es que se muestra en el LED de salida el estado del **pulsador** de entrada. Cuando el pulsador NO está apretado, se introduce un `0` por la entrada y por tanto el LED estará **apagado**. Por contra, al **apretar el pulsador** se introduce un `1` por la entrada y se **enciende** el LED
+
+Matemáticamente lo podemos describir como LED = 
+
+Este es el primer circuito que **lee información del exterior** 
+
 🚧 TODO 🚧
 
