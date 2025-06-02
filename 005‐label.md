@@ -36,7 +36,9 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 # Etiquetas
 
-¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. PERO en la mayoría de los diseños hay MUCHOS cables y muy largos, lo que complica mucho el diseño y su visualización. Recordemos que los cables son uno de los **elementos básicos** de los circuitos digitales
+¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. PERO en la mayoría de los diseños hay **MUCHOS cables** y **MUY largos**, lo que complica mucho el diseño y su visualización. Recordemos que los cables son uno de los **elementos básicos** de los circuitos digitales
+
+En esta foto se muestra un prototipo de un **circuito digital**, construido mediante **chips** y **cables** reales. Es un ejemplo de cableado en un circuito real. ¡El cableado es un infierno!
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-01.jpg)  
 
@@ -54,27 +56,28 @@ Este circuito es la **tercera implementación** de LED-INF: el circuito que mant
 
 # Cronograma
 
-En el diagrama se ha representado una **transición** desde el botón NO apretado a pulsado. En los primeros 3 ciclos de reloj, el botón NO está apretado, por lo que por la entrada se recibe el bit `0`. En los siguientes 5 ciclos el botón sí está apretado y por la entrada se recibe `1`
-
-Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. Ambas señales son iguales
+El cronograma es **el mismo** que el del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)
 
 # Recursos
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  1       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
+|  IO      |  1       |  256   | Bloques de E/S |
 
-Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entrada y otro de salida
+Los recursos consumidos son los mismos que los del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)
 
 # Conceptos nuevos
 
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
-* **Pin de entrada**. Lugar por el que entra información digital a nuestros circuitos, desde el exterior
-* **Pulsador digital**. Dispositivo que genera bits para nuestros circuitos. Si NO está apretado, produce un `0`. Si está apretado genera un `1` 
-* **Basic.input**. Bloque de Icestudio para incorporar un pin de entrada
-* **SW1**. Nombre del pulsador 1 de la placa Alhambra-II
+* **Etiquetas**. Son una abstracción para representar **cables** en los META-CIRCUITOS
+* **Etiqueta de salida**: Bloque que se sitúa en el extremo izquierdo del "cable virtual". Los bits salen al cable
+* **Etiqueta de entrada**: Bloque se sitúan en el extremo derecho del "cable virtual". Los bits entran en el circuito, desde el cable
+* **Basic.output label**: Bloque de Icestudio que representa una etiqueta de salida
+* **Basic.input label**: Bloque de Icestudio que representa una etiqueta de entradaa
+* **Basic.paired labels**: Bloque de Icestudio que representa un par de etiquetas (salida, entrada) con el mismo nombre
+* **Nombre de la etiqueta**: Nombre que se le da al cable real que representa
 
 # Enlaces
 
@@ -88,7 +91,4 @@ Conceptos nuevos que no estaban en los circuitos anteriores:
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
- 🚧 TODO 🚧  
 
