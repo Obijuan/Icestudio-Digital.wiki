@@ -29,7 +29,12 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 # Etiquetas
 
-¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. 
+¿Por qué definimos etiquetas? ¿No es mejor tirar los cables directamente en el diseño inicial? Si el circuito tiene pocos cables, y estos son cortos, no hay ningun problema. PERO en la mayoría de los diseños hay MUCHOS cables y muy largos, lo que complica mucho el diseño y su visualización. Recordemos que los cables son uno de los **elementos básicos** de los circuitos digitales
+
+
+
+
+Por ello, en el diseño, se hace esta **abstracción** de las etiquetas. Los diseños quedan mucho más **limpios** y **fáciles de entender**
 
  🚧 TODO 🚧  
 
