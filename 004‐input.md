@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Entrada](#ficha-entrada)  
+
 🚧 TODO 🚧
 
 # Ficha: Entrada 
