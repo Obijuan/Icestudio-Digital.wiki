@@ -7,5 +7,7 @@
 
 # Ficha 
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/input.svg)  
+
 🚧 TODO 🚧
 
