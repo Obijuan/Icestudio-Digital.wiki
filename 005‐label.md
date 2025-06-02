@@ -41,6 +41,9 @@ Como regla nemotécnica sólo hay que saber que las **etiquetas de entrada** son
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-02.svg)  
 
+# Circuito: LED-INF
+
+Este circuito es la **tercera implementación** de LED-INF: el circuito que mantiene encendido un LED indefinidamente
 
  🚧 TODO 🚧  
 
