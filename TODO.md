@@ -1,9 +1,5 @@
 🚧 TODO 🚧
 
-- [ ] 005-label
-  * Idea de etiquetas
-  * Concepto que sólo aplica a METACIRCUITOS --> NO EXISTEN en circuitos REALES
-  * 005-lable es equivalente a ax-bit1
 - [ ] 006-paralell
 - [ ] 007-Dup
 - [ ] 008-Label2: Etiqueta con duplicación (2 puntos de salida)
