@@ -22,13 +22,17 @@
 
 Este circuito **lee** información digital (bits) desde el **pin de entrada** y los transporta directamente hacia el pin de salida. Es decir, conecta un pin de entrada con uno de salida, mediante un cable. No hay manipulación de los bits, sólo transporte
 
-El resultado es que se muestra en el LED de salida el estado del **pulsador** de entrada. Cuando el pulsador NO está apretado, se introduce un `0` por la entrada y por tanto el LED estará **apagado**. Por contra, al **apretar el pulsador** se introduce un `1` por la entrada y se **enciende** el LED
+El resultado es que se muestra en el LED de salida el estado del **pulsador** de entrada. Cuando el pulsador NO está apretado, se introduce un `0` por la entrada y por tanto el LED estará **apagado**. Por contra, al **apretar el pulsador** se introduce un `1` por la entrada y se **enciende** el LED. Es el **botón** el que controla el estado del LED. Por defecto utilizamos siempre **lógica positiva**, que en el caso del pulsador significa:
+* `0`: Pulsador NO apretado
+* `1`: Pulsador apretado
 
 Matemáticamente lo podemos describir como $LED = BOTON$
 
 Este es el primer circuito que **lee información del exterior** 
 
 El **pin de entrada** lo situamos desde icestudio a través del menú **basic/Input**, por eso este bloque lo denotamos como **basic.input**
+
+También es el primer circuito **NO determinista**, ya que no se puede conocer a priori cuál será la salida de este circuito. Esta salida depende de lo que llegue por la entrada, y por tanto de la voluntad del usuario
 
 🚧 TODO 🚧
 
