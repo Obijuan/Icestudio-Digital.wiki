@@ -9,7 +9,6 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.svg)  
 
-
 # Descargas
 
 * **Circuito Icestudio**: [label.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.ice?raw=true)  
