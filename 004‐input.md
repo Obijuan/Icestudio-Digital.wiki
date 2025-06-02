@@ -7,8 +7,12 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDBTN](#circuito-ledbtn)  
-
-🚧 TODO 🚧
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Entrada 
 
@@ -40,6 +44,21 @@ También es el primer circuito **NO determinista**, ya que no se puede conocer a
 Este circuito es una implementación de otro circuito más abstracto: **LEDBTN**. Se trata de un circuito que enciende un LED cuando se aprieta el pulsador, y se apaga cuando se suelta
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/ledbtn.svg)  
+
+# Cronograma
+
+En el diagrama se ha representado una **transición** desde el botón NO apretado a pulsado. En los primeros 3 ciclos de reloj, el botón NO está apretado, por lo que por la entrada se recibe el bit `0`. En los siguientes 5 ciclos el botón sí está apretado y por la entrada se recibe `1`
+
+Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. Ambas señales son iguales
+
+# Recursos
+
+| Recurso  | Candidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entrada y otro de salida
 
 🚧 TODO 🚧
 
