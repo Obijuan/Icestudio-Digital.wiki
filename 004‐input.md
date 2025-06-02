@@ -60,5 +60,24 @@ Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. 
 
 Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entrada y otro de salida
 
+# Conceptos nuevos
+
+Conceptos nuevos que no estaban en los circuitos anteriores:
+
+* **xxx**. 
+
+# Enlaces
+
+* Ninguno a destacar
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 🚧 TODO 🚧
 
