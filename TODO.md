@@ -1,11 +1,6 @@
 🚧 TODO 🚧
 
 - [ ] 004-input
-  * Conexión directa de un pin de entrada con otro de salida
-  * Es el primer circuito en leer información del exterior
-  * Es el primer circuito NO determinista (Su salida no es conocida a priori. Depende de la entrada)
-  * Implementación del circuito LEDBTN
-  * El botón determina el estado del LED. Lógica positiva
 - [ ] 005-label
 - [ ] 006-paralell
 - [ ] 007-Dup
