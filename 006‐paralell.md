@@ -18,8 +18,11 @@
 
 # Descripción
 
+Este circuito mantiene encendidos **dos LEDs** indefinidamente, mientras el circuito esté alimentado. Es el primer circuito que incluye **2 pines de salida**
 
+Se utiliza el **principio de superposición** o **paralelismo** para construir este circuito. Este principio nos permite crear un **circuito nuevo** a partir de **dos circuitos independientes** que funcionan por separado. Basta con meter ambos circuitos independientes en la misma **FPGA**. El nuevo circuito será válido siempre y cuando **los pines sean diferentes**
 
+El circuito **paralell** se construye mediante **dos circuitos** [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) puestos en paralelo, con los pines de salida diferentes. Como sabemos que cada circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) funciona de manera aislada, el principio de superposición nos garantiza que seguirán funcionando al meterlos en la misma FPGA
 
 # Cronograma
 
