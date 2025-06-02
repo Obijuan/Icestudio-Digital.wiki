@@ -4,8 +4,9 @@
 # Contenido
 
 
-# Ficha
+# Ficha: Paralelismo
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.svg)  
 
 
 # Descargas
