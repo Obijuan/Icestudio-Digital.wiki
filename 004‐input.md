@@ -38,5 +38,8 @@ También es el primer circuito **NO determinista**, ya que no se puede conocer a
 # Circuito LEDBTN
 
 Este circuito es una implementación de otro circuito más abstracto: **LEDBTN**. Se trata de un circuito que enciende un LED cuando se aprieta el pulsador, y se apaga cuando se suelta
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/ledbtn.svg)  
+
 🚧 TODO 🚧
 
