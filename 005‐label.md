@@ -6,6 +6,7 @@
 * [Ficha: etiquetas](#ficha-etiquetas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Etiqueta](#etiqueta)  
 
 # Ficha: Etiquetas
 
