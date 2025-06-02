@@ -66,6 +66,8 @@ Conceptos nuevos que no estaban en los circuitos anteriores:
 
 * **Pin de entrada**. Lugar por el que entra información digital a nuestros circuitos, desde el exterior
 * **Pulsador digital**. Dispositivo que genera bits para nuestros circuitos. Si NO está apretado, produce un `0`. Si está apretado genera un `1` 
+* **Basic.input**. Bloque de Icestudio para incorporar un pin de entrada
+* **SW1**. Nombre del pulsador 1 de la placa Alhambra-II
 
 # Enlaces
 
