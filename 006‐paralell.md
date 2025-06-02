@@ -24,6 +24,8 @@ Se utiliza el **principio de superposición** o **paralelismo** para construir e
 
 El circuito **paralell** se construye mediante **dos circuitos** [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) puestos en paralelo, con los pines de salida diferentes. Como sabemos que cada circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) funciona de manera aislada, el principio de superposición nos garantiza que seguirán funcionando al meterlos en la misma FPGA
 
+# Principio de superposición (o paralelismo)
+
 # Cronograma
 
 
