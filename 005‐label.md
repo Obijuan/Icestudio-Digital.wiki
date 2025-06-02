@@ -18,7 +18,7 @@
 
 # Descripción
 
-Este circuito mantiene **un LED encendido infinitamente**. Es por tanto un circuito equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). PERO se implementa de una manera diferente, utilizando el concepto de **etiqueta**
+Este circuito mantiene **un LED encendido infinitamente**. Es por tanto un circuito **equivalente** a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). PERO se implementa de una manera diferente, utilizando el concepto de **etiqueta**
 
 Una etiqueta es un elemento FICTICIO que representa **un cable**. El extremo izquierdo del cable se implementa con lo que llamamos la **etiqueta de salida**, accesible desde icestudio en el menú `basic/output label` (Por eso llamamos a este bloque `basic.output label`
 
