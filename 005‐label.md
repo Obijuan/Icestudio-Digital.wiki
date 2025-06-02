@@ -7,5 +7,7 @@
 
 # Ficha: Etiquetas
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.svg)  
+
  🚧 TODO 🚧  
 
