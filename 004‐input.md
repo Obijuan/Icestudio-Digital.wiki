@@ -24,7 +24,7 @@ Este circuito **lee** información digital (bits) desde el **pin de entrada** y 
 
 El resultado es que se muestra en el LED de salida el estado del **pulsador** de entrada. Cuando el pulsador NO está apretado, se introduce un `0` por la entrada y por tanto el LED estará **apagado**. Por contra, al **apretar el pulsador** se introduce un `1` por la entrada y se **enciende** el LED
 
-Matemáticamente lo podemos describir como $ LED = BOTON $
+Matemáticamente lo podemos describir como $LED = BOTON$
 
 Este es el primer circuito que **lee información del exterior** 
 
