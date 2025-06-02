@@ -27,6 +27,12 @@ El circuito **paralell** se construye mediante **dos circuitos** [ax-bit1](https
 
 # Principio de superposición (o paralelismo)
 
+* 🚧 TODO 🚧: ¿Demostración?  
+  1. ax-bit es un circuito válido
+  2. ax-bit es un circuito válido
+  3. Pines diferentes
+  4. Conclusión: El circuito ax-bit1 // ax-bit es válido (Donde // significa que están los dos circuitos en paralelo)  
+
 # Cronograma
 
 
