@@ -1,6 +1,5 @@
 🚧 TODO 🚧
 
-- [ ] 007-Dup
 - [ ] 008-label-dup: Etiqueta + duplicación
 - [ ] 009-3Labels: Etiqueta con 2 puntos de salidad
   * Regla: Solo una etiqueta de entrada por cable. Pero todas las etiquetas de salida que se quieran (con mismo nombre)
