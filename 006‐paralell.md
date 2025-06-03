@@ -7,6 +7,12 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de superposición o paralelismo](#principio-de-superposici%C3%B3n-o-paralelismo)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+
 
 # Ficha: Paralelismo
 
@@ -54,6 +60,8 @@ El cronograma de este circuito es igual al del circuito [ax-bit1](https://github
 
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
+* **Paralelismo**: Capacidad para ejecutar acciones simultáneamente
+* **Principio de paralelismo**: Construcción de circuitos más complejos a partir de otros más simples, colocándolos uno al lado del otro en la misma FPGA, de forma que se ejecutan simultáneamente
 
 # Enlaces
 
