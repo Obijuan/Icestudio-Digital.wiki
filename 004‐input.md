@@ -51,6 +51,10 @@ En el diagrama se ha representado una **transición** desde el botón NO apretad
 
 Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. Ambas señales son iguales
 
+# Tabla de verdad
+
+TODO
+
 # Recursos
 
 | Recurso  | Candidad | Máximo | Descripcioin |
