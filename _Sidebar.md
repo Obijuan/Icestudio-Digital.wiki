@@ -10,6 +10,7 @@
 004. [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)  
 005. [label](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label)  
 006. [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)  
+007. []()  
 
 🚧 TODO 🚧  
 
