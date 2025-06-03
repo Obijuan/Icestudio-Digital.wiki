@@ -27,11 +27,19 @@ El circuito **paralell** se construye mediante **dos circuitos** [ax-bit1](https
 
 # Principio de superposición (o paralelismo)
 
-* 🚧 TODO 🚧: ¿Demostración?  
-  1. ax-bit es un circuito válido
-  2. ax-bit es un circuito válido
-  3. Pines diferentes
-  4. Conclusión: El circuito ax-bit1 // ax-bit es válido (Donde // significa que están los dos circuitos en paralelo)  
+El **principio de superposición**, también llamado **principio de paralelismo**, nos permite combinar circuitos para obtener otros más complejos. Este principio se puede enunciar mediante la siguiente **regla**
+
+* **Principio de superposicion**:
+  * A es un circuito válido (y por tanto tiene al menos una salida a)
+  * B es un circuito válido (y por tanto tiene al menos una salida b)
+  * La salida `a` es diferente a la `b`
+  * **ENTONCES**: El circuito C = A // B es un circuito válido
+
+La operación `//` significa "Poner un circuito en paralelo con otro", es decir, uno al lado del otro
+
+Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) con salida `D0`, que sabemos que es válido porque ya lo hemos construido y probado. Tenemos también otro circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) independiente, con salida `D1`. Como `D0` es diferente a `D1`, ENTONCES podemos construir el circuito `paralell` que permite encender 2 LEDs. Este circuito es válido
+
+
 
 # Cronograma
 
