@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito LEDBTN](#circuito-ledbtn)  
 * [Cronograma](#cronograma)  
+* [Tabla de verdad](#tabla-de-verdad)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos)  
 * [Enlaces](#enlaces)  
