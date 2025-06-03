@@ -1,4 +1,4 @@
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label) | Navegar por los circuitos | 🔵  |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)  |
 |----|----|---| 
 
 # Contenido
