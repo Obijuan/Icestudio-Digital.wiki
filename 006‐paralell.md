@@ -51,9 +51,9 @@ Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del c
 
 # Circuito 2LEDON-INF
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+Esta es la **primera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
 
 # Cronograma
 
