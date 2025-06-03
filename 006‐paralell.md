@@ -72,6 +72,7 @@ Conceptos nuevos que no estaban en los circuitos anteriores:
 
 * **Paralelismo**: Capacidad para ejecutar acciones simultáneamente
 * **Principio de paralelismo**: Construcción de circuitos más complejos a partir de otros más simples, colocándolos uno al lado del otro en la misma FPGA, de forma que se ejecutan simultáneamente
+* **Circuito 2LEDON-INF**: Un circuito que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
 # Enlaces
 
