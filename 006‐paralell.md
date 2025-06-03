@@ -39,20 +39,16 @@ La operación `//` significa "Poner un circuito en paralelo con otro", es decir,
 
 Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) con salida `D0`, que sabemos que es válido porque ya lo hemos construido y probado. Tenemos también otro circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) independiente, con salida `D1`. Como `D0` es diferente a `D1`, ENTONCES podemos construir el circuito `paralell` que permite encender 2 LEDs. Este circuito es válido
 
-
-
 # Cronograma
 
-
+El cronograma de este circuito es igual al del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1), pero incorporando las dos salidas `D0` y `D1`, que están siempre a `1`
 
 # Recursos
 
-| Recurso  | Candidad | Máximo | Descripcioin |
+| Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  1       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
-
-
 
 # Conceptos nuevos
 
