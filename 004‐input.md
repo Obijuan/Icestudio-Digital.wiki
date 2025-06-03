@@ -54,7 +54,14 @@ Esta señal de entrada **SW1** se refleja automáticamente en la salida **D0**. 
 
 # Tabla de verdad
 
-TODO
+La tabla de verdad describe el comportamiento de los circuitos **combinacionales**, que son aquellos que realizan manipulaciones y transporte de los bits, pero que NO almacen información en su interior. Por ello, sus **salidas**, en un instante dado, sólo dependen de lo que llegue por la entrada en ese instante
+
+Este comportamiento se describe muy fćilmente con las tablas de verdad, que nos indican las salidas del circuito a partir de sus entradas. El circuito representado aquí es el **circuito combinacional más simple**, que está formado sólo por un únic **caable** que conecta directamente la entrada con la salida
+
+| SW1 |  D0 | Descripción |
+|-----|-----|-------------|
+|  0  |  0  | Boton no pulsado -> Led apagado |
+|  1  |  1  | Botón pulsado -> Led encendido  |
 
 # Recursos
 
@@ -70,9 +77,11 @@ Este circuito consume **2 celdas IO** porque tiene 2 pines en total: uno de entr
 Conceptos nuevos que no estaban en los circuitos anteriores:
 
 * **Pin de entrada**. Lugar por el que entra información digital a nuestros circuitos, desde el exterior
+* **Tabla de verdad**. Tabla que describe el valor de las salidas del circuito en función de sus entradas
 * **Pulsador digital**. Dispositivo que genera bits para nuestros circuitos. Si NO está apretado, produce un `0`. Si está apretado genera un `1` 
 * **Basic.input**. Bloque de Icestudio para incorporar un pin de entrada
 * **SW1**. Nombre del pulsador 1 de la placa Alhambra-II
+
 
 # Enlaces
 
