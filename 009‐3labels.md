@@ -5,6 +5,7 @@
 
 * [Ficha: Etiqueta con dos conexiones](#ficha-etiqueta-con-dos-conexiones)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Etiqueta con dos conexiones
 
@@ -14,6 +15,15 @@
 
 * **Circuito Icestudio**: [3labels.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/3labels.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/3labels.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/3labels.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/3labels.png?raw=true))  
+
+# Descripción
+
+Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell) y consume los **mismos recursos**
+
+Está implementado de una manera diferente, mediante una **etiqueta** con **2 conexiones**. Cuando definimos una **etiqueta** necesitamos al menos 2 bloques de etiqueta: uno situado a la izquierda y otro a la derecha, ambos con el **mismo nombre**. Podemos añadir más etiquetas en la derecha (etiquetas de entrada), con el mismo nombre. Cada una de ellas representa **una conexión**. Cada nueva conexión es una **duplicación de bits**, exactamente igual que como lo hacemos con los **puntos de conexion** y los **cables**
+
+# Regla de definición de etiquetas
+
 
 🚧 TODO 🚧
 
