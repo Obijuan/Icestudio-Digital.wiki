@@ -12,7 +12,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.png?raw=true))  
+* **Circuito Icestudio**: [label-dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.png?raw=true))  
 
 🚧 TODO 🚧  
