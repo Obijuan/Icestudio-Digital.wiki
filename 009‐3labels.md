@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Etiqueta con dos conexiones](#ficha-etiqueta-con-dos-conexiones)  
+
 # Ficha: Etiqueta con dos conexiones
 
 🚧 TODO 🚧
