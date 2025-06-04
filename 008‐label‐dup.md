@@ -6,6 +6,7 @@
 * [Ficha: Etiqueta con duplicación de bits](#ficha-etiqueta-con-duplicaci%C3%B3n-de-bits)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Construcción del circuito](#construcci%C3%B3n-del-circuito)  
 
 
 # Ficha: Etiqueta con duplicación de bits
@@ -26,6 +27,8 @@ Está implementado de una manera diferente, mediante una **etiqueta** que define
 En este circuito NO se introducen ni principios ni conceptos nuevos. Es una aplicación directa del **principio de duplicación de bits**. Para la construcción de este circuito partimos del circuito [label](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label) y luego lo extendemos conectando una salida adicional, utilizando el **principio de duplicación de bits** enunciado en el circuito [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/007%E2%80%90Dup)   
 
 # Construcción del circuito
+
+Este es el primer circuito que podemos construir a partir de circuitos primitivos definidos previamente. Es por tanto un **circuito derivado**
 
 Los **principios fundamentales de construcción** de este circuito se pueden definir mediante el siguiente **razonamiento**, o **reglas de producción**
 
