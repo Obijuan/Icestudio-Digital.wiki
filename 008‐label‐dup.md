@@ -3,6 +3,8 @@
 
 # Contenido
 
-# Ficha: xxxx
+# Ficha: Etiqueta con duplicación de bits
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg)  
 
 🚧 TODO 🚧  
