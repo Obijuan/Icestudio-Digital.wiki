@@ -4,9 +4,15 @@
 # Contenido
 
 * [Ficha: Etiqueta con duplicación de bits](#ficha-etiqueta-con-duplicaci%C3%B3n-de-bits)  
+* [Descargas](#descargas)  
 
 # Ficha: Etiqueta con duplicación de bits
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg)  
+
+# Descargas
+
+* **Circuito Icestudio**: [dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/007-dup/dup.png?raw=true))  
 
 🚧 TODO 🚧  
