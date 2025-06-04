@@ -7,6 +7,13 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Varias etiquetas](#varias-etiquetas)  
+* [Circuito 2LEDON-INF](#circuito-2ledon-inf)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Etiqueta con dos conexiones
 
@@ -25,7 +32,7 @@ Está implementado de una manera diferente, mediante una **etiqueta** con **2 co
 
 # Varias etiquetas
 
-Un par de etiquetas, con el mismo nombre, una a la izquierda y otra a la derecha representan una conexión mediante un cable. Pero podemos añadir etiquetas en la derecha (etiquetas de entrada), con el mismo nombre, para realizar más conexiones
+Un par de etiquetas, con el **mismo nombre**, una a la izquierda y otra a la derecha representan una **conexión mediante un cable**. Pero podemos añadir etiquetas en la derecha (etiquetas de entrada), con el mismo nombre, para realizar más conexiones
 
 La **regla importante** es:  En una **conexión múltiple**, con varias etiquetas con el mismo nombre, **SÓLO PUEDE HABER UNA** en la izquierda, y todas las que se quieran en la derecha
 
@@ -33,5 +40,40 @@ En esta figura se muestra un ejemplo del establecimiento de 3 conexiones, utiliz
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/etiquetas-01.svg)  
 
-🚧 TODO 🚧
+# Circuito 2LEDON-INF
+
+Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+
+# Cronograma
+
+El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+Conceptos nuevos que no estaban en los circuitos anteriores:
+
+* **Regla de etiquetas**: En una conexión múltiple, sólo puede haber una etiqueta en la izquierda (etiqueta de salida) y todas las que se quieran a la derecha (etiquetas de entrada)
+
+# Enlaces
+
+* Ninguno a destacar
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
