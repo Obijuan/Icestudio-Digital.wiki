@@ -25,7 +25,11 @@ Está implementado de una manera diferente, mediante una **etiqueta** con **2 co
 
 # Varias etiquetas
 
+Un par de etiquetas, con el mismo nombre, una a la izquierda y otra a la derecha representan una conexión mediante un cable. Pero podemos añadir etiquetas en la derecha (etiquetas de entrada), con el mismo nombre, para realizar más conexiones
 
+La **regla importante** es:  En una **conexión múltiple**, con varias etiquetas con el mismo nombre, **SÓLO PUEDE HABER UNA** en la izquierda, y todas las que se quieran en la derecha
+
+En esta figura se muestra un ejemplo del establecimiento de 3 conexiones, utilizando etiquetas y cables. Ambos circuitos son equivalentes
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/009-3labels/etiquetas-01.svg)  
 
