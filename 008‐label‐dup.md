@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Construcción del circuito](#construcci%C3%B3n-del-circuito)  
+* [Circuito 2LEDON-INF](#circuito-2ledon-inf)  
 
 
 # Ficha: Etiqueta con duplicación de bits
@@ -35,6 +36,12 @@ Los **principios fundamentales de construcción** de este circuito se pueden def
 * Hipótesis 1: Circuito primitivo *label*
 * Hipótesis 2: Regla *dup*
 * Acción: Aplicar Hipótesis 2 en la etiqueta derecha de 1
-* RESULTADO: Circuito *label-dup*
+* **RESULTADO**: Circuito *label-dup*
+
+# Circuito 2LEDON-INF
+
+Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
 
 🚧 TODO 🚧  
