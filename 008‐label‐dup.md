@@ -8,7 +8,12 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Construcción del circuito](#construcci%C3%B3n-del-circuito)  
 * [Circuito 2LEDON-INF](#circuito-2ledon-inf)  
-
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Etiqueta con duplicación de bits
 
@@ -43,5 +48,37 @@ Los **principios fundamentales de construcción** de este circuito se pueden def
 Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+
+# Cronograma
+
+El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+Conceptos nuevos que no estaban en los circuitos anteriores:
+
+* **Circuito derivado**: Circuito construido a partir de otros circuitos más fundamentales (primitivos) definidos anterioremente
+
+# Enlaces
+
+* Ninguno a destacar
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
 
 🚧 TODO 🚧  
