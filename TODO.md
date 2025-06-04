@@ -1,7 +1,4 @@
 🚧 TODO 🚧
-
-- [ ] 009-3Labels: Etiqueta con 2 puntos de salida
-  * Regla: Solo una etiqueta de entrada por cable. Pero todas las etiquetas de salida que se quieran (con mismo nombre)
 - [ ] 010-ax-not: Puerta not con pin de entrada en boton. Salida LED. En comentarios hablar sobre casos particulares: 0->not, 1->not
 - [ ] 011-not0: Un bit0 que atraviesa una Not. Usarlo para explicar LA SIMPLIFICACION!
 - [ ] 012-ax-and: Usar dos pulsadores y un LED
