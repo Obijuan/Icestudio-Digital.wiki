@@ -6,7 +6,7 @@
 * [Ficha: Etiqueta con dos conexiones](#ficha-etiqueta-con-dos-conexiones)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Regla de definición de etiquetas](#regla-de-definici%C3%B3n-de-etiquetas)  
+* [Varias etiquetas](#varias-etiquetas)  
 
 # Ficha: Etiqueta con dos conexiones
 
