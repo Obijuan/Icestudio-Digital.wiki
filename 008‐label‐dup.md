@@ -5,6 +5,8 @@
 
 * [Ficha: Etiqueta con duplicación de bits](#ficha-etiqueta-con-duplicaci%C3%B3n-de-bits)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+
 
 # Ficha: Etiqueta con duplicación de bits
 
@@ -14,5 +16,22 @@
 
 * **Circuito Icestudio**: [label-dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.png?raw=true))  
+
+# Descripción
+
+Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell) y consume los **mismos recursos**
+
+Está implementado de una manera diferente, mediante una **etiqueta** que define el cable **on**. De la etiqueta derecha se sacan dos cables, uno hacia `D1' y otro hacia `D0`
+
+En este circuito NO se introducen ni principios ni conceptos nuevos. Es una aplicación directa del **principio de duplicación de bits**. Para la construcción de este circuito partimos del circuito [label](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label) y luego lo extendemos conectando una salida adicional, utilizando el **principio de duplicación de bits** enunciado en el circuito [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/007%E2%80%90Dup)   
+
+# Construcción del circuito
+
+Los **principios fundamentales de construcción** de este circuito se pueden definir mediante el siguiente **razonamiento**, o **reglas de producción**
+
+* Hipótesis 1: Circuito primitivo *label*
+* Hipótesis 2: Regla *dup*
+* Acción: Aplicar Hipótesis 2 en la etiqueta derecha de 1
+* RESULTADO: Circuito *label-dup*
 
 🚧 TODO 🚧  
