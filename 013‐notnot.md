@@ -24,6 +24,11 @@ Cuando el pulsador NO está apretado, se recibe un `0` por la entrada. Al pasar 
 
 Matemáticamente, si llamamos *a* al bit de entrada que llega del pulsador, podemos describir el circuito con la ecuación $LED=\overline{\overline{a}}$
 
+En lógica de circuito, describimos esta propiedad como $\overline{\overline{a}}=a$. Verbalmente se diría así: "Si negamos un bit dos veces, volvemos a obtener el mismo bit inicial"
+
+# Circuito real
+
+
 
 🚧 TODO 🚧
 
