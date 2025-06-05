@@ -6,6 +6,7 @@
 * [Ficha: Elemento primitivo: NOT](#ficha-elemento-primitivo-not)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [La puerta NOT](#la-puerta-not)  
 
 # Ficha: Elemento primitivo: NOT
 
