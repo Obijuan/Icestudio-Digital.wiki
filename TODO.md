@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 011-not0: Un bit0 que atraviesa una Not. Usarlo para explicar LA SIMPLIFICACION!
 - [ ] 012-ax-and: Usar dos pulsadores y un LED
 - [ ] 013-enable: Principio de enable. Una entrada boton. La otra un bitk con parametro ENABLE
 - [ ] 014-ax-or: Dos pulsadores y un LED
