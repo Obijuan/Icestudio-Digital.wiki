@@ -51,7 +51,7 @@ PERO en la lógica Booleana de los circuitos la notación que utilizamos es $\ov
 
 # Puerta NOT en Icestudio
 
-En **Icestudio** la 
+En **Icestudio** la puerta NOT se encuentra en la colección [iceGates](https://github.com/FPGAwars/iceGates/wiki). Por ello la denotamos como `icegates.not`
 
 
 🚧 TODO 🚧
