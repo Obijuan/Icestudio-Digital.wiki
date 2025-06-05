@@ -10,6 +10,7 @@
 * [Puerta NOT en Icestudio](#puerta-not-en-icestudio)  
 * [Circuito LEDOFFBTN](#circuito-ledoffbtn)  
 * [Cronograma](#cronograma)  
+* [Tabla de verdad](#tabla-de-verdad)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
@@ -74,6 +75,14 @@ En el cronograma de este circuito la señal de salida está situada en la parte 
 
 Observamos que en todo momento la señal de salida `D0` es justo la negada de `SW1`. Gráficamente el negado significa que la señal está volteada verticalmente (Vertical flip)
 
+# Tabla de verdad
+
+Esta es la **tabla de verdad** de la **puerta NOT**, que describe **completamente** su funcionamiento
+
+| SW1 |  D0 | Descripción |
+|-----|-----|-------------|
+|  0  |  1  | Boton no pulsado -> Led encendido |
+|  1  |  0  | Botón pulsado -> Led apagado  |
 
 🚧 TODO 🚧
 
