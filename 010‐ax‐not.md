@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Elemento primitivo: NOT](#ficha-elemento-primitivo-not)  
+
 # Ficha: Elemento primitivo: NOT
 
 🚧 TODO 🚧
