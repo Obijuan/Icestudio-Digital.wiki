@@ -12,7 +12,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [3labels.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.ice?raw=true)  
+* **Circuito Icestudio**: [ax-not.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.png?raw=true))  
 
 🚧 TODO 🚧
