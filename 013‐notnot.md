@@ -8,6 +8,11 @@
 * [Descripción](#descripci%C3%B3n) 
 * [Principio de la doble NOT](#principio-de-la-doble-not)  
 * [Circuito real](#circuito-real)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 # Ficha: Principio de la doble negación
@@ -39,6 +44,32 @@ En este circuito se cumplen las premisas del **principio de la doble NOT**, por 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/simplificacion-01.svg)  
 
+# Circuito LEDBTN
 
-🚧 TODO 🚧
+Este circuito es la **segunda implementación** del circuito LEDBTN, que controla un LED con el pulsador
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Principio de la doble NOT**: Dos puertas NOT en serie se sustituyen por un cable
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
