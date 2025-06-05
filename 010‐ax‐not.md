@@ -9,6 +9,12 @@
 * [La puerta NOT](#la-puerta-not)  
 * [Puerta NOT en Icestudio](#puerta-not-en-icestudio)  
 * [Circuito LEDOFFBTN](#circuito-ledoffbtn)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Elemento primitivo: NOT
 
@@ -59,6 +65,15 @@ En **Icestudio** la puerta NOT se encuentra en la colección [iceGates](https://
 El circuito abstracto LEDOFFBTN tiene una entrada y una salida. Por su entrada se conecta un pulsador y por su salida un LED. El comportamiento es el descrito en esta ficha: Apagar el LED al apretar el pulsador
 
 El circuito **ax-not** es la primera implementación de **LEDOFFBTN**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ledoffbtn.svg)  
+
+# Cronograma
+
+En el cronograma de este circuito la señal de salida está situada en la parte superior (`D0`) y la señal de entrada (`SW1`) en la inferior. Durante los primeros 3 ciclos el pulsador NO está apretado, por lo que `SW1` es `0`, y su salida es `1`. A partir del cuarto ciclo, el pulsador se ha apretado por lo que `SW1` es `1` y por tanto la salida cambia a `0`
+
+Observamos que en todo momento la señal de salida `D0` es justo la negada de `SW1`. Gráficamente el negado significa que la señal está volteada verticalmente (Vertical flip)
+
 
 🚧 TODO 🚧
 
