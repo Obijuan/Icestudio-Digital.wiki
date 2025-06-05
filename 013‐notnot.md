@@ -6,6 +6,7 @@
 * [Ficha: Principio de la doble negación](#ficha-principio-de-la-doble-negaci%C3%B3n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
+* [Circuito real](#circuito-real)  
 
 # Ficha: Principio de la doble negación
 
