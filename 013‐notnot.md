@@ -6,7 +6,9 @@
 * [Ficha: Principio de la doble negación](#ficha-principio-de-la-doble-negaci%C3%B3n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
+* [Principio de la doble NOT](#principio-de-la-doble-not)  
 * [Circuito real](#circuito-real)  
+
 
 # Ficha: Principio de la doble negación
 
@@ -29,8 +31,13 @@ En lógica de circuito, describimos esta propiedad como $\overline{\overline{a}}
 
 # Principio de la doble NOT
 
+Si en un circuito tenemos **dos puertas NOT en serie**, el sintetizador las elimina y las sustituye por un **cable**
+
 # Circuito real
 
+En este circuito se cumplen las premisas del principio de la doble NOT, por lo que el **circuito real** es un cable que une la entrada con la salida. Es decir, que el circuito real es [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+
+(Dibujo)  
 
 
 🚧 TODO 🚧
