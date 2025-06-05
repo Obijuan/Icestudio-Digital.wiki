@@ -38,6 +38,15 @@ El **comportamiento** de este operador lo podemos definir así:
 * not(0) = 1
 * not(1) = 0
 
+En el mundo de **la lógica matemática**, esta operación se representa mediante el símbolo ¬. Así por ejemplo, si la variable `a` representa un bit, entonces `¬a` es su negado
+
+* ¬0 = 1
+* ¬1 = 0
+
+PERO en la lógica Booleana de los circuitos la notación que utilizamos es $\overline{a}$  
+
+* $\overline{0}=1$
+* $\overline{1}=0$
 
 
 🚧 TODO 🚧
