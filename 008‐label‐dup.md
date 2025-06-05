@@ -68,7 +68,7 @@ Conceptos nuevos que no estaban en los circuitos anteriores:
 
 # Enlaces
 
-* Ninguno a destacar
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
 
 # Autor
 
