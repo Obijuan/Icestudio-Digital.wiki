@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [La puerta NOT](#la-puerta-not)  
+* [Puerta NOT en Icestudio](#puerta-not-en-icestudio)  
 
 # Ficha: Elemento primitivo: NOT
 
