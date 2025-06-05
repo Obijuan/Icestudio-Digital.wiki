@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 012-not1: Negación del Bit constante 1
 - [ ] 013-ax-and: Usar dos pulsadores y un LED
 - [ ] 014-enable: Principio de enable. Una entrada boton. La otra un bitk con parametro ENABLE
 - [ ] 015-ax-or: Dos pulsadores y un LED
