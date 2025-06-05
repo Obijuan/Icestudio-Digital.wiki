@@ -13,7 +13,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [not1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/012-not1/not1.ice?raw=true)  
+* **Circuito Icestudio**: [notnot.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.png?raw=true))  
 
 # Descripción
