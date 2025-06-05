@@ -27,6 +27,8 @@ Matemáticamente, si llamamos *a* al bit de entrada que llega del pulsador, pode
 
 En lógica de circuito, describimos esta propiedad como $\overline{\overline{a}}=a$. Verbalmente se diría así: "Si negamos un bit dos veces, volvemos a obtener el mismo bit inicial"
 
+# Principio de la doble NOT
+
 # Circuito real
 
 
