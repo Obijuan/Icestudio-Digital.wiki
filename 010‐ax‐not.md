@@ -48,6 +48,10 @@ PERO en la lógica Booleana de los circuitos la notación que utilizamos es $\ov
 * $\overline{0}=1$
 * $\overline{1}=0$
 
+# Puerta NOT en Icestudio
+
+En **Icestudio** la 
+
 
 🚧 TODO 🚧
 
