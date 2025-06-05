@@ -84,5 +84,14 @@ Esta es la **tabla de verdad** de la **puerta NOT**, que describe **completament
 |  0  |  1  | Boton no pulsado -> Led encendido |
 |  1  |  0  | Botón pulsado -> Led apagado  |
 
+# Recursos
+
+Este circuito consume 2 celdas de entrada/salida porque tiene 2 pines (uno de entrada y otro de salida). Utiliza en total 3 celdas lógicas para la implementación de la puerta NOT. Esto NO significa que cada puerta not ocupe 3 celdas. Significa que al menos necesitamos 3 celdas para implementar este circuito con una NOT y las conexiones a los pines de entrada/salida
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
 🚧 TODO 🚧
 
