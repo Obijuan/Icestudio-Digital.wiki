@@ -3,6 +3,9 @@
 
 # Contenido
 
+* [Ficha: Principio de la doble negación](#ficha-principio-de-la-doble-negaci%C3%B3n)  
+
+
 # Ficha: Principio de la doble negación
 
 🚧 TODO 🚧
