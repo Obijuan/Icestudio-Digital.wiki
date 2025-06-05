@@ -33,7 +33,7 @@ Cuando el usuario aprieta el botón, `SW1=1`. Por la entrada de la **NOT** llega
 
 La puerta NOT es un **componente combinacional**. Esto significa que su salida cambia en cuanto llega un nuevo valor por su entrada. NO tiene que esperar a ningún reloj externo, ni tampoco recuerda nada de lo que pasó en el pasado. Representa el concepto de **operador** (o función). A partir de una entrada genera una salida. Da igual lo que haya ocurrido en el pasado. La salida sólo depende de lo que llegue por su entrada
 
-El comportamiento de este operador lo podemos definir así:
+El **comportamiento** de este operador lo podemos definir así:
 
 * not(0) = 1
 * not(1) = 0
