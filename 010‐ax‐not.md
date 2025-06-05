@@ -56,6 +56,9 @@ En **Icestudio** la puerta NOT se encuentra en la colección [iceGates](https://
 
 # Circuito LEDOFFBTN
 
+El circuito abstracto LEDOFFBTN tiene una entrada y una salida. Por su entrada se conecta un pulsador y por su salida un LED. El comportamiento es el descrito en esta ficha: Apagar el LED al apretar el pulsador
+
+El circuito **ax-not** es la primera implementación de **LEDOFFBTN**
 
 🚧 TODO 🚧
 
