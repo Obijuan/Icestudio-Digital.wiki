@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [La puerta NOT](#la-puerta-not)  
 * [Puerta NOT en Icestudio](#puerta-not-en-icestudio)  
+* [Circuito LEDOFFBTN](#circuito-2ledon-inf)  
 
 # Ficha: Elemento primitivo: NOT
 
@@ -52,6 +53,8 @@ PERO en la lógica Booleana de los circuitos la notación que utilizamos es $\ov
 # Puerta NOT en Icestudio
 
 En **Icestudio** la puerta NOT se encuentra en la colección [iceGates](https://github.com/FPGAwars/iceGates/wiki). Por ello la denotamos como `icegates.not`
+
+# Circuito LEDOFFBTN
 
 
 🚧 TODO 🚧
