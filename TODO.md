@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 010-ax-not: Puerta not con pin de entrada en boton. Salida LED. En comentarios hablar sobre casos particulares: 0->not, 1->not
 - [ ] 011-not0: Un bit0 que atraviesa una Not. Usarlo para explicar LA SIMPLIFICACION!
 - [ ] 012-ax-and: Usar dos pulsadores y un LED
 - [ ] 013-enable: Principio de enable. Una entrada boton. La otra un bitk con parametro ENABLE
