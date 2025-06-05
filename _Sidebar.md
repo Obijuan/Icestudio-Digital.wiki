@@ -15,6 +15,7 @@
 009. [3labels](https://github.com/Obijuan/Icestudio-Digital/wiki/009%E2%80%903labels)  
 010. [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/010%E2%80%90ax%E2%80%90not)  
 011. [not0](https://github.com/Obijuan/Icestudio-Digital/wiki/011%E2%80%90not0)  
+012. [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/011%E2%80%90not1)  
 
 🚧 TODO 🚧  
 
