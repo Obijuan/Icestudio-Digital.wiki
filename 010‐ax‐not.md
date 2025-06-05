@@ -24,7 +24,9 @@ El circuito mantiene **encendido** un LED. Al apretar el pulsador `SW1`, este LE
 
 Este es el **funcionamiento** del circuito:
 
-Cuando arranca el circuito, 
+Cuando arranca el circuito, el usuario no ha apretado el pulsador, por lo que `SW1=0`. La entrada de la puerta **NOT** recibe un `0` que se convierte en un `1` a su salida, lo que provoca que el LED se encienda
+
+Cuando el usuario aprieta el botón, `SW1=1`. Por la entrada de la **NOT** llega `1` y genera `0` a su salida, por lo que el LED se apaga
 
 🚧 TODO 🚧
 
