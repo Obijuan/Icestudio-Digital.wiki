@@ -93,5 +93,28 @@ Este circuito consume 2 celdas de entrada/salida porque tiene 2 pines (uno de en
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
+# Conceptos nuevos
+
+Conceptos nuevos que no estaban en los circuitos anteriores:
+
+* **Puerta NOT**. Elemento primitivo para **manipular** bits. Obtiene el negado de un bit
+* **Icegates**. Colección de icestudio con puertas lógicas. Entre ellas la puerta NOT
+* **icegates.not**. Bloque de Icestudio que implementa la puerta NOT
+* **Circuito combinacional**: Circuito que realiza una **operación** sobre sus bits de entrada, según llegan, sin tener en cuenta lo que ha ocurrido en el pasado. Son circuitos **sin memoria**. Sólo trabajan en el presente, haciendo la operación correspondiente
+
+# Enlaces
+
+* [Colección iceGates]([iceGates](https://github.com/FPGAwars/iceGates/wiki)): Colección de Icestudio con puertas lógicas. Entre ellas la puerta NOT
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
 🚧 TODO 🚧
 
