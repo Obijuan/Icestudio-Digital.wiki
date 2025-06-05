@@ -8,7 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [La puerta NOT](#la-puerta-not)  
 * [Puerta NOT en Icestudio](#puerta-not-en-icestudio)  
-* [Circuito LEDOFFBTN](#circuito-2ledon-inf)  
+* [Circuito LEDOFFBTN](#circuito-ledoffbtn)  
 
 # Ficha: Elemento primitivo: NOT
 
