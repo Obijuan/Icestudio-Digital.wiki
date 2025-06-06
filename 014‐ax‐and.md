@@ -65,11 +65,13 @@ En **Icestudio** la puerta AND se encuentra en la colección [iceGates](https://
 
 # Circuito LEDAND2BTN
 
-El circuito abstracto LEDAND2BTN tiene dos entradas y una salida. Sus dos entradas están conectadas a pulsadores, y la salida a un LED. El comportamiento es el mismo descrito en esta ficha: Sólo se entiende el LED cuando AMBOS pulsadores están apretados
+El circuito abstracto **LEDAND2BTN** tiene dos entradas y una salida. Sus dos entradas están conectadas a pulsadores, y la salida a un LED. El comportamiento es el mismo descrito en esta ficha: Sólo se entiende el LED cuando AMBOS pulsadores están apretados
 
 En esta figura se muestra gráficametne su funcionamiento:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ledand2btn.svg)  
+
+El circuito **ax-and** es la **una implementación** de LEDAND2BTN
 
 # Cronograma
 
