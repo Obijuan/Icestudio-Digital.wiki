@@ -3,4 +3,4 @@
 
 🚧 TODO 🚧
 
-* Principi de enable
+* Principio de enable
