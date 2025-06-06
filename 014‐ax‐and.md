@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n) 
 * [La puerta AND](#la-puerta-and)  
 * [Puerta AND en Icestudio](#puerta-and-en-icestudio)  
+* [Circuito LEDAND2BTN](#circuito-ledand2btn)  
 
 # Ficha: Elemento primitivo AND
 
