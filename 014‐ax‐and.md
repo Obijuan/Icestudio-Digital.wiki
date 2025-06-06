@@ -25,6 +25,30 @@ El circuito, cuando NO está apretado ningún pulsador, mantiene el **LED apagad
 
 # La puerta AND
 
+La puerta AND es un **componente combinacional**. Es el primer componente que tiene 2 entradas y una salida. Ambas entradas se combinan para generar su salida. Como es combinacional, el resultado depende únicamente del valor de sus entradas
+
+El **comportamiento** de la AND lo definimos indicando **todos sus casos posibles** de las entradas:
+
+* and(0,0) = 0
+* and(0,1) = 0
+* and(1,0) = 0
+* and(1,1) = 1
+
+En el mundo de **la lógica matemática**, esta operación se representa mediante el **símbolo ∧**. Si `a` y `b` son las variables booleanas que denotan las entradas de la AND, su salida se representa mediante $a∧b$:
+
+* 0 ∧ 0 = 0
+* 0 ∧ 1 = 0
+* 1 ∧ 0 = 0
+* 1 ∧ 1 = 1
+
+PERO en la **lógica Booleana** de los circuitos la notación que utilizamos es $a.b$, y denominamos a esta operación como **producto** (booleano)  
+
+* 0.0 = 0
+* 0.1 = 0
+* 1.0 = 0
+* 1.1 = 1
+
+Si bien la **operación AND** se aplica a **variables booleanas**, la llamamos **producto** porque se comporta exactamente igual que el **producto de números enteros** (Pero ¡OJO!, NO ES UNA OPERACIÓN DE MULTIPLICACIÓN!). Como regla nemotécnica es muy útil, porque la operación producto estándar la conocemos muy bien. Podemos decir que "Algo por cero es cero". "Uno por uno es uno". Con esas dos frases tenemos definido totalmente el comportamiento de AND
 
 
 
