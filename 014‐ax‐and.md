@@ -103,9 +103,11 @@ Este circuito tiene 2 pines de entrada y uno de salida, por ello consume 3 bloqu
 # Conceptos nuevos
 
 * **Puerta AND**: Elemento primitivo que realiza la operación booleana `a.b`
+* **Operación Booleana de multiplicación**. El producto booleana es el nombre dado a la operación AND, y se representa mediante `.`
 * **icegate.and2**: Bloque en Icestudio que implementa una puerta AND
 * **Combinación de bits**: Operación realizada en dos bits que produce como resultado un bit nuevo
 * **Circuito LEDAND2BTN**: Circuito que enciende un LED cuando se pulsan dos pulsadores a la vez
+
 
 # Enlaces
 
