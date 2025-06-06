@@ -10,6 +10,7 @@
 * [Puerta AND en Icestudio](#puerta-and-en-icestudio)  
 * [Circuito LEDAND2BTN](#circuito-ledand2btn)  
 * [Cronograma](#cronograma)  
+* [Tabla de verdad](#tabla-de-verdad)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
