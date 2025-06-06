@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 014-ax-and: Usar dos pulsadores y un LED
 - [ ] 015-enable: Principio de enable. Una entrada boton. La otra un bitk con parametro ENABLE
 - [ ] 016-ax-or: Dos pulsadores y un LED
 - [ ] 017-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
