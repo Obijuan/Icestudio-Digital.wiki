@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n) 
 * [Principio de la doble NOT](#principio-de-la-doble-not)  
 * [Circuito real](#circuito-real)  
+* [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
