@@ -73,11 +73,20 @@ En esta figura se muestra gráficametne su funcionamiento:
 
 # Cronograma
 
+La comprobación de la puerta AND se hace **manualmente** apretando pulsadores y comprobando el estado del LED de salida. En el cronograma se han dibujado todos los casos posibles, suponiendo que las entradas de la AND se han conectado a un **circuito de pruebas** (TestBench) que envía un valor diferente de las entradas en cada ciclo de reloj. Como en total hay 4 casos posibles, a partir del **ciclo 3** ya se ha completado la prueba. De los ciclos 4 al 7 se mantienen ambas entradas a `1`
 
+El funcionamiento de la AND se puede dividir en **dos casos**. El caso principal es cuando el LED se activa, y esto sólo ocurre cuando ambas entradas están a `1`. Es decir, que `SW1=1` y `SW2=1`. En el resto de casos el LED estará apagado
 
-🚧 TODO 🚧
+En los ciclos 0, 1 y 2 se prueban los casos `(SW2, SW1)`= `(0,0), (0,1) y (1,0) cuya salida es `0`. En el ciclo 3 y posteriores se prueba el caso `(1,1)`
 
 # Tabla de verdad
+
+| SW2 | SW1 | D0 | Descripción |
+|-----|-----|----|-------------|
+|  0  |  0  | 0  | Ningún botón apretado. LED apagado |
+|  0  |  1  | 0  | Botón 1 apretado. LED apagado  |
+|  1  |  0  | 0  | Botón 2 apretado. LED apagado  |
+|  1  |  1  | 1  | Botón 1 y 2 apagados. **LED encendido** |
 
 
 # Recursos
