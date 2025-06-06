@@ -1,10 +1,16 @@
 🚧 TODO 🚧
-- [ ] 015-enable: Principio de enable. Una entrada boton. La otra un bitk con parametro ENABLE
-- [ ] 016-ax-or: Dos pulsadores y un LED
-- [ ] 017-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
-- [ ] 018-ax-sysdff: Introducción del biestable del sistema. (MUY IMPORTANTE!). Cantidad de conceptos nuevos. El circuito que implementa es ESCALON0 (un escalon en ciclo 0). Primera señal variable. Concepto del tiempo. Dos instantes: ciclo 0 y ciclo 1. Funcionamiento sys-dff: captura muy rápido... todo el rato. Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
-- [ ] 019-tic0_not. Si añadimos not a ax-sysdff obtenemos un pulso unitario: tic, que comienza en ciclo 0. NO tengo claro si presentar ese circuito ahí o bien tirar hacia los contadores unarios...
-- [ ] 020-tic0. Otra implementacion de tic0, pero el parámetro del biestable sys-DFF. Esta será la implementacion canónica
-- [ ] 021-tic0_encaps. Principio de encapsulacion. Bloque tic-ini que genera un pulso inicial en el ciclo 0
-- [ ] 022-delay. Principio de retardo. Implementación con tic-ini
-- [ ] 023-delay_primitiv. Mimos circuito delay, pero implementado solo con elementos primitivos (des-encapsulacion)
+- [ ] 015-enable: Principio de enable. Caso de uso de la AND. Fragmento de circuito, con etiquetas
+- [ ] 016-intersec: Principio de intersección de señales. Caso de uso de la AND. Fragmento de circuito con etiquetas
+- [ ] 017-and0: Simplificación de deshabilitación. Una AND con una entrada a '0' constante se simplifica a un '0'
+- [ ] 018-and1: Simplificación de cable. Una AND con una entrada a '1' constante se simplifica a un cable (lo mismo que entra, sale)
+- [ ] 019-andk: Simplificación de disable/cable. META fragmento que engloba las dos anteriores. Una entrada con parametro EN
+- [ ] 020-ax-or: Dos pulsadores y un LED
+- [ ] 021-union: Principio de la unión. Caso de uso de la OR. Fragmento con etiquetas
+- [ ] 022-suma: Principio de la suma. Caso de uso de la OR. Agrupación de salidas (o de circuitos). ¿Fusión de entradas? PENSAR!. Igual este principio está englobado en el anterior. Pensar la diferencia o los casos de uso...
+- [ ] 023-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
+- [ ] 024-ax-sysdff: Introducción del biestable del sistema. (MUY IMPORTANTE!). Cantidad de conceptos nuevos. El circuito que implementa es ESCALON0 (un escalon en ciclo 0). Primera señal variable. Concepto del tiempo. Dos instantes: ciclo 0 y ciclo 1. Funcionamiento sys-dff: captura muy rápido... todo el rato. Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
+- [ ] 025-tic0_not. Si añadimos not a ax-sysdff obtenemos un pulso unitario: tic, que comienza en ciclo 0. NO tengo claro si presentar ese circuito ahí o bien tirar hacia los contadores unarios...
+- [ ] 026-tic0. Otra implementacion de tic0, pero el parámetro del biestable sys-DFF. Esta será la implementacion canónica
+- [ ] 027-tic0_encaps. Principio de encapsulacion. Bloque tic-ini que genera un pulso inicial en el ciclo 0
+- [ ] 028-delay. Principio de retardo. Implementación con tic-ini
+- [ ] 029-delay_primitiv. Mimos circuito delay, pero implementado solo con elementos primitivos (des-encapsulacion)
