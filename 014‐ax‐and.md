@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
 * [La puerta AND](#la-puerta-and)  
+* [Puerta AND en Icestudio](#puerta-and-en-icestudio)  
 
 # Ficha: Elemento primitivo AND
 
