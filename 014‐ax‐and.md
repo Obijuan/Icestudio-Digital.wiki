@@ -50,6 +50,8 @@ PERO en la **lógica Booleana** de los circuitos la notación que utilizamos es 
 
 Si bien la **operación AND** se aplica a **variables booleanas**, la llamamos **producto** porque se comporta exactamente igual que el **producto de números enteros** (Pero ¡OJO!, NO ES UNA OPERACIÓN DE MULTIPLICACIÓN!). Como regla nemotécnica es muy útil, porque la operación producto estándar la conocemos muy bien. Podemos decir que "Algo por cero es cero". "Uno por uno es uno". Con esas dos frases tenemos definido totalmente el comportamiento de AND
 
+# Puerta AND en Icestudio
+
 
 
 🚧 TODO 🚧
