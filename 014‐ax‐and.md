@@ -53,6 +53,6 @@ Si bien la **operación AND** se aplica a **variables booleanas**, la llamamos *
 
 # Puerta AND en Icestudio
 
-
+En **Icestudio** la puerta AND se encuentra en la colección [iceGates](https://github.com/FPGAwars/iceGates/wiki). Como tiene 2 entradas, lo denotamos como `icegates.and2`
 
 🚧 TODO 🚧
