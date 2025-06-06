@@ -72,15 +72,21 @@ En esta figura se muestra gráficametne su funcionamiento:
 
 # Cronograma
 
+
+
 🚧 TODO 🚧
+
+# Tabla de verdad
 
 
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  1       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
+
+Este circuito tiene 2 pines de entrada y uno de salida, por ello consume 3 bloques de E/S
 
 # Conceptos nuevos
 
