@@ -62,6 +62,7 @@ El circuito abstracto LEDAND2BTN tiene dos entradas y una salida. Sus dos entrad
 
 En esta figura se muestra gráficametne su funcionamiento:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ledand2btn.svg)  
+
 
 🚧 TODO 🚧
