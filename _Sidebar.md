@@ -18,6 +18,7 @@
 012. [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/012%E2%80%90not1)  
 013. [notnot](https://github.com/Obijuan/Icestudio-Digital/wiki/013%E2%80%90notnot)  
 014. [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/014%E2%80%90ax%E2%80%90and)  
+015. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/015%E2%80%90enable)  
 
 🚧 TODO 🚧  
 
