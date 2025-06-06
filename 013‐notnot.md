@@ -48,6 +48,10 @@ En este circuito se cumplen las premisas del **principio de la doble NOT**, por 
 
 Este circuito es la **segunda implementación** del circuito LEDBTN, que controla un LED con el pulsador
 
+# Cronograma
+
+El cronograma es el mismo que el del circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
