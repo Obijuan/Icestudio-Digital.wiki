@@ -6,6 +6,7 @@
 * [Ficha: Elemento primitivo AND](#ficha-elemento-primitivo-and)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
+* [La puerta AND](#la-puerta-and)  
 
 # Ficha: Elemento primitivo AND
 
