@@ -9,6 +9,12 @@
 * [La puerta AND](#la-puerta-and)  
 * [Puerta AND en Icestudio](#puerta-and-en-icestudio)  
 * [Circuito LEDAND2BTN](#circuito-ledand2btn)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Elemento primitivo AND
 
@@ -64,5 +70,32 @@ En esta figura se muestra gráficametne su funcionamiento:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ledand2btn.svg)  
 
+# Cronograma
 
 🚧 TODO 🚧
+
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
