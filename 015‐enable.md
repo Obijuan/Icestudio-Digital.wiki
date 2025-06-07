@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Puerta AND de habilitación](#puerta-and-de-habilitaci%C3%B3n)  
 * [Principio de enable](#principio-de-enable)  
+* [Pruebas con dos pulsadores y un LED](#pruebas-con-dos-pulsadores-y-un-led)  
 
 # Ficha: Puerta AND de habilitación
 
