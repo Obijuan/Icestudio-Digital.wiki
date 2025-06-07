@@ -5,7 +5,8 @@
 
 * [Ficha: Puerta AND de habilitación](#ficha-puerta-and-de-habilitaci%C3%B3n)  
 * [Descargas](#descargas)  
-* [Descripción](#descripci%C3%B3n)
+* [Descripción](#descripci%C3%B3n)  
+* [Puerta AND de habilitación](#puerta-and-de-habilitaci%C3%B3n)  
 
 # Ficha: Puerta AND de habilitación
 
@@ -26,6 +27,12 @@ En la ficha esto se ha simbolizado con un **semáforo**. Cuando está deshabilit
 Cuando usamos la puerta AND con estos fines de habilitar o deshabilitar una señal, la denominamos **puerta AND de habilitación**
 
 # Puerta AND de habilitación
+
+El dejar pasar o no una señal es una de las aplicaciones de la puerta AND. Las denominamos **Puertas AND de habilitación**. Las utilizaremos mucho en los circuitos futuros, para activar o desactivar señales
+
+Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). Como un bit constante a `0`. Pero cuando está habilitada, se comporta como un **cable**, similar al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input): Lo que llega por su entrada se saca por la salida
+
+(dibujo)  
 
 🚧 TODO 🚧
 
