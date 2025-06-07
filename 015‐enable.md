@@ -25,6 +25,8 @@ En la ficha esto se ha simbolizado con un **semáforo**. Cuando está deshabilit
 
 Cuando usamos la puerta AND con estos fines de habilitar o deshabilitar una señal, la denominamos **puerta AND de habilitación**
 
+# Puerta AND de habilitación
+
 🚧 TODO 🚧
 
 * Principio de enable
