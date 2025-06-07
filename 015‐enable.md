@@ -68,7 +68,7 @@ En esta **animación** se muestra este comportamiento de **señal habilitada**
 
 # Cronograma
 
-El cronograma es el mismo que el de una puerta AND. Se ha dividido en dos partes, una en la que la señal está deshabilitada, y por tanto la señal de salida es 0. En la otra la señal está habilitada, y lo que ocurre en `SW1` se muestra por la salida
+El cronograma es el mismo que el de una **puerta AND**. Se ha dividido en dos partes, una en la que la señal está **deshabilitada**, y por tanto la señal de salida es 0. En la otra la señal está **habilitada**, y lo que ocurre en `SW1` se muestra por la salida
 
 # Conceptos nuevos
 
