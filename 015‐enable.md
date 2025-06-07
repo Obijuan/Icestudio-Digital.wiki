@@ -34,6 +34,7 @@ Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/puerta-and-enable.svg)  
 
+# Principio de enable
+
 🚧 TODO 🚧
 
-* Principio de enable
