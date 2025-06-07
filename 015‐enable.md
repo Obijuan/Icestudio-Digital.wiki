@@ -58,7 +58,7 @@ Sin embargo, si ahora dejamos pulsado `SW2`, la señal `SW1` está habilitada, p
 
 En esta **animación** se muestra este comportamiento de **señal habilitada**
 
-(Animación)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-06-enable-animacion.gif)  
 
 🚧 TODO 🚧
 
