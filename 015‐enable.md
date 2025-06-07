@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Puerta AND de habilitación](#puerta-and-de-habilitaci%C3%B3n)  
+* [Principio de enable](#principio-de-enable)  
 
 # Ficha: Puerta AND de habilitación
 
