@@ -54,9 +54,9 @@ En esta **animación** se muestra este comportamiento de **señal deshabilitada*
 
 Sin embargo, si ahora dejamos pulsado `SW2`, la señal `SW1` está habilitada, por lo que veremos cómo el LED sigue el ritmo de su entrada
 
-(Dibujo)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-04.svg)  
 
-
+En esta **animación** se muestra este comportamiento de **señal habilitada**
 
 (Animación)  
 
