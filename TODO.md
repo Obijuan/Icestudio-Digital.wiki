@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 015-enable: Principio de enable. Caso de uso de la AND. Fragmento de circuito, con etiquetas
 - [ ] 016-intersec: Principio de intersección de señales. Caso de uso de la AND. Fragmento de circuito con etiquetas
 - [ ] 017-and0: Simplificación de deshabilitación. Una AND con una entrada a '0' constante se simplifica a un '0'
 - [ ] 018-and1: Simplificación de cable. Una AND con una entrada a '1' constante se simplifica a un cable (lo mismo que entra, sale)
