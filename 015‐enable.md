@@ -9,6 +9,12 @@
 * [Puerta AND de habilitación](#puerta-and-de-habilitaci%C3%B3n)  
 * [Principio de enable](#principio-de-enable)  
 * [Pruebas con dos pulsadores y un LED](#pruebas-con-dos-pulsadores-y-un-led)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+
 
 # Ficha: Puerta AND de habilitación
 
@@ -60,5 +66,24 @@ En esta **animación** se muestra este comportamiento de **señal habilitada**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-06-enable-animacion.gif)  
 
-🚧 TODO 🚧
+# Cronograma
+
+El cronograma es el mismo que el de una puerta AND. Se ha dividido en dos partes, una en la que la señal está deshabilitada, y por tanto la señal de salida es 0. En la otra la señal está habilitada, y lo que ocurre en `SW1` se muestra por la salida
+
+# Conceptos nuevos
+
+* TODO
+
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
