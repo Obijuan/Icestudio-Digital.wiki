@@ -32,7 +32,7 @@ El dejar pasar o no una señal es una de las aplicaciones de la puerta AND. Las 
 
 Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). Como un bit constante a `0`. Pero cuando está habilitada, se comporta como un **cable**, similar al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input): Lo que llega por su entrada se saca por la salida
 
-(dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/puerta-and-enable.svg)  
 
 🚧 TODO 🚧
 
