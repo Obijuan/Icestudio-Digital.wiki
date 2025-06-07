@@ -37,5 +37,9 @@ Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0
 
 # Principio de enable
 
+Cualquier señal digital la podemos habilitar/deshabilitar utilizando una **puerta AND** de habilitación. Al deshabilitarla se obtiene un bit-0 constante. Cuando está habilitada la señal atraviesa la puerta sin modificación
+
+
+
 🚧 TODO 🚧
 
