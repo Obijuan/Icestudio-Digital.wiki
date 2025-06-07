@@ -44,9 +44,13 @@ Cualquier señal digital la podemos habilitar/deshabilitar utilizando una **puer
 
 Para probar el **principio de enable** utilizamos el circuito [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/014%E2%80%90ax%E2%80%90and). Usamos el botón `SW1` como señal de datos. Es la que queremos habilitar/deshabilitar. Usamos el botón `SW2` como **enable**
 
-En esta animación lo vemos en funcionamiento. Como NO está pulsado `SW2`, la señal `SW1` está deshabilitada, por lo que por mucho que apretemos el pulsador `SW1`, el LED nunca se enciende (la señal nunca atraviesa la puerta)
+En esta imagen vemos su funcionamiento. Como NO está pulsado `SW2`, la señal `SW1` está deshabilitada, por lo que por mucho que apretemos el pulsador `SW1`, el LED nunca se enciende (la señal nunca atraviesa la puerta)
 
-(Animación?)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-01.svg)  
+
+En esta animación se muestra este comportamiento de **señal deshabilitada**
+
+(Animación)  
 
 🚧 TODO 🚧
 
