@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Puerta AND de habilitación](#ficha-puerta-and-de-habilitaci%C3%B3n)  
+
 # Ficha: Puerta AND de habilitación
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/enable.svg)  
