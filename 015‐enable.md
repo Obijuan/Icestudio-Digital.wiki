@@ -17,6 +17,14 @@
 
 # Descripción
 
+En esta ficha NO se describe un circuito completo sino un **fragmento**. No es un circuito válido porque **no contiene ningún pin de salida**. Lo llamamos fragmento porque se puede utilizar en otros circuitos
+
+Este fragmento es un **caso de uso** de la **puerta AND**. Una de sus entradas la denominamos **entrada de datos** (data_in), y la otra es la **pata de enable**. Cuando **enable** está a `0` decimos que la señal de datos está **deshabilitada** y por tanto a su salida sale siempre `0`. Pero cuando activamos enable (puesta a `1`), los datos de entrada atraviesan la puerta y aparecen en su salida. La puerta se pone en modo **transparente**: es un simple **cable** que sólo transporta los datos
+
+En la ficha esto se ha simbolizado con un **semáforo**. Cuando está deshabilitada, el semáforo está en rojo y los datos no pueden pasar. Cuando está en verde, los datos está **habilitados** y pueden circular con normalidad
+
+Cuando usamos la puerta AND con estos fines de habilitar o deshabilitar una señal, la denominamos **puerta AND de habilitación**
+
 🚧 TODO 🚧
 
 * Principio de enable
