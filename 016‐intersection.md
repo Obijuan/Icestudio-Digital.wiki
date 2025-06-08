@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Intersección de señales](#intersecci%C3%B3n-de-se%C3%B1ales)  
+* [Principio de intersección](#principio-de-intersecci%C3%B3n)  
 
 # Ficha: Principio de intersección
 
