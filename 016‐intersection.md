@@ -32,5 +32,8 @@ En esta figura se muestra cómo se calcula gráficamente esta intersección. Par
 
 La operación de **intersección de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
 
+# Principio de intersección 
+
+
 
 🚧 TODO 🚧
