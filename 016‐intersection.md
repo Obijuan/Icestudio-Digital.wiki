@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Principio de intersección](#ficha-principio-de-intersecci%C3%B3n)  
+
 # Ficha: Principio de intersección
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/016-intersection/intersection.svg)  
