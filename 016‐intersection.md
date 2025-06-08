@@ -24,7 +24,13 @@ Si denotamos por `a` y `b` las dos señales de entrada, y por `x` la señal de s
 
 # Intersección de señales
 
+Definimos la intersección de dos señales como aquella nueva señal que está a `1` sólo en los intervalos de tiempo donde ambas seañes de entrada están a `1`. En el resto de casos esta señal intersección vale `0`
 
+En esta figura se muestra cómo se calcula gráficamente esta intersección. Partimos de las dos señales de entrada, que son independientes. Las superponemos. Nos fijamos en los intervalos donde ambas etán a `1`. Construimos la nueva señal haciendo que esté a `1` en esos intervalos, y `0` en resto
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/016-intersection/interseccion-senales.svg)  
+
+La operación de **intersección de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
 
 
 🚧 TODO 🚧
