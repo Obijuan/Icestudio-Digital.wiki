@@ -76,6 +76,7 @@ El cronograma es el mismo que el de una **puerta AND**. Se ha dividido en dos pa
 * **Señal deshabilitada**: Una señal que está **bloqueda** y que no llega a su destino final. Las señales deshabilitadas vale `0`
 * **Puerta AND de habilitación**: Una puerta AND que se usa con el propósito de habilitar/deshabilitar una señal
 * **Principio de enable**: Cualquier señal se puede habilitar/deshabilitar haciéndola pasar por una puerta AND de habilitación
+* **Fragmento**: Trozo de un circuito, que forma parte de un circuito válido mayor
 
 # Enlaces
 
