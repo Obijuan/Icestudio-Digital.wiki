@@ -19,6 +19,11 @@
 
 En esta ficha se describe un **fragmento**. Es un **caso de uso** de la **puerta AND**. Por las entradas se reciben **2 señales independientes**, y por la salida de la puerta AND lo que se obtiene es su **intersección**
 
+Si denotamos por `a` y `b` las dos señales de entrada, y por `x` la señal de salida, matemáticamente escribimos que: $x=a∩b$. Es decir, que `x` es el resultado de la intersección de las señales `a` y `b`
+
+# Intersección de señales
+
+
 
 
 🚧 TODO 🚧
