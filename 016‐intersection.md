@@ -8,6 +8,11 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Intersección de señales](#intersecci%C3%B3n-de-se%C3%B1ales)  
 * [Principio de intersección](#principio-de-intersecci%C3%B3n)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
 
 # Ficha: Principio de intersección
 
@@ -38,6 +43,27 @@ La operación de **intersección de señales** nos permite **crear** señales nu
 Dadas dos señales digitales `a` y `b`, su **intersección** es una nueva señal `x` que se calcula aplicando la **operación AND** entre ambas: $x=a∩b=a.b$
 
 Esta señal intersección está a nivel `1` en los instantes de tiempo en los que tanto `a` como `b` también están a `1`, y para el resto de instantes su valor siempre es `0`
+
+# Cronograma
+
+En el cronograma mostrado en la ficha se presenta la** intersección** entre las dos señales 1 y 2.  La **señal 2** está activa durante los ciclos 1,2 y 3, mientras que la **señal 1** lo están en los ciclos 3, 4 y 5. La señal de intersección generada por la puerta NAD sólo está activa en el **ciclo 3**, ya que es el único intervalo de tiempo donde ambas señales están activas. Para el resto de ciclos, la señal intersección está a `0`
+
+# Conceptos nuevos
+
+* **Intersección de señales**: Se define la intersección de dos señales como aquella señal nueva que está activa (a `1`) en un intervalo de tiempo cuando ambas señales también lo están en ese mismo intervalo. Para el resto del tiempo la intersección vale `0`
+* **Principio de interseccion**: La intersección de dos señales se calcula aplicando una operación AND entre ambas
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
 
