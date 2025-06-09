@@ -35,6 +35,6 @@ La operación de **intersección de señales** nos permite **crear** señales nu
 
 # Principio de intersección 
 
-
+Dadas dos señales digitales `a` y `b`, su **intersección** es una nueva señal `x` que se calcula aplicando la **operación AND** entre ambas: $x=a∩b=a.b$. 
 
 🚧 TODO 🚧
