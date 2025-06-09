@@ -35,6 +35,10 @@ La operación de **intersección de señales** nos permite **crear** señales nu
 
 # Principio de intersección 
 
-Dadas dos señales digitales `a` y `b`, su **intersección** es una nueva señal `x` que se calcula aplicando la **operación AND** entre ambas: $x=a∩b=a.b$. 
+Dadas dos señales digitales `a` y `b`, su **intersección** es una nueva señal `x` que se calcula aplicando la **operación AND** entre ambas: $x=a∩b=a.b$
+
+Esta señal intersección está a nivel `1` en los instantes de tiempo en los que tanto `a` como `b` también están a `1`, y para el resto de instantes su valor siempre es `0`
+
+
 
 🚧 TODO 🚧
