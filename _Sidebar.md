@@ -21,6 +21,7 @@
 015. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/015%E2%80%90enable)  
 016. [intersection](https://github.com/Obijuan/Icestudio-Digital/wiki/016%E2%80%90intersection)  
 017. [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0)  
+018. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1)  
 
 🚧 TODO 🚧  
 
