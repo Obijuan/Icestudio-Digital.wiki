@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 017-and0: Simplificación de deshabilitación. Una AND con una entrada a '0' constante se simplifica a un '0'
 - [ ] 018-and1: Simplificación de cable. Una AND con una entrada a '1' constante se simplifica a un cable (lo mismo que entra, sale)
 - [ ] 019-andk: Simplificación de disable/cable. META fragmento que engloba las dos anteriores. Una entrada con parametro EN
 - [ ] 020-ax-or: Dos pulsadores y un LED
