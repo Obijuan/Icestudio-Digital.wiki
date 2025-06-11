@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 018-and1: Simplificación de cable. Una AND con una entrada a '1' constante se simplifica a un cable (lo mismo que entra, sale). AND transparente
 - [ ] 019-andk: Simplificación de disable/cable. META fragmento que engloba las dos anteriores. Una entrada con parametro EN. Conexión opcional
 - [ ] 020-ax-or: Dos pulsadores y un LED
 - [ ] 021-union: Principio de la unión. Caso de uso de la OR. Fragmento con etiquetas
