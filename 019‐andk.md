@@ -3,5 +3,5 @@
 
 🚧 TODO 🚧
 
-* Principio de la AND deshabilitada/transparente  --> Unifica los dos casos anteriores: AND deshabilitada, AND transparente
+* Principio de simplificación de la AND deshabilitada/transparente  --> Unifica los dos casos anteriores: AND deshabilitada, AND transparente
 
