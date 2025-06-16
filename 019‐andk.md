@@ -13,7 +13,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [and1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.ice?raw=true)  
+* **Circuito Icestudio**: [andk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.png?raw=true))  
 
 # Descripción
