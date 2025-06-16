@@ -3,6 +3,8 @@
 
 # Contenido
 
+* [Ficha: Principio de simplificación de la AND deshabilitada/transparente](#ficha-principio-de-simplificaci%C3%B3n-de-la-and-deshabilitadatransparente)  
+
 # Ficha: Principio de simplificación de la AND deshabilitada/transparente
 
 🚧 TODO 🚧
