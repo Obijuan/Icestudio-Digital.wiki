@@ -7,6 +7,12 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito real](#circuito-real)  
+* [Circuito LEDBTN](#circuito-ledbtn)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Principio de simplificación de la AND deshabilitada/transparente
 
@@ -42,7 +48,47 @@ Y esto cuando el modo es `1`:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-2.svg)  
 
-🚧 TODO 🚧
+# Circuito LEDOFF-INF
+
+Cuando el modo es `0`, este circuito es la **cuarta implementación** de LEDOFF-INF
+
+# Circuito LEDBTN
+
+Cuando el modo es `1`, este circuito es la **cuarta implementación** de LEDBTN
+
+# Recursos
+
+* **Modo**: `0`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+* **Modo**: `1`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+No hay conceptos nuevos en este circuito. Es un ejemplo de la aplicación de los **principio de simplificación** de la puerta AND
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
 
 
