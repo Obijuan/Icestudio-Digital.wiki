@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 019-andk: Simplificación de disable/cable. META fragmento que engloba las dos anteriores. Una entrada con parametro EN. Conexión opcional
 - [ ] 020-ax-or: Dos pulsadores y un LED
 - [ ] 021-union: Principio de la unión. Caso de uso de la OR. Fragmento con etiquetas
 - [ ] 022-suma: Principio de la suma. Caso de uso de la OR. Agrupación de salidas (o de circuitos). ¿Fusión de entradas? PENSAR!. Igual este principio está englobado en el anterior. Pensar la diferencia o los casos de uso...
