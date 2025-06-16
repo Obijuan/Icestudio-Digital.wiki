@@ -36,11 +36,11 @@ Debido al **principio de simplificación**, la puerta AND desaparece físicament
 
 Esto es lo que ocurre cuando el modo es `0`:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-1.svg)  
 
 Y esto cuando el modo es `1`:
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-2.svg)  
 
 🚧 TODO 🚧
 
