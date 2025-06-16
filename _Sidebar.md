@@ -23,6 +23,7 @@
 017. [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0)  
 018. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1)  
 019. [andk](https://github.com/Obijuan/Icestudio-Digital/wiki/019%E2%80%90andk)  
+020. [ax-or](https://github.com/Obijuan/Icestudio-Digital/wiki/020%E2%80%90ax%E2%80%90or)  
 
 🚧 TODO 🚧  
 
