@@ -6,6 +6,7 @@
 * [Ficha: Principio de simplificación de la AND deshabilitada/transparente](#ficha-principio-de-simplificaci%C3%B3n-de-la-and-deshabilitadatransparente)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Circuito real](#circuito-real)  
 
 # Ficha: Principio de simplificación de la AND deshabilitada/transparente
 
@@ -17,6 +18,25 @@
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.png?raw=true))  
 
 # Descripción
+
+Se trata de un **META-Circuito** que se comporta de diferente manera según el valor de la constante denominada **modo**. Cuando el modo es `0`, la puerta AND está **deshabilitada** por lo que sale un `0` por la salida. En este caso se comporta como el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0), pero con una entrada desconectada
+
+Cuando el modo es `1`, la puerta AND está habilitada y por tanto el circuito se comporta igual que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+
+Matemáticamente lo podríamos describir así:
+
+* **Modo=0**: LED=0. LED siempre apagado
+* **Modo=1**. LED=sw1. LED determinado por el estado del pulsador (Pulsado--> encendido, No pulsado--> apagado)
+
+Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0)  y [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1)  
+
+# Circuito real
+
+Debido al **principio de simplificación**, la puerta AND desaparece físicamente, y los **circuitos reales** implementados dependen del valor de la constante **modo**
+
+Esto es lo que ocurre cuando el modo es `0`:
+
+(Dibujo)   
 
 
 🚧 TODO 🚧
