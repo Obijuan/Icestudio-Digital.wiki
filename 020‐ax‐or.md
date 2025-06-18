@@ -3,6 +3,10 @@
 
 # Contenido
 
+* [Ficha: Elemento primitivo OR](#ficha-elemento-primitivo-or)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n) 
+
 # Ficha: Elemento primitivo OR
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.svg)  
