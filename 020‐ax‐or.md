@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [La puerta OR](#la-puerta-or)  
 * [Puerta OR en Icestudio](#puerta-or-en-icestudio)  
+* [Circuito LEDOR2BTN](#circuito-ledor2btn)  
 
 # Ficha: Elemento primitivo OR
 
