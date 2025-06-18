@@ -18,7 +18,7 @@
 
 # Ficha: Elemento primitivo OR
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.svg)  
 
 # Descargas
 
@@ -27,7 +27,7 @@
 
 # Descripción
 
-Se introduce el funcionamiento de la **puerta OR**. Es un **elemento primitivo** que permite **combinar** dos bits en uno. En este circuito se hace una **prueba MANUAL**. Las dos entradas de la puerta OR, denotadas como `a` y `b` se conectan a los **dos pulsadores** de la placa Alhambra-II. La salida de la AND, `x`, se conecta al **LED** del pin `D0`
+Se introduce el funcionamiento de la **puerta OR**. Es un **elemento primitivo** que permite **combinar** dos bits en uno. En este circuito se hace una **prueba MANUAL**. Las dos entradas de la puerta OR, denotadas como `a` y `b` se conectan a los **dos pulsadores** de la placa Alhambra-II. La salida de la OR, `x`, se conecta al **LED** del pin `D0`
 
 El circuito, cuando NO está apretado ningún pulsador, mantiene el **LED apagado**. En el resto de casos, el **LED se enciende**. Es decir, si apretamos el pulsador `SW1`, o el `SW2` o ambos, el LED se enciende
 
