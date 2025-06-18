@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [La puerta OR](#la-puerta-or)  
+* [Puerta OR en Icestudio](#puerta-or-en-icestudio)  
 
 # Ficha: Elemento primitivo OR
 
