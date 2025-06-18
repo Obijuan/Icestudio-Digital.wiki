@@ -50,5 +50,11 @@ PERO en la **lógica Booleana** de los circuitos la notación que utilizamos es 
 * 1+1 = 1
 
 Si bien la **operación OR** se aplica a **variables booleanas**, la llamamos **suma** porque se comporta exactamente igual que la **suma de números enteros** (Pero ¡OJO!, NO ES UNA OPERACIÓN DE SUMA!). Como regla nemotécnica es muy útil, porque la operación suma estándar la conocemos muy bien. Podemos decir que "Uno más algo es uno". "Cero más cero es cero". Con esas dos frases tenemos definido totalmente el comportamiento de OR
+
+# Puerta OR en Icestudio
+
+En **Icestudio** la puerta OR se encuentra en la colección [iceGates](https://github.com/FPGAwars/iceGates/wiki). Como tiene 2 entradas, lo denotamos como `icegates.or2`
+
+
 🚧 TODO 🚧
 
