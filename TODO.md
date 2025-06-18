@@ -1,11 +1,12 @@
 🚧 TODO 🚧
-- [ ] 020-ax-or: Dos pulsadores y un LED
 - [ ] 021-union: Principio de la unión. Caso de uso de la OR. Fragmento con etiquetas
-- [ ] 022-suma: Principio de la suma. Caso de uso de la OR. Agrupación de salidas (o de circuitos). ¿Fusión de entradas? PENSAR!. Igual este principio está englobado en el anterior. Pensar la diferencia o los casos de uso...
-- [ ] 023-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
-- [ ] 024-ax-sysdff: Introducción del biestable del sistema. (MUY IMPORTANTE!). Cantidad de conceptos nuevos. El circuito que implementa es ESCALON0 (un escalon en ciclo 0). Primera señal variable. Concepto del tiempo. Dos instantes: ciclo 0 y ciclo 1. Funcionamiento sys-dff: captura muy rápido... todo el rato. Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
-- [ ] 025-tic0_not. Si añadimos not a ax-sysdff obtenemos un pulso unitario: tic, que comienza en ciclo 0. NO tengo claro si presentar ese circuito ahí o bien tirar hacia los contadores unarios...
-- [ ] 026-tic0. Otra implementacion de tic0, pero el parámetro del biestable sys-DFF. Esta será la implementacion canónica
-- [ ] 027-tic0_encaps. Principio de encapsulacion. Bloque tic-ini que genera un pulso inicial en el ciclo 0
-- [ ] 028-delay. Principio de retardo. Implementación con tic-ini
-- [ ] 029-delay_primitiv. Mimos circuito delay, pero implementado solo con elementos primitivos (des-encapsulacion)
+- [ ] 022-or0
+- [ ] 023-or1
+- [ ] 024-ork
+- [ ] 025-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
+- [ ] 026-ax-sysdff: Introducción del biestable del sistema. (MUY IMPORTANTE!). Cantidad de conceptos nuevos. El circuito que implementa es ESCALON0 (un escalon en ciclo 0). Primera señal variable. Concepto del tiempo. Dos instantes: ciclo 0 y ciclo 1. Funcionamiento sys-dff: captura muy rápido... todo el rato. Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
+- [ ] 027-tic0_not. Si añadimos not a ax-sysdff obtenemos un pulso unitario: tic, que comienza en ciclo 0. NO tengo claro si presentar ese circuito ahí o bien tirar hacia los contadores unarios...
+- [ ] 028-tic0. Otra implementacion de tic0, pero el parámetro del biestable sys-DFF. Esta será la implementacion canónica
+- [ ] 029-tic0_encaps. Principio de encapsulacion. Bloque tic-ini que genera un pulso inicial en el ciclo 0
+- [ ] 030-delay. Principio de retardo. Implementación con tic-ini
+- [ ] 031-delay_primitiv. Mimos circuito delay, pero implementado solo con elementos primitivos (des-encapsulacion)
