@@ -56,6 +56,15 @@ Si bien la **operación OR** se aplica a **variables booleanas**, la llamamos **
 
 En **Icestudio** la puerta OR se encuentra en la colección [iceGates](https://github.com/FPGAwars/iceGates/wiki). Como tiene 2 entradas, lo denotamos como `icegates.or2`
 
+# Circuito LEDOR2BTN
+
+El circuito abstracto **LEDOR2BTN** tiene dos entradas y una salida. Sus dos entradas están conectadas a pulsadores, y la salida a un LED. El comportamiento es el mismo descrito en esta ficha: Sólo se apaga el LED cuando ningún pulsador está apretado. En cuanto haya al menos uno apretado, permanece apagado
+
+En esta figura se muestra gráficamente su funcionamiento:
+
+![]()  
+
+El circuito **ax-or** es la **una implementación** de LEDOR2BTN
 
 🚧 TODO 🚧
 
