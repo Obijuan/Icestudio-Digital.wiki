@@ -63,7 +63,7 @@ El circuito abstracto **LEDOR2BTN** tiene dos entradas y una salida. Sus dos ent
 
 En esta figura se muestra gráficamente su funcionamiento:
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ledor2btn.svg)  
 
 El circuito **ax-or** es la **una implementación** de LEDOR2BTN
 
