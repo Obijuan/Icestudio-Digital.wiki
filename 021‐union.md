@@ -8,6 +8,11 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Unión de señales](#uni%C3%B3n-de-se%C3%B1ales)  
 * [Principio de unión](#principio-de-uni%C3%B3n)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
 
 # Ficha: Principio de unión
 
@@ -38,3 +43,24 @@ La operación de **unión de señales** nos permite **crear** señales nuevas a 
 Dadas dos señales digitales `a` y `b`, su **unión** es una nueva señal `x` que se calcula aplicando la **operación OR** entre ambas: $x=a∪b=a+b$
 
 Esta señal unión está a nivel `1` en los instantes de tiempo en los que `a` o `b` también están a `1`. Sólo en los intervalos donde las entradas están a `0` su valor será `0`
+
+# Cronograma
+
+En el cronograma mostrado en la ficha se presenta la **unión** entre las dos señales 1 y 2. La **señal 1** está activa en los ciclos 1 y 2, mientras que la **señal 2** lo está en los ciclos 4 y 5. La señal de unión generada está activa en los ciclos 1, 2, 4 y 5. En el resto de ciclos está a '0', porque ambas señales también lo están
+
+# Conceptos nuevos
+
+* **Unión de señales**: Se define la unión de dos señales como aquella señal nueva que está activa (a `1`) en un intervalo de tiempo cuando alguna de las señales también lo están en ese mismo intervalo. Para el resto del tiempo la unión vale `0`
+* **Principio de unión**: La unión de dos señales se calcula aplicando una operación OR entre ambas
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
