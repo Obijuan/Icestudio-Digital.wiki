@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 021-union: Principio de la unión. Caso de uso de la OR. Fragmento con etiquetas
 - [ ] 022-or0
 - [ ] 023-or1
 - [ ] 024-ork
