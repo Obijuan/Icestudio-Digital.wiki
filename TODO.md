@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] 022-or0
 - [ ] 023-or1
 - [ ] 024-ork
 - [ ] 025-clk: Señal de reloj conectada a LED. Principio del reloj. Se introduce el concepto ciclos. ¿Introducimos las mediciones con osciloscopio?
