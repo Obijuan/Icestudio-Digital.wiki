@@ -28,6 +28,12 @@ Definimos la unión de dos señales como aquella nueva señal que está a `1` en
 
 En esta figura se muestra cómo se calcula gráficamente esta unión. Partimos de las dos señales de entrada, que son independientes. Las superponemos. Nos fijamos en los intervalos donde alguna está a `1`. Construimos la nueva señal haciendo que esté a `1` en esos intervalos, y `0` en resto
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union-senales.svg)  
 
 La operación de **unión de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
+
+# Principio de unión
+
+Dadas dos señales digitales `a` y `b`, su **unión** es una nueva señal `x` que se calcula aplicando la **operación OR** entre ambas: $x=a∪b=a+b$
+
+Esta señal unión está a nivel `1` en los instantes de tiempo en los que `a` o `b` también están a `1`. Sólo en los intervalos donde las entradas están a `0` su valor será `0`
