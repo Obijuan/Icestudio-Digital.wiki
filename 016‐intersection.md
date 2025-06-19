@@ -64,7 +64,3 @@ En el cronograma mostrado en la ficha se presenta la** intersección** entre las
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-🚧 TODO 🚧
