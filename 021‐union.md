@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Unión de señales](#uni%C3%B3n-de-se%C3%B1ales)  
+* [Principio de unión](#principio-de-uni%C3%B3n)  
 
 # Ficha: Principio de unión
 
