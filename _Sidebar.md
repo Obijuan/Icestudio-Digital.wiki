@@ -27,6 +27,7 @@
 021. [union](https://github.com/Obijuan/Icestudio-Digital/wiki/021%E2%80%90union)  
 022. [or0](https://github.com/Obijuan/Icestudio-Digital/wiki/022%E2%80%90or0)  
 023. [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/023%E2%80%90or1)  
+024. [ork](https://github.com/Obijuan/Icestudio-Digital/wiki/024%E2%80%90ork)  
 
 🚧 TODO 🚧  
 
