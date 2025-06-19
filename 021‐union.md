@@ -16,3 +16,17 @@
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true))  
 
 # Descripción
+
+En esta ficha se describe un **fragmento**. Es un **caso de uso** de la **puerta OR**. Por las entradas se reciben **2 señales independientes**, y por la salida de la puerta OR lo que se obtiene es su **unión**
+
+Si denotamos por `a` y `b` las dos señales de entrada, y por `x` la señal de salida, matemáticamente escribimos que: $x=a∪b$. Es decir, que `x` es el resultado de la unión de las señales `a` y `b`
+
+# Unión de señales
+
+Definimos la unión de dos señales como aquella nueva señal que está a `1` en los intervalos de tiempo donde alguna de las señales de entrada, o ambas,  están a `1`. En los intervalos donde las dos señales están a `0`, la unión vale `0`
+
+En esta figura se muestra cómo se calcula gráficamente esta unión. Partimos de las dos señales de entrada, que son independientes. Las superponemos. Nos fijamos en los intervalos donde alguna está a `1`. Construimos la nueva señal haciendo que esté a `1` en esos intervalos, y `0` en resto
+
+![]()  
+
+La operación de **unión de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
