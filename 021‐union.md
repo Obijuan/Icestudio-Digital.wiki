@@ -7,3 +7,10 @@
 
 # Ficha: Principio de unión
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.svg)  
+
+# Descargas
+ 
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true))  
+
+# Descripción
