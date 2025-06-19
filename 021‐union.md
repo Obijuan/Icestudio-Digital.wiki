@@ -4,6 +4,8 @@
 # Contenido
 
 * [Fihca: Principio de unión](#ficha-principio-de-uni%C3%B3n)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Principio de unión
 
