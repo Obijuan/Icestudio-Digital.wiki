@@ -3,7 +3,11 @@
 
 # Contenido
 
+* [Ficha: Elemento primitivo sys-dff (Biestable D)](#ficha-elemento-primitivo-sys-dff-biestable-d)  
+
 # Ficha: Elemento primitivo sys-dff (Biestable D)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.svg)  
 
 🚧 TODO 🚧
 
