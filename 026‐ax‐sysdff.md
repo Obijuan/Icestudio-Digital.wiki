@@ -4,10 +4,19 @@
 # Contenido
 
 * [Ficha: Elemento primitivo sys-dff (Biestable D)](#ficha-elemento-primitivo-sys-dff-biestable-d)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n) 
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.svg)  
+
+# Descargas
+
+* **Circuito Icestudio**: [ax-sysdff.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.png))  
+
+# Descripción
 
 🚧 TODO 🚧
 
