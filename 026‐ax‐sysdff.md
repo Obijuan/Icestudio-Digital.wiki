@@ -5,3 +5,11 @@
 # Contenido
 
 🚧 TODO 🚧
+
+* Introducción del biestable del sistema. (MUY IMPORTANTE!). 
+* El circuito que implementa es STEP0 (un escalon en ciclo 0).
+* Primera señal variable. 
+* Concepto del tiempo. 
+* Dos instantes: ciclo 0 y ciclo 1. 
+* Funcionamiento sys-dff: captura muy rápido... todo el rato. 
+* Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
