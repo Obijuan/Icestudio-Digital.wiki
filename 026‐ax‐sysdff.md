@@ -33,14 +33,6 @@ Es decir, que este circuito tiene apagado el LED en el **ciclo 0** y lo enciende
 
 🚧 TODO 🚧
 
-
-Se introduce el funcionamiento de la **puerta OR**. Es un **elemento primitivo** que permite **combinar** dos bits en uno. En este circuito se hace una **prueba MANUAL**. Las dos entradas de la puerta OR, denotadas como `a` y `b` se conectan a los **dos pulsadores** de la placa Alhambra-II. La salida de la OR, `x`, se conecta al **LED** del pin `D0`
-
-El circuito, cuando NO está apretado ningún pulsador, mantiene el **LED apagado**. En el resto de casos, el **LED se enciende**. Es decir, si apretamos el pulsador `SW1`, o el `SW2` o ambos, el LED se enciende
-
-
-
-
 * Introducción del biestable del sistema. (MUY IMPORTANTE!). 
 * El circuito que implementa es STEP0 (un escalon en ciclo 0).
 * Primera señal variable. 
