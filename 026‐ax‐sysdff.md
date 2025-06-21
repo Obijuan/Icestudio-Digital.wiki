@@ -21,7 +21,7 @@
 
 En este circuito se presenta el último **elemento primitivo**: El **biestable D** del sistema. Se trata de un **elemento secuencial**, que **almacena 1 bit**. Tiene 2 entradas. Una es la del reloj,  `clk` y la otra es de datos, `d`. Tiene una única salida, `q`, que es el valor almacenado en el biestable
 
-El valor de biestable, por defecto es `0`. Es el valor que tiene almacenado en el **ciclo 0**, cuando arranca el circuito
+El valor del biestable, por defecto es `0`. Es el valor que tiene almacenado en el **ciclo 0**, cuando arranca el circuito
 
 Por la entrada `d` se conecta un `1` constante. La salida `q` está conectada a un LED para ver el resultado
 
