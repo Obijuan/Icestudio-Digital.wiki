@@ -18,6 +18,8 @@
 
 # Descripción
 
+En este circuito se presenta el último **elemento primitivo**: El **biestable D** del sistema. Se trata de un **elemento secuencial**, que **almacena 1 bit**
+
 🚧 TODO 🚧
 
 * Introducción del biestable del sistema. (MUY IMPORTANTE!). 
