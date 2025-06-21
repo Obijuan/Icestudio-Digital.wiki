@@ -6,6 +6,7 @@
 * [Ficha: Elemento primitivo sys-dff (Biestable D)](#ficha-elemento-primitivo-sys-dff-biestable-d)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
+* [Biestable D del sistema](#biestable-d-del-sistema)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
