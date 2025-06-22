@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n) 
 * [Biestable D del sistema](#biestable-d-del-sistema)  
 * [Bietable D del sistema en Icestudio](#biestable-d-del-sistema-en-icestudio)  
+* [Cronograma](#cronograma)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
@@ -43,6 +44,20 @@ Lo importante del biestable D es que nos permite tener la noción de **presente*
 # Biestable D del sistema en Icestudio
 
 En Icestudio los biestables se encuentran en la colección [iceFF](https://github.com/FPGAwars/iceFF/wiki). El biestable D del sistema se denomina **sys-DFF**, por eso lo denotamos como **iceFF.sys-DFF**
+
+# Cronograma
+
+Cuando arranca el circuito, en el ciclo 0, el biestable D tiene el valor `0`, por tanto por su salida `q` sale `0`. PERO como por su entrada `d` se está introduciendo un bit constante a `1`, significa que en el siguiente ciclo, el ciclo 1, se captura este `1` y se almacena en el biestable D. Por tanto, a partir del ciclo 1 la salida del circuito es `1`, y se enciende el LED
+
+En el resto de ciclos, como por la entrada `d` siempre llega un `1`, se captura siempre este valor y su salida será `1`
+
+La señal que se genera tiene la forma de un **escalón**. Empieza siendo `0` en el **ciclo 0**, y luego pasa a `1` en el **ciclo 1** para permanecer ya con un valor constante. Por eso denominamos a esta señal como un **escalón 1**: Indicando que se pone a nivel alto a partir del ciclo 1
+
+Este es el **primer circuito** en el que se genera una **señal varible**. Hasta ahora todas las que se generaban en el interior de nuestros circuitos eran siempre **constantes**. Pero en este tenemos una señal variable que está un ciclo a `0` y luego cambia a `1`  
+
+# Circuito STEP1
+
+
 
 🚧 TODO 🚧
 
