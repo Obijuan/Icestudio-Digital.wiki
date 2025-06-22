@@ -73,7 +73,13 @@ Los cambios de estado sólo se producen cuando llega un flanco de subida, perman
 
 # Tabla de estado
 
-La representación del estado la denominamos **tabla de estados**. Es una tabla en la que mostramos l
+El estado de un circuito cambia con el tiempo. Esta evolución del estado la representamos en lo que llamamos la **tabla de estados** o **tabla de transiciones**
+
+Para este circuito de ejemplo esta tabla sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
+
+Para el caso de un biestable D genérico, la tabla de transiciones tiene más casos. La tabla de transiciones la representamos así:
+
+(Dibujo)  
 
 
 🚧 TODO 🚧
