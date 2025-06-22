@@ -85,20 +85,19 @@ El biestable D es el circuito secuencial más simplificado, por que si nos fijam
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff-2.svg)  
 
-
-
 # Evolución del estado
 
 El estado de un circuito evoluciona con el tiempo y con los valores de las entradas. Esta evolución también la podemos poner en función de tabla, que lo que llamamos la **tabla de estado**. En el caso general usaremos la **tabla de transiciones**, pero para circuitos más simplificados es suficiente con la tabla de estados
 
 Para este circuito de ejemplo la tabla de estado sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/evolucion-estado-1.svg)  
 
-(Dibujo)  
+
+(Diagrama de estado)  
 
 
 🚧 TODO 🚧
 
 * Concepto del tiempo. 
-* Dos instantes: ciclo 0 y ciclo 1. 
 * Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
