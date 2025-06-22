@@ -10,6 +10,7 @@
 * [Bietable D del sistema en Icestudio](#biestable-d-del-sistema-en-icestudio)  
 * [Cronograma](#cronograma)  
 * [Circuito STEP1](#circuito-step1)  
+* [Estado de un circuito](#estado-de-un-circuito)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
