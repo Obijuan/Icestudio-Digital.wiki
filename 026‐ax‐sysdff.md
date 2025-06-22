@@ -71,11 +71,24 @@ Definimos el **ESTADO** de un circuito en un ciclo dado, como el valor almacenad
 
 Los cambios de estado sólo se producen cuando llega un flanco de subida, permaneciendo invariable a lo largo del ciclo
 
-# Tabla de estado
+# Tabla de transiciones
 
-El estado de un circuito cambia con el tiempo. Esta evolución del estado la representamos en lo que llamamos la **tabla de estados** o **tabla de transiciones**
+El estado de un circuito cambia con el tiempo. La **tabla de transiciones** nos indica cuál es el nuevo estado, en función del estado actual y de las entradas
+
+Para el caso del biestable D, la **tabla de transiciones** se muestra en esta figura:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff.svg)  
+
+El biestable D es el circuito secuencial más simplificado, por que si nos fijamos en la tabla, el estado siguiente sólo está determinado por su entrada, y no por el estado actual, por lo que la tabla se puede **simplificar**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff-2.svg)  
 
 Para este circuito de ejemplo esta tabla sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
+
+# Evolución del estado
+
+
+Esta evolución del estado la representamos en lo que llamamos la **tabla de estados** o **tabla de transiciones**
 
 Para el caso de un biestable D genérico, la tabla de transiciones tiene más casos. La tabla de transiciones la representamos así:
 
