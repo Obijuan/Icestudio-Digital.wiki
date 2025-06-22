@@ -84,14 +84,14 @@ El biestable D es el circuito secuencial más simplificado, por que si nos fijam
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff-2.svg)  
 
-Para este circuito de ejemplo esta tabla sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
+
 
 # Evolución del estado
 
+El estado de un circuito evoluciona con el tiempo y con los valores de las entradas. Esta evolución también la podemos poner en función de tabla, que lo que llamamos la **tabla de estado**. En el caso general usaremos la **tabla de transiciones**, pero para circuitos más simplificados es suficiente con la tabla de estados
 
-Esta evolución del estado la representamos en lo que llamamos la **tabla de estados** o **tabla de transiciones**
+Para este circuito de ejemplo la tabla de estado sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
 
-Para el caso de un biestable D genérico, la tabla de transiciones tiene más casos. La tabla de transiciones la representamos así:
 
 (Dibujo)  
 
