@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
 * [Biestable D del sistema](#biestable-d-del-sistema)  
+* [Bietable D del sistema en Icestudio](#biestable-d-del-sistema-en-icestudio)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
