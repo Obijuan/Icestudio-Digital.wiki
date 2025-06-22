@@ -12,6 +12,7 @@
 * [Circuito STEP1](#circuito-step1)  
 * [Estado de un circuito](#estado-de-un-circuito)  
 * [Tabla de transiciones](#tabla-de-transiciones)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
