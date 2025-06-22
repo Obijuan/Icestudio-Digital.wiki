@@ -67,14 +67,17 @@ Si se conecta un LED a su salida, se verá que está encendido indefinidamente. 
 
 # ESTADO de un circuito
 
+Definimos el **ESTADO** de un circuito en un ciclo dado, como el valor almacenado en TODOS sus biestables. Así, si tenemos un circuito con un único biestable, como el presentado en esta ficha, el estado es de 1 bit. Esta estado puede tener sólo los valores `0` y `1`. En el ciclo 0 el estado es `0` y a partir del ciclo `1` el estado es `1`
+
+Los cambios de estado sólo se producen cuando llega un flanco de subida, permaneciendo invariable a lo largo del ciclo
+
+# Tabla de estado
+
+La representación del estado la denominamos **tabla de estados**. Es una tabla en la que mostramos l
 
 
 🚧 TODO 🚧
 
-
-* El circuito que implementa es STEP0 (un escalon en ciclo 0).
-* Primera señal variable. 
 * Concepto del tiempo. 
 * Dos instantes: ciclo 0 y ciclo 1. 
-* Funcionamiento sys-dff: captura muy rápido... todo el rato. 
 * Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
