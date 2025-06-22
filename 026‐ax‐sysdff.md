@@ -58,6 +58,14 @@ Este es el **primer circuito** en el que se genera una **señal varible**. Hasta
 
 # Circuito STEP1
 
+El circuito abstracto **STEP1** es un circuito secuencial que genera por su salida la **funcion escalón1**, la cual se cambia de `0` a `1` en el ciclo 1
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/step1.svg)  
+
+Si se conecta un LED a su salida, se verá que está encendido indefinidamente. En realidad está apagado durante el ciclo 0, un ciclo después de encender el circuito, pero es tan rápido que el ojo humano no lo detecta. Para nosotros este circuito es similar a LEDON-INF
+
+# ESTADO de un circuito
+
 
 
 🚧 TODO 🚧
