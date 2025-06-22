@@ -74,7 +74,7 @@ Los cambios de estado sólo se producen cuando llega un flanco de subida, perman
 
 # Tabla de transiciones
 
-El estado de un circuito cambia con el tiempo. La **tabla de transiciones** nos indica cuál es el nuevo estado, en función del estado actual y de las entradas
+El estado de un circuito cambia con el tiempo. La **tabla de transiciones** nos indica cuál es el nuevo estado, en función del **estado actual** y de **las entradas**
 
 Para el caso del biestable D, la **tabla de transiciones** se muestra en esta figura:
 
