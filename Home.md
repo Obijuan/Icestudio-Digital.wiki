@@ -1,4 +1,4 @@
-# Circuito -1: El comienzo
+# Circuito -1: Home
 | 🔵 | Navega por los circuitos   |[Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini)   |
 |----|----|----------|
 
