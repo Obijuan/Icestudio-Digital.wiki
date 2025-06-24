@@ -1,4 +1,4 @@
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/003%E2%80%90param%E2%80%90bitk)  |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/003%E2%80%90param%E2%80%90bitk)  |
 |----|----|----|
 
 # Contenido
