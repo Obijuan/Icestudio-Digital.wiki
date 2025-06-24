@@ -17,7 +17,7 @@
 
 # Ficha: Elemento primitivo: Bit-1
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ax-bit-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ax-bit1.svg)  
 
 # Descargas
 
