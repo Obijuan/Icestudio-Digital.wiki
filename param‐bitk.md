@@ -91,21 +91,21 @@ El (Meta)circuito **param-bitk** agrupa en un sólo esquema las **implementacion
 
 Dado el que circuito **param-bitk** en realidad representa dos circuitos reales diferentes, en el cronograma se han incluido ambos. Se ha dibujado su señale de salida, **D0** para ambos circuitos, que se diferencian en el valor del **parámetro Test**
 
-* Con $Test=1$ el cronograma es el mismo que el del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
-* Test $Test=0$ el cronograma es el mismo que el del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
+* Con $Test=1$ el cronograma es el mismo que el del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
+* Test $Test=0$ el cronograma es el mismo que el del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)
 
 # Recursos
 
 Los recursos consumidos dependen del **circuito real** sintetizado
 
-* Parámetro $Test=1$. Circuito Real:  [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
+* Parámetro $Test=1$. Circuito Real:  [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  1       |  7680  | Celdas lógicas |
 |  IO      |  1       |  256   | Bloques de E/S |
 
-* Parámetro $Test=0$. Circuito Real:  [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)  
+* Parámetro $Test=0$. Circuito Real:  [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)  
 
 | Recurso  | Candidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
