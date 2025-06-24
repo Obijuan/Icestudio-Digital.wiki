@@ -1,3 +1,4 @@
+# Circuito 004-input      
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/param%E2%80%90bitk) | Navegar por los circuitos |  [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label)  |
 |----|----|---|  
 
