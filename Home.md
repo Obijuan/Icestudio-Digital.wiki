@@ -37,7 +37,7 @@ Ejemplos de nombres de circuitos: **001-ax-bit**, **002-ax-bit0**, **002-param-b
 
 Cada circuito introduce **conceptos nuevos**, y utiliza conceptos definidos en circuitos previos. A estos circuitos los denominamos **dependencias**. Esto nos permite estudiar la evolución de los conceptos, y seguir las pista a conceptos complicados para entender sus **fundamentos**
 
-Los circuitos al tener un número están ordenados **linealmente**. Esto nos permite listarlos y recorrerlos linealmente hacia adelante y hacia atrás, aprendiendo conceptos nuevos o revisando conceptos anteriores. En la ordenación usada **se garantiza** que los circuitos con números mayores siempre dependerán de los conceptos introducidos en circuitos de menor número, pero NUNCA al revés. Si estamos analizando el circuito N, está garantizado que los conceptos de los que dependen estarán definidos en circuitos con número menor a N
+Los circuitos, al tener un número, están ordenados **linealmente**. Esto nos permite listarlos y recorrerlos linealmente hacia adelante y hacia atrás, aprendiendo conceptos nuevos o revisando conceptos anteriores. En la ordenación usada **se garantiza** que los circuitos con números mayores siempre dependerán de los conceptos introducidos en circuitos de menor número, pero NUNCA al revés. Si estamos analizando el circuito N, está garantizado que los conceptos de los que dependen estarán definidos en circuitos con número menor a N
 
 
 # Motivación
