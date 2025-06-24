@@ -1,4 +1,4 @@
-# Circuito 000-Ini  
+# Circuito Fichas/ini  
 | [⬅️ Home](https://github.com/Obijuan/Icestudio-Digital/wiki) | Navegar por los circuitos |[Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)   |
 |----|----|---|
 
@@ -18,11 +18,11 @@
 
 # FICHA: Conceptos iniciales
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/000-ini/ini.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ini/ini.svg)  
 
 # Descargas
 
-* **Ficha**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/000-ini/ini.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/000-ini/ini.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/000-ini/ini.png?raw=true))  
+* **Ficha**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ini/ini.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ini/ini.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ini/ini.png?raw=true))  
 
 # Elementos primitivos
 
@@ -55,7 +55,7 @@ El **bit 1** se implementa en la FPGA tirando un **cable** desde **VCC** hasta l
 
 En nuestros circuitos digitales los vemos como bloques que generan los bits 1 y 0, pero en realidad son **CABLES**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/000-ini/ini-bits.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ini/ini-bits.svg)  
 
 Esto es importante porque al ser cables **consumen muy pocos recursos** de la FPGA
 
