@@ -21,8 +21,8 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [input.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.png?raw=true))  
+* **Circuito Icestudio**: [input.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.png?raw=true))  
 
 # Descripción
 
