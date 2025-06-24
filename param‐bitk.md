@@ -29,7 +29,7 @@
 
 # Descripción
 
-Este circuito saca un **Bit genérico** por el **pin de salida**, donde hay conectado un **LED**. Es el primer circuito donde se utiliza un **parámetro** para definir este bit genérico. El parámetro empleado se ha denominado **Test**, y lo que hace este circuito es enviar este parámetro **TEST** al LED de salida. Como el valor usado para **Test** es **1**, el circuito **enciende el LED**. Se comporta exactamente igual que el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Decimos que son **circuitos equivalentes**
+Este circuito saca un **Bit genérico** por el **pin de salida**, donde hay conectado un **LED**. Es el primer circuito donde se utiliza un **parámetro** para definir este bit genérico. El parámetro empleado se ha denominado **Test**, y lo que hace este circuito es enviar este parámetro **TEST** al LED de salida. Como el valor usado para **Test** es **1**, el circuito **enciende el LED**. Se comporta exactamente igual que el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1). Decimos que son **circuitos equivalentes**
 
  Matemáticamente podríamos describir este circuito como el que realiza esta asignación 
 $$LED = Test$$
