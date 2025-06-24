@@ -19,12 +19,12 @@
 
 # Ficha: Bit genérico constante. Parámetro
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/param-bitk/param-bitk.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [param-bitk.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/param-bitk.png?raw=true))  
+* **Circuito Icestudio**: [param-bitk.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/param-bitk/param-bitk.ice)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/param-bitk/param-bitk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/param-bitk/param-bitk.png?raw=true))  
 
 # Descripción
 
@@ -50,7 +50,7 @@ El circuito **param-bitk** es en realidad un **Metacircuito**. El dibujo NO coin
 
 Esta **conversión** del **metacircuito** en un circuito u otro se produce en el momento de la **síntesis**. El sintetizador lee el valor del parámetro y **genera** el circuito correspondiente, que es el que se carga en la FPGA. Estas ideas se muestra en la siguiente figura:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/metacircuitos.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/param-bitk/metacircuitos.svg)  
 
 Los metacircuitos son herramientas muy potentes. Se utilizan en la **fase de diseño** y nos permiten ahorrar tiempo y describir con un esquema simple varios circuitos reales. El sintetizador lee el valor de los parámetros del metacircuito, asigna los valores correspondientes, construye el **circuito real** y lo sintetiza en la FPGA
 
@@ -84,7 +84,7 @@ El (Meta)circuito **param-bitk** agrupa en un sólo esquema las **implementacion
 * El circuito **param-bitk(Test=1)** es una implementación de LEDON-INF
 * El circuito **param-bitk(Test=0)** es una implementación de LEDOFF-INF
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/003-param-bitk/ledon-ledoff.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/param-bitk/ledon-ledoff.svg)  
 
 # Cronograma
 
