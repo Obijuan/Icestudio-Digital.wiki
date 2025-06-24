@@ -38,7 +38,7 @@ El circuito **LEDON-INF** es una **abstracción** que representa un circuito dig
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ledon-inf.svg)  
 
-El circuito **Fichas/ax-bit1** presentado en esta lámina es **la primera implementación** de **LEDON-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+El circuito **ax-bit1** presentado en esta lámina es **la primera implementación** de **LEDON-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
 
 # Cronograma
 
