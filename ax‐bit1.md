@@ -17,12 +17,12 @@
 
 # Ficha: Elemento primitivo: Bit-1
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ax-bit-1.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-bit1.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/001-ax-bit1/ax-bit1.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/001-ax-bit1/ax-bit-1.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ax-bit-1.png?raw=true))  
+* **Circuito Icestudio**: [ax-bit1.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit1/ax-bit1.ice)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit1/ax-bit-1.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ax-bit-1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ax-bit-1.png?raw=true))  
 
 # Descripción
 
@@ -36,9 +36,9 @@ En vez de usar los **LEDs nativos** de la [placa Alhambra-II](https://github.com
 
 El circuito **LEDON-INF** es una **abstracción** que representa un circuito digital que **enciende un LED** indefinidamente. Esto es, el LED estará encendido mientras el circuito esté **alimentado**. En cuanto se quita la alimentación el LED se apaga
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/001-ax-bit1/ledon-inf.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit1/ledon-inf.svg)  
 
-El circuito **001-ax-bit1** presentado en esta lámina es **la primera implementación** de **LEDON-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+El circuito **Fichas/ax-bit1** presentado en esta lámina es **la primera implementación** de **LEDON-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
 
 # Cronograma
 
