@@ -17,12 +17,12 @@
 
 # Ficha: Entrada 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/input.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [input.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/input.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/input.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/input.png?raw=true))  
+* **Circuito Icestudio**: [input.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.ice)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/003-param-bitk/param-bitk.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/input.png?raw=true))  
 
 # Descripción
 
@@ -44,7 +44,7 @@ También es el primer circuito **NO determinista**, ya que no se puede conocer a
 
 Este circuito es una implementación de otro circuito más abstracto: **LEDBTN**. Se trata de un circuito que enciende un LED cuando se aprieta el pulsador, y se apaga cuando se suelta
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/004-input/ledbtn.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/input/ledbtn.svg)  
 
 # Cronograma
 
