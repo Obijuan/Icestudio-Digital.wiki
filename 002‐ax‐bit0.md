@@ -16,12 +16,12 @@
 
 # Ficha: Elemento primitivo: Bit-0
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-bit0.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/002-ax-bit0/ax-bit0.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/002-ax-bit0/ax-bit-0.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ax-bit-0.png?raw=true))  
+* **Circuito Icestudio**: [ax-bit0.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit0/ax-bit0.ice)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit0/ax-bit-0.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.png?raw=true))  
 
 # Descripción
 
@@ -33,9 +33,9 @@ En realidad los pines de la FPGA que no se usan están en **alta-impedancia** po
 
 El circuito **LEDOFF-INF** es una **abstracción** que representa un circuito digital que **apaga un LED** indefinidamente. Esto es, el LED estará apagado mientras el circuito esté **alimentado**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/002-ax-bit0/ledoff-inf.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ledoff-inf.svg)  
 
-El circuito **002-ax-bit0** presentado en esta lámina es **la primera implementación** de **LEDOFF-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+El circuito **Fichas/ax-bit0** presentado en esta lámina es **la primera implementación** de **LEDOFF-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
 
 # Cronograma
 
