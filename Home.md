@@ -33,7 +33,7 @@ En todas las láminas hay un **código QR** que apunta a su **página en la wiki
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Home/05-lamina-test.svg)  
 
-Ejemplos de nombres de circuitos: **001-ax-bit**, **002-ax-bit0**, **002-param-bitk**...  La única excepción es la **Lámina 0**: [000-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/000%E2%80%90Ini), que no es un circuito como tal, sino donde se definen los **conceptos iniciales**
+Ejemplos de nombres de circuitos: **001-ax-bit**, **002-ax-bit0**, **002-param-bitk**...  La única excepción es la **Lámina 0**: [000-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini), que no es un circuito como tal, sino donde se definen los **conceptos iniciales**
 
 Cada circuito introduce **conceptos nuevos**, y utiliza conceptos definidos en circuitos previos. A estos circuitos los denominamos **dependencias**. Esto nos permite estudiar la evolución de los conceptos, y seguir las pista a conceptos complicados para entender sus **fundamentos**
 
