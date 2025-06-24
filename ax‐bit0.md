@@ -36,7 +36,7 @@ El circuito **LEDOFF-INF** es una **abstracción** que representa un circuito di
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ledoff-inf.svg)  
 
-El circuito **Fichas/ax-bit0** presentado en esta lámina es **la primera implementación** de **LEDOFF-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
+El circuito **ax-bit0** presentado en esta lámina es **la primera implementación** de **LEDOFF-INF**. Veremos en láminas sucesivas que se puede implementar de otras formas, pero todas ellas son **equivalentes**
 
 # Cronograma
 
