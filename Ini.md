@@ -1,5 +1,5 @@
 # Circuito 000-ini  
-| [⬅️ Home](https://github.com/Obijuan/Icestudio-Digital/wiki) | Navegar por los circuitos |[Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)   |
+| [⬅️ Home](https://github.com/Obijuan/Icestudio-Digital/wiki) | Navegar por los circuitos |[Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)   |
 |----|----|---|
 
 # Contenido
