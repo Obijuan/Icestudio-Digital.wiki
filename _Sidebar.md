@@ -6,7 +6,7 @@
 000. [Conceptos iniciales](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini)  
 001. [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)   
 002. [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)  
-003. [param-bitk](https://github.com/Obijuan/Icestudio-Digital/wiki/003%E2%80%90param%E2%80%90bitk)  
+003. [param-bitk](https://github.com/Obijuan/Icestudio-Digital/wiki/param%E2%80%90bitk)  
 004. [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)  
 005. [label](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label)  
 006. [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)  
