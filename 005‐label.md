@@ -17,12 +17,12 @@
 
 # Ficha: Etiquetas
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/label.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [label.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.png?raw=true))  
+* **Circuito Icestudio**: [label.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/label.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/label.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/label.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/label.png?raw=true))  
 
 # Descripción
 
@@ -32,7 +32,7 @@ Una **etiqueta** es un **elemento FICTICIO**, o META-ELEMENTO, que representa **
 
 El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en el mismo circuito que [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Si mirásemos con rayos x el interior de la FPGA NO veríamos ninguna etiqueta. Lo que vemos son sus **cables** equivalentes
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/descripcion-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/descripcion-01.svg)  
 
 # Etiquetas
 
@@ -40,7 +40,7 @@ El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en
 
 En esta foto se muestra un prototipo de un **circuito digital**, construido mediante **chips** y **cables** reales. Es un ejemplo de cableado en un circuito real. ¡El cableado es un infierno!
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-01.jpg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/etiquetas-01.jpg)  
 
 Por ello, en el diseño, se hace esta **abstracción** de las etiquetas. Los diseños quedan mucho más **limpios** y **fáciles de entender**
 
@@ -48,7 +48,7 @@ Las etiquetas siempre vienen al menos por **pares**: la etiqueta izquierda y la 
 
 Como regla nemotécnica sólo hay que saber que las **etiquetas de entrada** son similares a los **pines de entrada** y las **etiquetas de salida** a los **pines de salida**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/etiquetas-02.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/etiquetas-02.svg)  
 
 # Circuito: LED-INF
 
