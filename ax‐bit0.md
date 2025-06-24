@@ -17,12 +17,12 @@
 
 # Ficha: Elemento primitivo: Bit-0
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit0.svg)  
 
 # Descargas
 
 * **Circuito Icestudio**: [ax-bit0.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit0/ax-bit0.ice)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit0/ax-bit-0.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit-0.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/ax-bit0/ax-bit0.svg)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-bit0/ax-bit0.png?raw=true))  
 
 # Descripción
 
