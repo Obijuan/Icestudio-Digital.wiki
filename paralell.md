@@ -24,7 +24,7 @@
 # Descargas
 
 * **Circuito Icestudio**: [paralell.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.png?raw=true))  
 
 # Descripción
 
