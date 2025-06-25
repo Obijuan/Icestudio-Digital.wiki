@@ -18,12 +18,12 @@
 
 # Ficha: Paralelismo
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [paralell.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/paralell.png?raw=true))  
+* **Circuito Icestudio**: [paralell.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/005-label/label.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/paralell.png?raw=true))  
 
 # Descripción
 
@@ -45,7 +45,7 @@ El **principio de superposición**, también llamado **principio de paralelismo*
 
 La operación `//` significa "Poner un circuito en paralelo con otro", es decir, uno al lado del otro
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/superposition-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/superposition-01.svg)  
 
 Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) con salida `D0`, que sabemos que es válido porque ya lo hemos construido y probado. Tenemos también otro circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) independiente, con salida `D1`. Como `D0` es diferente a `D1`, ENTONCES podemos construir el circuito `paralell` que permite encender 2 LEDs. Este circuito es válido
 
@@ -53,7 +53,7 @@ Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del c
 
 Esta es la **primera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/circuito-2LEDON-INF.svg)  
 
 # Cronograma
 
