@@ -48,7 +48,7 @@ La operación `//` significa "Poner un circuito en paralelo con otro", es decir,
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/superposition-01.svg)  
 
-Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1) con salida `D0`, que sabemos que es válido porque ya lo hemos construido y probado. Tenemos también otro circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1) independiente, con salida `D1`. Como `D0` es diferente a `D1`, ENTONCES podemos construir el circuito `paralell` que permite encender 2 LEDs. Este circuito es válido
+Esta regla es la que se ha aplicado con el circuito **paralell**. Se parte del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1) con salida `D0`, que sabemos que es válido porque ya lo hemos construido y probado. Tenemos también otro circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1) independiente, con salida `D1`. Como `D0` es diferente a `D1`, ENTONCES podemos construir el circuito `paralell` que permite encender 2 LEDs. Este circuito es válido
 
 # Circuito 2LEDON-INF
 
