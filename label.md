@@ -66,7 +66,7 @@ El cronograma es **el mismo** que el del circuito [ax-bit1](https://github.com/O
 |  LC      |  1       |  7680  | Celdas lógicas |
 |  IO      |  1       |  256   | Bloques de E/S |
 
-Los recursos consumidos son los mismos que los del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)
+Los recursos consumidos son los mismos que los del circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)
 
 # Conceptos nuevos
 
