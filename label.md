@@ -1,5 +1,5 @@
 # Circuito 005-label  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/input) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)  |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/input) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell)  |
 |----|----|---| 
 
 # Contenido
