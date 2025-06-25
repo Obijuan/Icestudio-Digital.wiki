@@ -31,7 +31,7 @@ Este circuito mantiene **un LED encendido infinitamente**. Es un circuito **equi
 
 Una **etiqueta** es un **elemento FICTICIO**, o META-ELEMENTO, que representa **un cable**. El extremo izquierdo del cable se implementa con lo que llamamos la **etiqueta de salida**, accesible desde icestudio en el menú `basic/output label` (Por eso llamamos a este bloque `basic.output label`. El extremo derecho del cable se representa con la **etiqueta de entrada**, accesible desde `basic/input label` (Lo llamamos `basic.input label`)
 
-El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en el mismo circuito que [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1). Si mirásemos con rayos x el interior de la FPGA NO veríamos ninguna etiqueta. Lo que vemos son sus **cables** equivalentes
+El circuito es en realidad un **META-CIRCUITO**. Al sintetizarlo se convierte en el mismo circuito que [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1). Si mirásemos con rayos x el interior de la FPGA NO veríamos ninguna etiqueta. Lo que vemos son sus **cables** equivalentes
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label/descripcion-01.svg)  
 
