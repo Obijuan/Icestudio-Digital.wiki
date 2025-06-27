@@ -28,7 +28,7 @@
 
 Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell) y consume los **mismos recursos**
 
-Está implementado de una manera diferente, mediante una **etiqueta** que define el cable **on**. De la etiqueta derecha se sacan dos cables, uno hacia `D1' y otro hacia `D0`
+Está implementado de una manera diferente, mediante una **etiqueta** que define el cable **on**. De la etiqueta derecha se sacan dos cables, uno hacia `D1` y otro hacia `D0`
 
 En este circuito NO se introducen ni principios ni conceptos nuevos. Es una aplicación directa del **principio de duplicación de bits**. Para la construcción de este circuito partimos del circuito [label](https://github.com/Obijuan/Icestudio-Digital/wiki/label) y luego lo extendemos conectando una salida adicional, utilizando el **principio de duplicación de bits** enunciado en el circuito [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup)   
 
