@@ -1,3 +1,4 @@
+# Circuito 008-label-dup  
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/009%E2%80%903labels)  |
 |----|----|---| 
 
