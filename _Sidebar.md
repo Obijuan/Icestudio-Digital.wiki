@@ -11,7 +11,7 @@
 005. [label](https://github.com/Obijuan/Icestudio-Digital/wiki/label)  
 006. [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell)  
 007. [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup)  
-008. [label-dup](https://github.com/Obijuan/Icestudio-Digital/wiki/008%E2%80%90label%E2%80%90dup)  
+008. [label-dup](https://github.com/Obijuan/Icestudio-Digital/wiki/label%E2%80%90dup)  
 009. [3labels](https://github.com/Obijuan/Icestudio-Digital/wiki/009%E2%80%903labels)  
 010. [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/010%E2%80%90ax%E2%80%90not)  
 010. [complementary](https://github.com/Obijuan/Icestudio-Digital/wiki/010.1%E2%80%90complementary)  
