@@ -1,5 +1,5 @@
 # Circuito 006-paralell  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/label) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/007%E2%80%90Dup)  |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/label) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup)  |
 |----|----|---| 
 
 # Contenido
