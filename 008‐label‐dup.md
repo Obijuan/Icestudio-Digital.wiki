@@ -17,12 +17,12 @@
 
 # Ficha: Etiqueta con duplicación de bits
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label-dup/label-dup.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [label-dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/008-label-dup/label-dup.png?raw=true))  
+* **Circuito Icestudio**: [label-dup.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label-dup/label-dup.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label-dup/label-dup.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label-dup/label-dup.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/label-dup/label-dup.png?raw=true))  
 
 # Descripción
 
