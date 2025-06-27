@@ -1,5 +1,5 @@
 # Circuito 007-dup  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/008%E2%80%90label%E2%80%90dup)   |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/label%E2%80%90dup)   |
 |----|----|---| 
 
 # Contenido
