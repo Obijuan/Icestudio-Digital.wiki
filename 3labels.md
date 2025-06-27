@@ -1,3 +1,4 @@
+# Circuito 3labels  
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/label%E2%80%90dup) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/010%E2%80%90ax%E2%80%90not)   |
 |----|----|---| 
 
