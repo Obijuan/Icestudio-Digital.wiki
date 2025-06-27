@@ -26,7 +26,7 @@
 
 # Descripción
 
-Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell) y consume los **mismos recursos**
+Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell) y consume los **mismos recursos**
 
 Está implementado de una manera diferente, mediante una **etiqueta** con **2 conexiones**. Cuando definimos una **etiqueta** necesitamos al menos 2 bloques de etiqueta: uno situado a la izquierda y otro a la derecha, ambos con el **mismo nombre**. Podemos añadir más etiquetas en la derecha (etiquetas de entrada), con el mismo nombre. Cada una de ellas representa **una conexión**. Cada nueva conexión es una **duplicación de bits**, exactamente igual que como lo hacemos con los **puntos de conexion** y los **cables**
 
@@ -44,7 +44,7 @@ En esta figura se muestra un ejemplo del establecimiento de 3 conexiones, utiliz
 
 Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/circuito-2LEDON-INF.svg)  
 
 # Cronograma
 
