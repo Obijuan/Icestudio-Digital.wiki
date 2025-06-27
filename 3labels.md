@@ -48,7 +48,7 @@ Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 L
 
 # Cronograma
 
-El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)
+El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell)
 
 # Recursos
 
