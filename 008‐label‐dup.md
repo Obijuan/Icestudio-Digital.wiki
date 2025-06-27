@@ -26,11 +26,11 @@
 
 # Descripción
 
-Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell) y consume los **mismos recursos**
+Este circuito **enciende 2 LEDs indefinidamente**. Es equivalente al circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell) y consume los **mismos recursos**
 
 Está implementado de una manera diferente, mediante una **etiqueta** que define el cable **on**. De la etiqueta derecha se sacan dos cables, uno hacia `D1' y otro hacia `D0`
 
-En este circuito NO se introducen ni principios ni conceptos nuevos. Es una aplicación directa del **principio de duplicación de bits**. Para la construcción de este circuito partimos del circuito [label](https://github.com/Obijuan/Icestudio-Digital/wiki/005%E2%80%90label) y luego lo extendemos conectando una salida adicional, utilizando el **principio de duplicación de bits** enunciado en el circuito [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/007%E2%80%90Dup)   
+En este circuito NO se introducen ni principios ni conceptos nuevos. Es una aplicación directa del **principio de duplicación de bits**. Para la construcción de este circuito partimos del circuito [label](https://github.com/Obijuan/Icestudio-Digital/wiki/label) y luego lo extendemos conectando una salida adicional, utilizando el **principio de duplicación de bits** enunciado en el circuito [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup)   
 
 # Construcción del circuito
 
@@ -47,11 +47,11 @@ Los **principios fundamentales de construcción** de este circuito se pueden def
 
 Esta es la **tercera implementación** del circuito 2LEDON-INF, que enciende 2 LEDs indefinidamente, hasta que se quite la alimentación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/006-paralell/circuito-2LEDON-INF.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/paralell/circuito-2LEDON-INF.svg)  
 
 # Cronograma
 
-El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/006%E2%80%90paralell)
+El cronograma de este circuito es igual al del circuito [paralell](https://github.com/Obijuan/Icestudio-Digital/wiki/paralell)
 
 # Recursos
 
