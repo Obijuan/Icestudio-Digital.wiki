@@ -4,4 +4,6 @@
 
 # Contenido
 
+# Ficha: Constante definida con lógica negativa
+
 🚧 TODO 🚧
