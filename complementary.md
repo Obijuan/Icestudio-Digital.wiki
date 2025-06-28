@@ -21,3 +21,6 @@
 En esta ficha se describe un **fragmento**. Es un **caso de uso** de la **puerta NOT**. Por la entrada se recibe **una señal** y por la salida de la puerta OR lo que se obtiene es su **complementaria**, también denominada **negada**
 
 Si denotamos por `a` la señal de entrada, y por `x` la señal de salida, matemáticamente escribimos que: $x=\overline{a}$. Es decir, que `x` es la señal complementaria de `a`
+
+# Señales complementarias
+
