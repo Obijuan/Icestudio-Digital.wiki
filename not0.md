@@ -36,13 +36,13 @@ Este circuito, por tanto, es equivalente a [ax-bit1](https://github.com/Obijuan/
 
 # Principio de Simplificación  
 
-Este circuito está formado por elementos que ya hemos visto en circuitos previos. Podríamos suponer que los recursos consumidos serían iguales a la suma de los recursos de cada uno de estos componentes. Observando los recursos del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0), deducimos que el componente **Bit-0** ocupa 2 celdas lógicas. Observando el circuito [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/010%E2%80%90ax%E2%80%90not), la puerta NOT ocupa 3. Podríamos deducir que este circuito ocupa en total 5 celdas lógicas
+Este circuito está formado por elementos que ya hemos visto en circuitos previos. Podríamos suponer que los recursos consumidos serían iguales a la suma de los recursos de cada uno de estos componentes. Observando los recursos del circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0), deducimos que el componente **Bit-0** ocupa 2 celdas lógicas. Observando el circuito [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not), la puerta NOT ocupa 3. Podríamos deducir que este circuito ocupa en total 5 celdas lógicas
 
 PERO esto NO es así. Resulta que ocupa **¡¡SOLO 1 celda!!**. ¿Qué está pasando aquí?
 
 Lo que está pasando es que se aplica el **principio de simplificación**. Resulta que el **bit-0** es CONSTANTE. Es decir, que no cambia nunca su valor durante toda la vida del circuito. Como está conectado directamente a una **puerta NOT**, la salida de esta puerta es SIEMPRE el **bit-1**. Nunca cambia. El **sintetizador** analiza el circuito y detecta esta salida constante, por lo que la sustituye por **bit-1**
 
-De esta forma, el circuito **not0** es exactamente **el mismo** que el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)
+De esta forma, el circuito **not0** es exactamente **el mismo** que el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)
 
 En realidad **not0** lo podemos considerar también como un METACIRCUITO. El sintetizador lo procesa y lo convierte en el circuito REAL, que está simplificado, y es el que se configura en la FPGA
 
