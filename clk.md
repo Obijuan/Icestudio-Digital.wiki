@@ -19,12 +19,12 @@
 
 # Ficha: Reloj del sistema
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/clk.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [clk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/clk.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/clk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/clk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/clk.png))  
+* **Circuito Icestudio**: [clk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.png))  
 
 # Descripción
 
@@ -32,7 +32,7 @@ Circuito de acceso al **reloj del sistema**. La señal del reloj es **exterior**
 
 Esta señal de reloj se lleva a través de **un cable** a los elementos que lo necesiten. En este primer circuito de ejemplo, la señal de reloj se lleva directamente al pin de salida `D0` donde la visualizamos
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/description-1.svg) 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/description-1.svg) 
 
 Como la **frecuencia** del reloj es **alta**, nuestros ojos no aprecian ningún **parpadeo**, sino que simplemente ven el **LED encendido**, aunque con una **intensidad menor** que cuando se enciende con el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
 
@@ -42,21 +42,21 @@ Dado que este circuito es un único cable que une directamente un pin de entrada
 
 Todos los **elementos secuenciales**, que empiezan a partir de la próxima ficha, tienen una entrada de reloj. El **reloj del sistema** es una señal de **frecuencia fija** que proviene del exterior, y que se mete en la FPGA. Esta señal, típicamente, se lleva en nuestros diseños a una etiqueta `clk` y con ella se realizan las conexiones a las entradas de reloj de los diferentes circuitos de nuestro diseño
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/reloj-sistema-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/reloj-sistema-1.svg)  
 
 Típicamente en Icestudio esta etiqueta se nombra como `clk` (aunque se podría poner cualquier otro nombre) y se cambia su color a un amarillo-verdoso para distinguirlo del resto de etiquetas, ya que la señal de reloj es **especial** y **muy importante**
 
 El reloj del sistema es una **señal cuadrada** de **frecuencia fija**. Se divide en **periodos** de igual duración **T**. Dentro de cada ciclo la señal está un tiempo `T/2` a **nivel alto** y `T/2` a **nivel bajo**
 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/reloj-sistema-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/reloj-sistema-2.svg)  
 
 
 Cuando la señal pasa de nivel bajo a nivel alto lo denominamos **flanco de subida**, y cuando cambia del nivel alto al bajo **flanco de bajada**
 
 Cada vez que se repite al señal, comienza un nuevo ciclo. Para nosotros un ciclo comienza con el flanco de subida, luego llega un flanco de bajada y finalmente un nuevo flanco de subida, donde comienza el siguiente ciclo
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/reloj-sistema-3.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/reloj-sistema-3.svg)  
 
 El periodo lo definimos como el **tiempo** que transcurre entre **dos flancos de subda**, y la **frecuencia** como su inversa (en hz)
 
@@ -92,19 +92,19 @@ Para medir utilizamos un **Analizador lógico**, como por ejemplo este de amazon
 
 Utilizamos dos cables hembra-hembra para la conexión entre el analizador y la Alhambra-II. Uno para **GND** y el otro para la salida del **pin D0** de la FPGA. **Este es el escenario**:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/analizador-logico-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-logico-1.svg)  
 
 En esta imagen se muestran los detalles de las conexiones en el **conector del analizador**:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/analizador-logico-2.svg)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-logico-2.svg)
 
 En esta imagen se muestra el patillaje. En la parte superior están los 4 canales pares: **ch6**, **ch4**, **ch2** y **ch0**, y en la inferior los 4 canales impares: **ch7**, **ch5**, **ch3** y **ch1**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/analizador-logico-3.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-logico-3.svg)  
 
 Pare realizar las mediciones utilizamos el programa [PulseView](https://sigrok.org/wiki/PulseView). Este es el **resultado**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/025-clk/analizador-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-1.png)  
 
 Observamos la señal de reloj. Y comprobamos que tiene una frecuencia de 12MHZ (Periodo de 83.3ns)  
 
