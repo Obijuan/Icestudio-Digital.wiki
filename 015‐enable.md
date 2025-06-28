@@ -18,11 +18,11 @@
 
 # Ficha: Puerta AND de habilitación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/enable.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/enable.svg)  
 
 # Descargas
  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/enable.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/enable.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/enable.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/enable.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/enable.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/enable.png?raw=true))  
 
 # Descripción
 
@@ -40,7 +40,7 @@ El dejar pasar o no una señal es una de las aplicaciones de la puerta AND. Las 
 
 Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). Como un bit constante a `0`. Pero cuando está habilitada, se comporta como un **cable**, similar al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input): Lo que llega por su entrada se saca por la salida
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/puerta-and-enable.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/puerta-and-enable.svg)  
 
 # Principio de enable
 
@@ -52,19 +52,19 @@ Para probar el **principio de enable** utilizamos el circuito [ax-and](https://g
 
 En esta imagen vemos su funcionamiento. Como NO está pulsado `SW2`, la señal `SW1` está deshabilitada, por lo que por mucho que apretemos el pulsador `SW1`, el LED nunca se enciende (la señal nunca atraviesa la puerta)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/test-01.svg)  
 
 En esta **animación** se muestra este comportamiento de **señal deshabilitada**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-03-disable-animacion.gif)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/test-03-disable-animacion.gif)  
 
 Sin embargo, si ahora dejamos pulsado `SW2`, la señal `SW1` está habilitada, por lo que veremos cómo el LED sigue el ritmo de su entrada
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-04.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/test-04.svg)  
 
 En esta **animación** se muestra este comportamiento de **señal habilitada**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/015-enable/test-06-enable-animacion.gif)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/test-06-enable-animacion.gif)  
 
 # Cronograma
 
