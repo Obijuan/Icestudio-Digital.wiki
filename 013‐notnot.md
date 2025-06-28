@@ -18,12 +18,12 @@
 
 # Ficha: Principio de la doble negación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/notnot.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [notnot.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/notnot.png?raw=true))  
+* **Circuito Icestudio**: [notnot.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/notnot.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/notnot.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/notnot.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/notnot.png?raw=true))  
 
 # Descripción
 
@@ -43,7 +43,7 @@ Si en un circuito tenemos **dos puertas NOT en serie**, el sintetizador las elim
 
 En este circuito se cumplen las premisas del **principio de la doble NOT**, por lo que el **circuito real** es un cable que une la entrada con la salida. Es decir, que el circuito real es [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/013-notnot/simplificacion-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/simplificacion-01.svg)  
 
 # Circuito LEDBTN
 
