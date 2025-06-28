@@ -9,6 +9,11 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Señales complementarias](#se%C3%B1ales-complementarias)  
 * [Principio de complementariedad](#principio-de-complementariedad)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
 
 # Ficha: Principio de complementaridad
 
@@ -36,7 +41,24 @@ Dada una señal digital `a`, su **complementaria** es una nueva señal `x` que s
 
 La señal complementaria está a nivel `1`en los instantes de tiempo en los que la señal `a` está a `0`, y está a `0` en los intervalos de tiempo en los que está  a `1`
 
+# Cronograma
 
-🚧 TODO 🚧
+En el cronograma mostrado en la ficha se presenta la **complementaria** de la señal 1.  La señal 1 está activa durante los ciclos 3,4 y 5, por lo que la señal complementada está a `0` en esos intervalos, y a `1`en el resto
 
+# Conceptos nuevos
+
+* **Señal complementaria**: Se define la señal complementaria de una dada como auqella señal nueva que está activa (a `1`) en los intervalos de tiempo en los que la señal está a `0`, y viceversa, está a '0' en los intervalos donde la original está a `1`
+* **Principio de complementaridad**: La señal complementaria se calcula aplicando una operación NOT a la señal original
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
