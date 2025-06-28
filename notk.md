@@ -19,5 +19,17 @@
 
 # Descripción
 
+Se trata de un **META-Circuito** que se comporta de diferente manera según el valor de la constante **k_n**. Cuando `k_n` es `0`,  sale un `1` por la salida. Se comporta como el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)
+
+Cuando el `k_n` es `1`, sale un `0`. El circuito se comporta igual que [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)
+
+La nomenclatura `k_n` significa que la constante `k` está definida en **lógica negativa**
+
+Matemáticamente, el comportamiento del circuito lo podríamos describir así:
+
+* **k_n=0**: LED=1. LED siempre encendido
+* **k_n=1**. LED=0. LED siempre apagado
+
+Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [not0](https://github.com/Obijuan/Icestudio-Digital/wiki/not0)  y [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/not1)  
 
 🚧 TODO 🚧
