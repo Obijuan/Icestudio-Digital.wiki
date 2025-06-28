@@ -19,12 +19,12 @@
 
 # Ficha: Elemento primitivo OR
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-or.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ax-or.png))  
+* **Circuito Icestudio**: [ax-or.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.png))  
 
 # Descripción
 
@@ -70,7 +70,7 @@ El circuito abstracto **LEDOR2BTN** tiene dos entradas y una salida. Sus dos ent
 
 En esta figura se muestra gráficamente su funcionamiento:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/020-ax-or/ledor2btn.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ledor2btn.svg)  
 
 El circuito **ax-or** es la **una implementación** de LEDOR2BTN
 
