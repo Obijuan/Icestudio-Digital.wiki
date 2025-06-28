@@ -17,12 +17,12 @@
 
 # Ficha: Simplificación de habilitación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/or1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/or1.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [or1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/or1.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/or1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/or1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/or1.png?raw=true))  
+* **Circuito Icestudio**: [or1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/or1.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/or1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/or1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/or1.png?raw=true))  
 
 # Descripción
 
@@ -32,7 +32,7 @@ Este circuito deja encendido un LED indefinidamente, porque la puerta OR, al ten
 
 Debido al **principio de simplificación** el circuito real que se implementa en la FPGA es el siguiente:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/023-or1/simplificacion.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or1/simplificacion.svg)  
 
 La salida está siempre a `1`, y la entrada se deja sin conectar (pero ocupa espacio: consume 1 bloque IO)  
 
