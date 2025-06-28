@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Principio de complementaridad](#ficha-principio-complementaridad)  
+* [Ficha: Principio de complementaridad](#ficha-principio-de-complementaridad)  
 
 # Ficha: Principio de complementaridad
 
