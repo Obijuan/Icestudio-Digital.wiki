@@ -19,8 +19,8 @@
 013. [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/not1)  
 014. [notk](https://github.com/Obijuan/Icestudio-Digital/wiki/notk)  
 015. [notnot](https://github.com/Obijuan/Icestudio-Digital/wiki/notnot)  
-016. [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90and)  🚧
-017. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/015%E2%80%90enable)  
+016. [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90and)  
+017. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/015%E2%80%90enable)  🚧
 018. [intersection](https://github.com/Obijuan/Icestudio-Digital/wiki/016%E2%80%90intersection)  
 019. [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0)  
 020. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1)  
