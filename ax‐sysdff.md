@@ -17,12 +17,12 @@
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-sysdff.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/ax-sysdff.png))  
+* **Circuito Icestudio**: [ax-sysdff.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.png))  
 
 # Descripción
 
@@ -64,7 +64,7 @@ Este es el **primer circuito** en el que se genera una **señal varible**. Hasta
 
 El circuito abstracto **STEP1** es un circuito secuencial que genera por su salida la **funcion escalón1**, la cual se cambia de `0` a `1` en el ciclo 1
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/step1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/step1.svg)  
 
 Si se conecta un LED a su salida, se verá que está encendido indefinidamente. En realidad está apagado durante el ciclo 0, un ciclo después de encender el circuito, pero es tan rápido que el ojo humano no lo detecta. Para nosotros este circuito es similar a LEDON-INF
 
@@ -80,11 +80,11 @@ El estado de un circuito cambia con el tiempo. La **tabla de transiciones** nos 
 
 Para el caso del biestable D, la **tabla de transiciones** se muestra en esta figura:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/estado-sys-dff.svg)  
 
 El biestable D es el circuito secuencial más simplificado, por que si nos fijamos en la tabla, el estado siguiente sólo está determinado por su entrada, y no por el estado actual, por lo que la tabla se puede **simplificar**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/estado-sys-dff-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/estado-sys-dff-2.svg)  
 
 # Evolución del estado
 
@@ -92,7 +92,7 @@ El estado de un circuito evoluciona con el tiempo y con los valores de las entra
 
 Para este circuito de ejemplo la tabla de estado sólo tiene 2 filas. En la primer se indica el estado inicial, que es `0`. Al llegar un flanco de reloj, se pasa al ciclo 1 y el estado cambia a `1`, permaneciendo en él hasta el infinito
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/026-ax-sysdff/evolucion-estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/evolucion-estado-1.svg)  
 
 
 (Diagrama de estado)  
