@@ -7,6 +7,7 @@
 * [Constante definida con lógica negativa](#ficha-constante-definida-con-l%C3%B3gica-negativa)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Circuito real](#circuito-real)  
 
 # Ficha: Constante definida con lógica negativa
 
@@ -31,5 +32,19 @@ Matemáticamente, el comportamiento del circuito lo podríamos describir así:
 * **k_n=1**. LED=0. LED siempre apagado
 
 Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [not0](https://github.com/Obijuan/Icestudio-Digital/wiki/not0)  y [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/not1)  
+
+# Circuito real
+
+Debido al **principio de simplificación**, la puerta NOT desaparece físicamente, y los **circuitos reales** implementados dependen del valor de la constante `k_n`
+
+Esto es lo que ocurre cuando el `k_n` es `0`:
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-1.svg)  
+
+Y esto cuando el modo es `1`:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-2.svg)  
 
 🚧 TODO 🚧
