@@ -17,12 +17,12 @@
 
 # Ficha: Simplificación de deshabilitación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/and0.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/and0.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [and0.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/and0.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/and0.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/and0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/and0.png?raw=true))  
+* **Circuito Icestudio**: [and0.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/and0.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/and0.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/and0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/and0.png?raw=true))  
 
 # Descripción
 
@@ -32,7 +32,7 @@ Este circuito deja apagado un LED indefinidamente, porque la puerta AND, al tene
 
 Debido al **principio de simplificación** el circuito real que se implementa en la FPGA es el siguiente:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/017-and0/simplificacion.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and0/simplificacion.svg)  
 
 La salida está siempre a `0`, y la entrada se deja sin conectar (pero ocupa espacio: consume 1 bloque IO)  
 
