@@ -18,12 +18,12 @@
 
 # Ficha: Principio de simplificación de la OR transparente/habilitación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/ork.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/ork.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ork.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/ork.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/ork.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/ork.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/ork.png?raw=true))  
+* **Circuito Icestudio**: [ork.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/ork.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/ork.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/ork.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/ork.png?raw=true))  
 
 # Descripción
 
@@ -44,11 +44,11 @@ Debido al **principio de simplificación**, la puerta OR desaparece físicamente
 
 Esto es lo que ocurre cuando el modo es `1`:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/simplificacion-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/simplificacion-1.svg)  
 
 Y esto cuando el modo es `0`:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/024-ork/simplificacion-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ork/simplificacion-2.svg)  
 
 # Circuito LED-INF
 
