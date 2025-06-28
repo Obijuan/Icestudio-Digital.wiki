@@ -19,12 +19,12 @@
 
 # Ficha: Elemento primitivo: NOT
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ax-not.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-not.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ax-not.png?raw=true))  
+* **Circuito Icestudio**: [ax-not.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ax-not.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ax-not.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ax-not.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ax-not.png?raw=true))  
 
 # Descripción
 
@@ -67,7 +67,7 @@ El circuito abstracto LEDOFFBTN tiene una entrada y una salida. Por su entrada s
 
 El circuito **ax-not** es la primera implementación de **LEDOFFBTN**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/010-ax-not/ledoffbtn.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-not/ledoffbtn.svg)  
 
 # Cronograma
 
