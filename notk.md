@@ -37,14 +37,12 @@ Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [not0
 
 Debido al **principio de simplificación**, la puerta NOT desaparece físicamente, y los **circuitos reales** implementados dependen del valor de la constante `k_n`
 
-Esto es lo que ocurre cuando el `k_n` es `0`:
+Esto es lo que ocurre cuando `k_n` es `0`:
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notk/simplificacion-1.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-1.svg)  
+Y esto cuando el `k_n` es `1`:
 
-Y esto cuando el modo es `1`:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notk/simplificacion-2.svg)  
 
 🚧 TODO 🚧
