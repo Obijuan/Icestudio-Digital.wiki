@@ -8,6 +8,8 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito real](#circuito-real)  
+* [Circuito LEDOFF-INF](#circuito-ledoff-inf)  
+* [Circuito LEDON-INF](#circuito-ledon-inf)  
 
 # Ficha: Constante definida con lógica negativa
 
@@ -44,5 +46,13 @@ Esto es lo que ocurre cuando `k_n` es `0`:
 Y esto cuando el `k_n` es `1`:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notk/simplificacion-2.svg)  
+
+# Circuito LEDOFF-INF
+
+Cuando `k_n` es `1`, este circuito es otra **implementación** de LEDOFF-INF
+
+# Circuito LEDON-INF
+
+Cuando `k_n` es `0`, este circuito es otra **implementación** de LEDON-INF
 
 🚧 TODO 🚧
