@@ -28,7 +28,7 @@
 
 # Descripción
 
-Este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input). Se controla el LED con un pulsador
+Este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input). Se controla el LED con un pulsador
 
 Cuando el pulsador NO está apretado, se recibe un `0` por la entrada. Al pasar por la primera NOT se convierte en un `1` y vuelve a convertirse a `0` al pasar por la segund puerta NOT, lo que mantiene el LED apagado. Cuando se aprieta el pulsador ocurre lo mismo pero con el bit '1'. Primero se recibe un '1', que pasa '0' a través de la primera NOT, luego se transforma de nuevo en '1' al atravesar la segunda y esto hace que el LED se encienda
 
