@@ -1,5 +1,5 @@
 # Circuito 015-notnot    
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/notk) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/014%E2%80%90ax%E2%80%90and)   |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/notk) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90and)   |
 |----|----|---| 
 
 # Contenido
