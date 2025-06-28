@@ -1,5 +1,5 @@
 # Circuito 024-or0  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/union) | Navegar por los circuitos |  [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/023%E2%80%90or1) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/union) | Navegar por los circuitos |  [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/or1) |
 |----|----|---| 
 
 # Contenido
