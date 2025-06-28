@@ -17,12 +17,12 @@
 
 # Ficha: Principio de la AND transparente
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/and1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/and1.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [and1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/and1.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/and1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/and1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/and1.png?raw=true))  
+* **Circuito Icestudio**: [and1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/and1.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/and1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/and1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/and1.png?raw=true))  
 
 # Descripción
 
@@ -34,7 +34,7 @@ Sin embargo, como la entrada de **enable** está a `1` indefinidamente, se aplic
 
 Debido al **principio de simplificación** el circuito real que se implementa en la FPGA es el siguiente:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/018-and1/simplificacion.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/simplificacion.svg)  
 
 Es decir, el circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)  
 
