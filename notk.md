@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Constante definida con lógica negativa](#ficha-constante-definida-con-l%C3%B3gica-negativa)  
+
 # Ficha: Constante definida con lógica negativa
 
 🚧 TODO 🚧
