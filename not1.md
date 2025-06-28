@@ -32,15 +32,15 @@ Si lo escribimos matemáticamente, para apagar un LED tenemos que hacer esta ope
 
 El funcionamiento es bastante obvio. Se parte del **bit-1** que al pasar por la puerta NOT se convierte en un el **bit-0** y es el que hace que se apage el LED
 
-Este circuito, por tanto, es equivalente a [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)  
+Este circuito, por tanto, es equivalente a [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)  
 
 # Circuito real
 
-En este circuito se cumplen las premisas del **principio de simplificación**, y por tanto el **sintetizador** detecta que la salida de la puerta NOT es siempre el valor constante **Bit-0** y por ello realiza la sustitución, obteniendo el **circuito real** que es exactamente [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
+En este circuito se cumplen las premisas del **principio de simplificación**, y por tanto el **sintetizador** detecta que la salida de la puerta NOT es siempre el valor constante **Bit-0** y por ello realiza la sustitución, obteniendo el **circuito real** que es exactamente [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/not1/simplificacion-01.svg)  
 
-Los recursos ocupados son, por tanto, los mismos que [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)
+Los recursos ocupados son, por tanto, los mismos que [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)
 
 # Circuito: LEDOFF-INF
 
