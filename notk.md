@@ -10,6 +10,11 @@
 * [Circuito real](#circuito-real)  
 * [Circuito LEDOFF-INF](#circuito-ledoff-inf)  
 * [Circuito LEDON-INF](#circuito-ledon-inf)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Constante definida con lógica negativa
 
@@ -55,4 +60,36 @@ Cuando `k_n` es `1`, este circuito es otra **implementación** de LEDOFF-INF
 
 Cuando `k_n` es `0`, este circuito es otra **implementación** de LEDON-INF
 
-🚧 TODO 🚧
+# Recursos
+
+* **k_n**: `0`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  1       |  256   | Bloques de E/S |
+
+* **k_n**: `1`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  1       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+No hay conceptos nuevos en este circuito. Es un ejemplo de la aplicación de los **principio de simplificación** de la puerta NOT
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
