@@ -32,7 +32,7 @@ Si lo escribimos matemáticamente, para encender un LED tenemos que hacer esta o
 
 El funcionamiento es bastante obvio. Se parte del **bit-0** que al pasar por la puerta NOT se convierte en un el **bit-1** y es el que hace que se encienda el LED
 
-Este circuito, por tanto, es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
+Este circuito, por tanto, es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
 
 # Principio de Simplificación  
 
