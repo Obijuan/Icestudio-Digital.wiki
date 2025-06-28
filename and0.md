@@ -1,5 +1,5 @@
 # Circuito 019-and0  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/intersection) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/intersection) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/and1) |
 |----|----|---| 
 
 # Contenido
