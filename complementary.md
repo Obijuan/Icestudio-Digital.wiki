@@ -28,12 +28,8 @@ Si denotamos por `a` la señal de entrada, y por `x` la señal de salida, matem�
 
 Definimos la **señal complementaria** de otra señal como aquella que es la **negada** en todos los intervalos de tiempo.  
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/complementary/senal-complementaria.svg)  
+
 🚧 TODO 🚧
-
------
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/016-intersection/interseccion-senales.svg)  
-
-La operación de **intersección de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
 
 
