@@ -42,7 +42,7 @@ Si en un circuito tenemos **dos puertas NOT en serie**, el sintetizador las elim
 
 # Circuito real
 
-En este circuito se cumplen las premisas del **principio de la doble NOT**, por lo que el **circuito real** es un cable que une la entrada con la salida. Es decir, que el circuito real es [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+En este circuito se cumplen las premisas del **principio de la doble NOT**, por lo que el **circuito real** es un cable que une la entrada con la salida. Es decir, que el circuito real es [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/notnot/simplificacion-01.svg)  
 
