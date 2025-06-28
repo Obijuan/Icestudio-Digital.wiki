@@ -31,6 +31,7 @@
 025. [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/023%E2%80%90or1)  
 026. [ork](https://github.com/Obijuan/Icestudio-Digital/wiki/024%E2%80%90ork)  
 027. [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/025%E2%80%90clk)  
+028. time0
 028. [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/026%E2%80%90ax%E2%80%90sysdff)   
 
 🚧 TODO 🚧  
