@@ -17,12 +17,12 @@
 
 # Ficha: Simplificación de OR transparente
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/or0.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/or0.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [or0.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/or0.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/or0.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/or0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/or0.png?raw=true))  
+* **Circuito Icestudio**: [or0.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/or0.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/or0.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/or0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/or0.png?raw=true))  
 
 # Descripción
 
@@ -34,7 +34,7 @@ Pero debido al **principio de simplificación**, el sintetizador **elimina** est
 
 Debido al **principio de simplificación** el circuito real que se implementa en la FPGA es el siguiente:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/022-or0/simplificacion.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/or0/simplificacion.svg)  
 
 La salida está directamente conectada a la entrada 
 
