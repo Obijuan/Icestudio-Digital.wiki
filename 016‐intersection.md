@@ -1,4 +1,4 @@
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/015%E2%80%90enable) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/enable) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/017%E2%80%90and0) |
 |----|----|---| 
 
 # Contenido
