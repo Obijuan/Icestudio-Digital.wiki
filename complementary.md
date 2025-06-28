@@ -25,10 +25,16 @@ Si denotamos por `a` la señal de entrada, y por `x` la señal de salida, matem�
 
 # Señales complementarias
 
-
 Definimos la **señal complementaria** de otra señal como aquella que es la **negada** en todos los intervalos de tiempo.  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/complementary/senal-complementaria.svg)  
+
+# Principio de complementariedad
+
+Dada una señal digital `a`, su **complementaria** es una nueva señal `x` que se calcula aplicando la **operación NOT**: $x=\overline{a}$
+
+La señal complementaria está a nivel `1`en los instantes de tiempo en los que la señal `a` está a `0`, y está a `0` en los intervalos de tiempo en los que está  a `1`
+
 
 🚧 TODO 🚧
 
