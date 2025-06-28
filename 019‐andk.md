@@ -7,6 +7,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito real](#circuito-real)  
+* [Circuito LEDOFF-INF](#circuito-ledoff-inf)  
 * [Circuito LEDBTN](#circuito-ledbtn)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
