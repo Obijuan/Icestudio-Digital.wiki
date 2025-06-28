@@ -17,11 +17,11 @@
 
 # Ficha: Principio de unión
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/union/union.svg)  
 
 # Descargas
  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/union/union.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/union/union.png?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/union/union.png?raw=true))  
 
 # Descripción
 
@@ -35,7 +35,7 @@ Definimos la unión de dos señales como aquella nueva señal que está a `1` en
 
 En esta figura se muestra cómo se calcula gráficamente esta unión. Partimos de las dos señales de entrada, que son independientes. Las superponemos. Nos fijamos en los intervalos donde alguna está a `1`. Construimos la nueva señal haciendo que esté a `1` en esos intervalos, y `0` en resto
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/021-union/union-senales.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/union/union-senales.svg)  
 
 La operación de **unión de señales** nos permite **crear** señales nuevas a partir de unas señales originales. Este mecanismo de construcción lo utilizaremos más adelante, en circuitos más avanzados
 
