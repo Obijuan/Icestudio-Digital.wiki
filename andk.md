@@ -18,12 +18,12 @@
 
 # Ficha: Principio de simplificación de la AND deshabilitada/transparente
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/andk.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [andk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/andk.png?raw=true))  
+* **Circuito Icestudio**: [andk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/andk.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/andk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/andk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/andk.png?raw=true))  
 
 # Descripción
 
@@ -44,11 +44,11 @@ Debido al **principio de simplificación**, la puerta AND desaparece físicament
 
 Esto es lo que ocurre cuando el modo es `0`:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/simplificacion-1.svg)  
 
 Y esto cuando el modo es `1`:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/019-andk/simplificacion-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/andk/simplificacion-2.svg)  
 
 # Circuito LEDOFF-INF
 
