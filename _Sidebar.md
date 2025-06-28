@@ -23,7 +23,7 @@
 017. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/enable)  
 018. [intersection](https://github.com/Obijuan/Icestudio-Digital/wiki/intersection)  🚧
 019. [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/and0)  
-020. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/018%E2%80%90and1)  
+020. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/and1)  
 021. [andk](https://github.com/Obijuan/Icestudio-Digital/wiki/019%E2%80%90andk)  
 022. [ax-or](https://github.com/Obijuan/Icestudio-Digital/wiki/020%E2%80%90ax%E2%80%90or)  
 023. [union](https://github.com/Obijuan/Icestudio-Digital/wiki/021%E2%80%90union)  
