@@ -19,12 +19,12 @@
 
 # Ficha: Elemento primitivo AND
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ax-and.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [ax-and.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ax-and.png?raw=true))  
+* **Circuito Icestudio**: [ax-and.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ax-and.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ax-and.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ax-and.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ax-and.png?raw=true))  
 
 # Descripción
 
@@ -69,7 +69,7 @@ El circuito abstracto **LEDAND2BTN** tiene dos entradas y una salida. Sus dos en
 
 En esta figura se muestra gráficametne su funcionamiento:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/014-ax-and/ledand2btn.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-and/ledand2btn.svg)  
 
 El circuito **ax-and** es la **una implementación** de LEDAND2BTN
 
