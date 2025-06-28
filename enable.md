@@ -39,7 +39,7 @@ Cuando usamos la puerta AND con estos fines de habilitar o deshabilitar una señ
 
 El dejar pasar o no una señal es una de las aplicaciones de la puerta AND. Las denominamos **Puertas AND de habilitación**. Las utilizaremos mucho en los circuitos futuros, para activar o desactivar señales
 
-Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0). Como un bit constante a `0`. Pero cuando está habilitada, se comporta como un **cable**, similar al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input): Lo que llega por su entrada se saca por la salida
+Cuando la puerta está deshabilitada, se comporta igual que el circuito [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0). Como un bit constante a `0`. Pero cuando está habilitada, se comporta como un **cable**, similar al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input): Lo que llega por su entrada se saca por la salida
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/enable/puerta-and-enable.svg)  
 
@@ -49,7 +49,7 @@ Cualquier señal digital la podemos habilitar/deshabilitar utilizando una **puer
 
 # Pruebas con dos pulsadores y un LED
 
-Para probar el **principio de enable** utilizamos el circuito [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/014%E2%80%90ax%E2%80%90and). Usamos el botón `SW1` como señal de datos. Es la que queremos habilitar/deshabilitar. Usamos el botón `SW2` como **enable**
+Para probar el **principio de enable** utilizamos el circuito [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90and). Usamos el botón `SW1` como señal de datos. Es la que queremos habilitar/deshabilitar. Usamos el botón `SW2` como **enable**
 
 En esta imagen vemos su funcionamiento. Como NO está pulsado `SW2`, la señal `SW1` está deshabilitada, por lo que por mucho que apretemos el pulsador `SW1`, el LED nunca se enciende (la señal nunca atraviesa la puerta)
 
