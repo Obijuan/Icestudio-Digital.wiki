@@ -34,9 +34,9 @@ Esta señal de reloj se lleva a través de **un cable** a los elementos que lo n
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/description-1.svg) 
 
-Como la **frecuencia** del reloj es **alta**, nuestros ojos no aprecian ningún **parpadeo**, sino que simplemente ven el **LED encendido**, aunque con una **intensidad menor** que cuando se enciende con el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
+Como la **frecuencia** del reloj es **alta**, nuestros ojos no aprecian ningún **parpadeo**, sino que simplemente ven el **LED encendido**, aunque con una **intensidad menor** que cuando se enciende con el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
 
-Dado que este circuito es un único cable que une directamente un pin de entrada con otro de salida, es equivalente al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input), pero cambiando el pin de entrada `SW1` por `CLK`
+Dado que este circuito es un único cable que une directamente un pin de entrada con otro de salida, es equivalente al circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input), pero cambiando el pin de entrada `SW1` por `CLK`
 
 # El reloj del sistema
 
