@@ -27,9 +27,9 @@
 
 # Descripción
 
-Se trata de un **META-Circuito** que se comporta de diferente manera según el valor de la constante denominada **modo**. Cuando el modo es `1`, la puerta OR está **habilitada** por lo que sale un `1` por la salida. En este caso se comporta como el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1), pero con una entrada desconectada
+Se trata de un **META-Circuito** que se comporta de diferente manera según el valor de la constante denominada **modo**. Cuando el modo es `1`, la puerta OR está **habilitada** por lo que sale un `1` por la salida. En este caso se comporta como el circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1), pero con una entrada desconectada
 
-Cuando el modo es `0`, la puerta OR es transparente y por tanto el circuito se comporta igual que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+Cuando el modo es `0`, la puerta OR es transparente y por tanto el circuito se comporta igual que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input)
 
 Matemáticamente lo podríamos describir así:
 
