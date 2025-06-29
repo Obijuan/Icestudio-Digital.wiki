@@ -22,7 +22,7 @@
 # Descargas
 
 * **Circuito Icestudio**: [ax-sysdff.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.png))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/ax-sysdff.png?raw=true))  
 
 # Descripción
 
