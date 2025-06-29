@@ -26,9 +26,9 @@
 
 # Descripción
 
-Este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input). Al apretar el pulsador se enciende el LED, y al soltarse se apaga. Como la puerta OR tiene una entrada constante a `0`, sabemos que "algo más 0 es algo", por lo que la salida es siempre igual a la entrada. El circuito se comporta como un cable
+Este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input). Al apretar el pulsador se enciende el LED, y al soltarse se apaga. Como la puerta OR tiene una entrada constante a `0`, sabemos que "algo más 0 es algo", por lo que la salida es siempre igual a la entrada. El circuito se comporta como un cable
 
-Pero debido al **principio de simplificación**, el sintetizador **elimina** esta OR y la sustituye directamente por un cable, por lo que el circuito es exactamente el mismo que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)
+Pero debido al **principio de simplificación**, el sintetizador **elimina** esta OR y la sustituye directamente por un cable, por lo que el circuito es exactamente el mismo que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input)
 
 # Circuito real
 
