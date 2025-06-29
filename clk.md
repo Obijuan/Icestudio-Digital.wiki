@@ -58,7 +58,7 @@ Cada vez que se repite al señal, comienza un nuevo ciclo. Para nosotros un cicl
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/reloj-sistema-3.svg)  
 
-El periodo lo definimos como el **tiempo** que transcurre entre **dos flancos de subda**, y la **frecuencia** como su inversa (en hz)
+El periodo lo definimos como el **tiempo** que transcurre entre **dos flancos de subida**, y la **frecuencia** como su inversa (en hz)
 
 La **frecuencia** del reloj del sistema depende de cada placa. En el caso de la **Alhambra-II** su valor es de **12MHZ**, y el periodo de **83.3ns**
 
