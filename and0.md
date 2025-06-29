@@ -26,7 +26,7 @@
 
 # Descripción
 
-Este circuito deja apagado un LED indefinidamente, porque la puerta AND, al tener una entrada siempre a '0', su salida está **deshabilitada permanentemente**. Además, debido a esto, se aplica **el principio de simplificación** y el sintetizador sustituye la AND por el **bit-0**, de manera que el circuito es equivalente a [bit-0](https://github.com/Obijuan/Icestudio-Digital/wiki/002%E2%80%90ax%E2%80%90bit0)  
+Este circuito deja apagado un LED indefinidamente, porque la puerta AND, al tener una entrada siempre a '0', su salida está **deshabilitada permanentemente**. Además, debido a esto, se aplica **el principio de simplificación** y el sintetizador sustituye la AND por el **bit-0**, de manera que el circuito es equivalente a [bit-0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)  
 
 # Circuito real
 
