@@ -26,7 +26,7 @@
 
 # Descripción
 
-Este circuito deja encendido un LED indefinidamente, porque la puerta OR, al tener una entrada siempre a '1', su salida está **habilitada permanentemente**. Además, debido a esto, se aplica **el principio de simplificación** y el sintetizador sustituye la OR por el **bit-1**, de manera que el circuito es equivalente a [bit-1](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  
+Este circuito deja encendido un LED indefinidamente, porque la puerta OR, al tener una entrada siempre a '1', su salida está **habilitada permanentemente**. Además, debido a esto, se aplica **el principio de simplificación** y el sintetizador sustituye la OR por el **bit-1**, de manera que el circuito es equivalente a [bit-1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
 
 # Circuito real
 
