@@ -26,7 +26,7 @@
 
 # Descripción
 
-Este circuito se comporta exactamente igual que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input). Se trata de una puerta AND de habilitación. Como por una de sus entradas se recibe el valor `1`, la puerta está habilitada indefinidamente, conectando la otra entrada directamente con la salida
+Este circuito se comporta exactamente igual que [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input). Se trata de una puerta AND de habilitación. Como por una de sus entradas se recibe el valor `1`, la puerta está habilitada indefinidamente, conectando la otra entrada directamente con la salida
 
 Sin embargo, como la entrada de **enable** está a `1` indefinidamente, se aplica el **principio de simplificación** y el sintetizador sustituye esta puerta por **un cable**. La puerta AND desaparece, y no consume recursos
 
@@ -36,7 +36,7 @@ Debido al **principio de simplificación** el circuito real que se implementa en
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/and1/simplificacion.svg)  
 
-Es decir, el circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input)  
+Es decir, el circuito [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input)  
 
 # Circuito LEDBTN
 
