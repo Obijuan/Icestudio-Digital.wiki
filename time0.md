@@ -4,5 +4,9 @@
 
 # Contenido
 
+# Ficha: Principio de start
+
+
+
 🚧 TODO 🚧
 
