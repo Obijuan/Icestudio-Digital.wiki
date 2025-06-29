@@ -80,7 +80,7 @@ La comprobación de la puerta OR se hace **manualmente** apretando pulsadores y 
 
 El funcionamiento de la OR se puede dividir en **dos casos**. El caso principal es cuando el LED está apagado, y esto sólo ocurre cuando ambas entradas están a `0`. Es decir, que `SW1=0` y `SW2=0`. En el resto de casos el LED estará encendido
 
-En el **ciclo 0** se prueba el caso `(SW2, SW1=`=`(0,0)` cuya salida es `0`. En los ciclos 0, 1 y 2 se prueban el resto de casos `(SW2, SW1)`= `(0,1), (1,0) y (1,1)
+En el **ciclo 0** se prueba el caso `(SW2, SW1=`=`(0,0)` cuya salida es `0`. En los ciclos 0, 1 y 2 se prueban el resto de casos `(SW2, SW1)`= `(0,1), (1,0) y (1,1)´
 
 # Tabla de verdad
 
