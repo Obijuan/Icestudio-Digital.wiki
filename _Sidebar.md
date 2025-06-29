@@ -26,9 +26,9 @@
 020. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/and1)  
 021. [andk](https://github.com/Obijuan/Icestudio-Digital/wiki/andk)  
 022. [ax-or](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90or)  
-023. [union](https://github.com/Obijuan/Icestudio-Digital/wiki/union)  << QR
+023. [union](https://github.com/Obijuan/Icestudio-Digital/wiki/union) 
 024. [or0](https://github.com/Obijuan/Icestudio-Digital/wiki/or0)  
-025. [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/or1)  
+025. [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/or1)   << QR
 026. [ork](https://github.com/Obijuan/Icestudio-Digital/wiki/ork)  
 027. [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk)  
 028. [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)   
