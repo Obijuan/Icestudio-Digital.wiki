@@ -36,7 +36,7 @@ Matemáticamente lo podríamos describir así:
 * **Modo=1**: LED=1. LED siempre encendido
 * **Modo=0**. LED=sw1. LED determinado por el estado del pulsador (Pulsado--> encendido, No pulsado--> apagado)
 
-Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [or0](https://github.com/Obijuan/Icestudio-Digital/wiki/022%E2%80%90or0)  y [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/023%E2%80%90or1)  
+Este **METAcircuito** en realidad agrupa en uno sólo estos dos circuitos: [or0](https://github.com/Obijuan/Icestudio-Digital/wiki/or0)  y [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/or1)  
 
 # Circuito real
 
