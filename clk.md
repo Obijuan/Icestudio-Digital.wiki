@@ -112,7 +112,7 @@ Puedes contrar más información sobre el manejo del analizador en [Videoblog: C
 
 # Recursos
 
-Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/004%E2%80%90input), consume los mismos recursos  
+Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input), consume los mismos recursos  
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
