@@ -24,7 +24,7 @@
 # Descargas
 
 * **Circuito Icestudio**: [clk.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.png))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/clk.png?raw=true))  
 
 # Descripción
 
