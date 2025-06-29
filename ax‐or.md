@@ -24,7 +24,7 @@
 # Descargas
 
 * **Circuito Icestudio**: [ax-or.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.png))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-or/ax-or.png?raw=true))  
 
 # Descripción
 
