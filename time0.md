@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Principio de start](#ficha-principio-de-start)  
+
 # Ficha: Principio de start
 
 
