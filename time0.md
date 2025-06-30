@@ -124,10 +124,6 @@ Este es el nombre asignado a un **circuito abstracto** en el que medimos al meno
 
 # Recursos
 
-🚧 TODO 🚧
-
-Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input), consume los mismos recursos  
-
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  2       |  7680  | Celdas lógicas |
@@ -137,18 +133,8 @@ Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio
 
 🚧 TODO 🚧
 
-* **Reloj del sistema**: Señal cuadrada de frecuencia fija, que se genera fuera de la FPGA y que entra en ella a través de un pin de entrada (clk)
-* **Flanco de subida**: Transición de la señal del reloj de nivel bajo (`0`) a nivel alto (`1`)
-* **Flanco de bajada**: Transición de la señal del reloj del nivel alto al nivel bajo
-* **Frecuencia del sistema**: Frecuencia del reloj del sistema. Para la Alhambra-II es de 12Mhz
-* **Periodo**: Tiempo entre dos flancos de subida consecutivas en la señal de reloj. Es el inverso de la frecuencia. En la Alhambra-II es de 83.3ns
-* **Semiperiodo**: Tiempo entre un flanco de subida y uno de bajada consecutivos. Es el mismo que el que hay entre un flanco de bajada y otro de subida consecutivos
-* **Ciclos**: Unidad que utilizamos para medir el tiempo en los circuitos
-* **Circuitos síncronos**: Todos los elementos secuenciales están governados por el reloj del sistema
 
 # Enlaces
-
-* [Videoblog: Capítulo 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)  
 
 
 # Autor
