@@ -32,7 +32,7 @@ El valor del biestable, por defecto es `0`. Es el valor que tiene almacenado en 
 
 Por la entrada `d` se conecta un `1` constante. La salida `q` está conectada a un LED para ver el resultado
 
-El **funcionamiento del circuito** es el siguiente. En el **ciclo 0** el **LED está apagado**, porque el biestable está a '0'. Cuando llega el **flanco de subida del reloj**, se **captura** el `1` que llega por su entrada, y pasa a ser el nuevo valor almacenado en el biestable. Por ello el LED **se enciende**
+El **funcionamiento del circuito** es el siguiente. En el **ciclo 0** el **LED está apagado**, porque el biestable está a `0`. Cuando llega el **flanco de subida del reloj**, se **captura** el `1` que llega por su entrada, y pasa a ser el nuevo valor almacenado en el biestable. Por ello el LED **se enciende**
 
 Es decir, que este circuito tiene apagado el LED en el **ciclo 0** y lo enciende en el **ciclo 1**. En el resto de ciclos permanece encendido (hasta que se apague o reinicie el circuito)
 
