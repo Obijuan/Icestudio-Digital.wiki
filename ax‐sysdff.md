@@ -19,7 +19,7 @@
   * [Diagrama de estados del circuito ax-sysdff](#diagrama-de-estados-del-circuito-ax-sysdff)  
 * [Concepto de tiempo](#concepto-de-tiempo)  
 * [Contador de tiempo](#contador-de-tiempo)  
-* [Retardo de un ciclo]()  
+* [Retardo de un ciclo](#retardo-de-un-ciclo)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
