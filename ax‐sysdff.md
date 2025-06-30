@@ -104,7 +104,25 @@ Los **diagramas de estados** nos permiten representar gráficamente  el estado d
 
 ## Diagrama de estados del biestable D del sistema
 
- 
+Vamos a dibujar el diagrama de estados del **Biestable D** del sistema. Como almacena un bit, sólo puede estar en dos estados: que denominamos el **estado 0** y el **estado 1**. Cada uno está asociado a los valores `0` y `1` respectivamente. Estos estados se representan mediante dos círculos. Están asociados a la salida `q` del biestable. Si el biestable se encuentra en el **estado 0** significa que tiene **almacenado** el valor `0`, y por tanto por su salida `q` sale `0`
+
+Además se añaden unas flechas que denominamos **transiciones**. Cada flecha representa un **flanco de subida** en el reloj. Es decir, una transición al siguiente ciclo. En la parte superior de la flecha se indica el valor de la entrada `d` del biestable que genera esa transición
+
+El diagrama final para el biestable D del sistema se muestra en esta figura:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/diagrama-estados-1-sysdff.svg)  
+
+Su lectura se realiza de la siguiente manera:
+
+* Si el biestable se encuentra en el **estado 0** y por su entrada `d` hay un `1`, al llegar un flanco de subida se produce una transición al siguiente estado 1. Lo que almacena ahora el biestable es el valor `1`
+* Si el biestable se encuentra en el **estado 1** y llega un `0` por `d`, se cambia al estado 0. Ahora se almacena un `0` 
+* Si el biestable está en el estado 0 y llega un `0` por su entrada, en el flanco de reloj permanecerá en ese mismo estado
+* Si el biestable está en el estado 1 y llega un `1` por su entrada, en el flanco de reloj permanecerá en ese mismo estado
+
+## Diagrama de estados del circuito **ax-sysdff**
+
+Particularizando ahora para el circuito de la ficha, obtenemos su **diagrama de estados**. Nos indica cómo evoluciona el estado según transcurren los ciclos de relojl
+
 
 (Diagrama de estado)  
 
