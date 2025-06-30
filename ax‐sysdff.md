@@ -122,10 +122,19 @@ Su lectura se realiza de la siguiente manera:
 
 ## Diagrama de estados del circuito **ax-sysdff**
 
-Particularizando ahora para el circuito de la ficha, obtenemos su **diagrama de estados**. Nos indica cómo evoluciona el estado según transcurren los ciclos de relojl
+Particularizando ahora para el circuito de la ficha, obtenemos su **diagrama de estados**. Nos indica cómo evoluciona el estado según transcurren los ciclos de reloj
 
+Como la entrada `d` está cableada al valor `1`, no es necesario indicarlo en las tansiciones. Las transiciones ahora representan ciclos
 
-(Diagrama de estado)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/diagrama-estados-2-cto.svg)  
+
+La lectura del diagrama es la siguiente
+
+* Inicialmente el circuito está en el estado 0 (porque el biestable D vale `0` en el ciclo 0)
+* En el siguiente ciclo se transita al estado 1 (porque ahora el biestable almacena `1`)
+* En el resto de ciclos el biestable sigue estando en el estado 1 (así hasta el infinito...)
+
+Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué es lo que ocurre en cada ciclo
 
 
 🚧 TODO 🚧
