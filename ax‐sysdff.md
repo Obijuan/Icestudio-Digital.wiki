@@ -44,7 +44,7 @@ Este biestable tiene **2 entradas** y **1 salida**. Una de las entradas es **esp
 
 Como estamos trabajando con **circuitos síncronos**, todos los biestables deben estar conectados **al reloj del sistema**. Por esa razón se denominan **Biestables D del sistema**, porque funcionan a la **velocidad del reloj del sistema**. Y por tanto están todo el rato capturando datos. La entrada `d` se lee a la máxima velocidad (Frecuencia de 12Mhz en el caso de la Alhambra-II)
 
-Lo importante del biestable D es que nos permite tener la noción de **presente** y **futuro**. El valor almacenado se saca por su salida en el ciclo actual. Fue capturado en el **ciclo anterior**. Es decir, es un valor que llegó en el pasado. El valor de llega por la entrada es el **siguiente valor**. El valor que tendrá el biestable en el futuro, en el siguiente ciclo
+Lo importante del biestable D es que nos permite tener la noción de **presente** y **futuro**. El valor almacenado se saca por su salida en el ciclo actual. Fue capturado en el **ciclo anterior**. Es decir, es un valor que llegó en el pasado. El valor que llega por la entrada es el **siguiente valor**. El valor que tendrá el biestable en el futuro, en el siguiente ciclo
 
 # Biestable D del sistema en Icestudio
 
