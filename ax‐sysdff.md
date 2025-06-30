@@ -153,6 +153,8 @@ Esta idea es MUY POTENTE. Y nos permite crear circuitos más complejos y útiles
 
 Este primer circuito se comporta como **un contador**. Cuenta sólo de `0` a `1`. Nos permite saber si ha transcurrido 1 ciclo desde el comienzo del circuito  (desde el Bit-bang!)
 
+Este contador lo podemos considerar como un **contador binario**, pero también como el primer **contador unario**. En el caso unario, `0` significa **sin marca** y `1` es la **marca**
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
