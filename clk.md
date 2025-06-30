@@ -76,7 +76,7 @@ Por eso, en todos nuestros diseños, leemos la señal de reloj a través de **un
 
 # Cronograma
 
-En el cronograma se muestran 8 ciclos de reloj, y la forma que tiene el reloj del sistema
+En el cronograma mostrado en la lámisa se muestran **8 ciclos de reloj**, y la forma que tiene el **reloj del sistema**
 
 # Circuito LEDON-INF
 
