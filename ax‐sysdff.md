@@ -155,7 +155,10 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 * **iceFF**: Nombre de la colección de Icestudio con Biestables
 * **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
 * **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
-* 
+* **Estado de un circuito**: Es la cantidad de bits almacenados
+* **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
+* **Diagrama de estado**: Representación gráfica de la evolución del estado
+* **Tabla de 
 
 # Enlaces
 
