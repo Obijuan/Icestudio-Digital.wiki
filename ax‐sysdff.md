@@ -100,7 +100,7 @@ Para este circuito de ejemplo la tabla de estado sólo tiene 2 filas. En la prim
 
 Los circuitos con elementos secuenciales tienen un estado: Es decir, almacenan un número. Como hemos visto, según transcurre el tiempo, este estado va cambiando. Decimos que **evoluciona**
 
-Los **diagramas de estados** nos permiten representar gráficamente  el estado del circuito, y hacia dónde va a evolucionar en función del tiempo y de los valores de las entradas
+Los **diagramas de estados** nos permiten representar gráficamente  el estado del circuito, y hacia dónde va a evolucionar en función del tiempo
 
 ## Diagrama de estados del biestable D del sistema
 
