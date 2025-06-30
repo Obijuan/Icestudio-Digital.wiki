@@ -158,7 +158,8 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 * **Estado de un circuito**: Es la cantidad de bits almacenados
 * **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
 * **Diagrama de estado**: Representación gráfica de la evolución del estado
-* **Tabla de 
+* **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
+* 
 
 # Enlaces
 
