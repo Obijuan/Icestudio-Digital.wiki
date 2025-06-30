@@ -16,6 +16,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [diagramas de estados](#diagramas-de-estados)  
   * [diagrama de estados del biestable D del sistema](#diagrama-de-estados-del-biestable-d-del-sistema)  
+  * [Diagrama de estados del circuito ax-sysdff](#diagrama-de-estados-del-circuito-ax-sysdff)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
