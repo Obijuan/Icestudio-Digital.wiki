@@ -35,7 +35,7 @@ En este circuito se genera la **señal time0**, y la utilizamos para realizar un
 
 La señal `time0` nos indica cuándo comienza el tiempo (t=0), y está expresada en **lógica negativa**. Es decir, que cuando vale `1` NO está activa (la FPGA está todavía en estado de configuración) y cuando se pone a `0` es que la FPGA está en **funcionamiento**. Esta señal sale por el pin `D0`. Por el pin `D1` se saca la **señal de reloj**, para medirla y comprobar que efectivamente ese es el instante en el que **nace**.  A este nacimiento lo denominamos **Bit-Bang** (En alusión al Big-Bag, momento de nuestro universo donde nació todo, incluso el propio tiempo)
 
-Siempre que necesitemos tomar mediciones comenzando en el **ciclo 0**, tendremos que utilizar la señal **time0**
+Siempre que necesitemos tomar mediciones con el **analizador lógico** comenzando en el **ciclo 0**, tendremos que utilizar la señal **time0**
 
 # Configuración de la FPGA
 
