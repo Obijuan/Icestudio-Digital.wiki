@@ -7,6 +7,7 @@
 * [Ficha: Principio de start](#ficha-principio-time0)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Inicialización de la FPGA](#inicializaci%C3%B3n-de-la-fpga)  
 
 # Ficha: Principio time0
 
