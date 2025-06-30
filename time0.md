@@ -33,11 +33,11 @@
 
 En este circuito se genera la **señal time0**, y la utilizamos para realizar una **medición** en los primeros ciclos del reloj, empezando desde el **ciclo 0**. Para medir cualquier circuito con el **analizador** lógico necesitamos una **señal de referencia** que indique **cuándo comenzar la captura**. La que vamos a utilizar es `time0`, que  indica el momento exacto en el que **la señal de reloj nace**. Es nuestro **origen** de tiempo (t=0)
 
-La señal `time0` nos indica cuándo comienza el tiempo (t=0), y se saca por el pin `D0`. Por el pin `D1` se saca la señal de reloj, para medirla y comprobar que efectivamente ese es el instante en el que **nace**.  A este nacimiento lo denominamos **Bit-Bang** (En alusión al Big-Bag, momento de nuestro universo donde nació todo, incluso el propio tiempo)
+La señal `time0` nos indica cuándo comienza el tiempo (t=0), y está expresada en **lógica negativa**. Es decir, que cuando vale `1` NO está activa (la FPGA está todavía en estado de configuración) y cuando se pone a `0` es que la FPGA está en **funcionamiento**. Esta señal sale por el pin `D0`. Por el pin `D1` se saca la **señal de reloj**, para medirla y comprobar que efectivamente ese es el instante en el que **nace**.  A este nacimiento lo denominamos **Bit-Bang** (En alusión al Big-Bag, momento de nuestro universo donde nació todo, incluso el propio tiempo)
 
 Siempre que necesitemos tomar mediciones comenzando en el **ciclo 0**, tendremos que utilizar la señal **time0**
 
-# Inicialización de la FPGA
+# Configuración de la FPGA
 
 Para comprender mejor el **origen del tiempo** dentro de la FPGA necesitamos primero entender **el proceso de configuración**. Al alimentar la placa, el reloj del sistema arranca. Pero el circuito de la FPGA todavía no. Este circuito en realidad se encuentra descrito por su **bitstream**, que está almacenado en la **Memoria flash**
 
