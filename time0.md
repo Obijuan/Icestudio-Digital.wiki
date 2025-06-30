@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Inicialización de la FPGA](#inicializaci%C3%B3n-de-la-fpga)  
+* [La señal time0](#la-se%C3%B1al-time0)  
 
 # Ficha: Principio time0
 
@@ -43,6 +44,9 @@ Durante el **proceso de configuración**, los pines de la FPGAs han permanecido 
 Por tanto, es **este flanco de bajada** el que nos indica el **instante exacto** en el que el circuito arranca. Es decir, que utilizaremos el **flanco de bajada de time0** para determinar el arranque del sistema. Y será también en ese instante cuando indicaremos al analizador lógico que comience la **captura de datos**
 
 Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **generar la señal time0** como se indica en este circuito
+
+## El Principio time0
+
 
 
 
