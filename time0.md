@@ -11,7 +11,7 @@
 * [La señal time0](#la-se%C3%B1al-time0)  
 * [El principio time0](#el-principio-time0)  
 * [Etiquetas reducidas](#etiquetas-reducidas)  
-* []()  
+* [Midiendo el nacimiento de la señal de reloj](#midiendo-el-nacimiento-de-la-se%C3%B1al-de-reloj)  
 
 # Ficha: Principio time0
 
