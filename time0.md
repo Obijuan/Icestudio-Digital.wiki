@@ -66,7 +66,7 @@ Sin embargo, en los esquemas presentados en las láminas nos puede interesar red
 
 Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño menor, aunque en Icestudio se muestran con su tamaño completo
 
-## Midiendo el nacimiento de la señal de reloj
+# Midiendo el nacimiento de la señal de reloj
 
 Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar una medición con el analizador lógico. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
 
