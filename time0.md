@@ -98,10 +98,11 @@ Por otro lado aplicamos el circuito [clk](https://github.com/Obijuan/Icestudio-D
 * **time0**: Señal de arranque. Se saca en la FPGAj por `D0` y se conecta al **canal 0** del analizador
 * **clk**: Señal de reloj. Se saca por `D1` y  se conecta al **canal 1** el analizador
 
-
 Este es el **escenario**:
 
-(Dibujo del escenario) 🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/escenario-1.svg)  
+
+🚧 TODO 🚧
 
 No sólo nos interesa ver lo que ocurre a partir de ciclo 0 (instante t=0), sino lo que ocurre **un poco antes** para comprobar que efectivamente antes del **bit-bang** NO HAY SEÑAL DE RELOJ dentro de la FPGA, y que su pin `D0`, como representante del resto de pines, está a `1`
 
