@@ -12,6 +12,7 @@
 * [El principio time0](#el-principio-time0)  
 * [Etiquetas reducidas](#etiquetas-reducidas)  
 * [Midiendo el nacimiento de la señal de reloj](#midiendo-el-nacimiento-de-la-se%C3%B1al-de-reloj)  
+* [Circuito measure2](#circuito-measure2)  
 
 # Ficha: Principio time0
 
