@@ -40,7 +40,7 @@ Dado que este circuito es un único cable que une directamente un pin de entrada
 
 # El reloj del sistema
 
-Todos los **elementos secuenciales** tienen una entrada de reloj. El **reloj del sistema** es una señal de **frecuencia fija** que proviene del exterior, y que se mete en la FPGA. Esta señal, típicamente, se lleva en nuestros diseños a una etiqueta `clk` y con ella se realizan las conexiones a las entradas de reloj de los diferentes circuitos de nuestro diseño
+Todos los **elementos secuenciales** tienen una entrada de reloj, que está marcada con el símbolo `>`. El **reloj del sistema** es una señal de **frecuencia fija** que proviene del exterior, y que se mete en la FPGA. Esta señal, típicamente, se lleva en nuestros diseños a una etiqueta `clk` y con ella se realizan las conexiones a las entradas de reloj de los diferentes circuitos de nuestro diseño
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/reloj-sistema-1.svg)  
 
