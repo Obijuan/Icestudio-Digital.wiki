@@ -181,6 +181,7 @@ Este circuito nos permite también comprender una propiedad del biestable, que e
 * Este es el primer circuito que genera una **señal NO constante**
 * Este es el primer circuito que tiene **estado**
 * Este es el primer circuito que **almacena un bit**
+* Es el primer circuito que realiza un **retraso** de 1 ciclo
 
 # Enlaces
 
