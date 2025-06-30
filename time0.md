@@ -28,7 +28,7 @@ La señal `time0` nos indica cuándo comienza el tiempo (t=0), y se saca por el 
 
 Siempre que necesitemos tomar mediciones comenzando en el **ciclo 0**, tendremos que utilizar la señal **time0**
 
-## Inicialización de la FPGA
+# Inicialización de la FPGA
 
 Para comprender mejor el **origen del tiempo** dentro de la FPGA necesitamos primero entender **el proceso de configuración**. Al alimentar la placa, el reloj del sistema arranca. Pero el circuito de la FPGA todavía no. Este circuito en realidad se encuentra descrito por su **bitstream**, que está almacenado en la **Memoria flash**
 
@@ -40,7 +40,7 @@ Durante el **proceso de configuración**, los pines de la FPGAs han permanecido 
 
 (Dibujo)  🚧 TODO 🚧
 
-## La señal time0
+# La señal time0
 
 ¿Cómo podemos saber cuándo ha terminado el proceso de configuración de la FPGA y nuestro circuito está arrancado? Lo que hacemos es generar la **señal time0**, que simplemente es una señal que conectamos a la constante **bit-0**. De esta manera, durante la configuración, esta señal, que sale por uno de los pines, está a `1`. Recordemos que todos los pines están a `1` durante la configuración. PERO en el momento exacto en el que se terminal esta configuración `time0` pasa a valor 0
 
@@ -50,11 +50,19 @@ Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **ge
 
 (dibujo)  🚧 TODO 🚧
 
-## El Principio time0
+# El Principio time0
 
 En esta lámina se describe el **principio time0** que afirma:
 
 > Para realizar una **medición con el analizador lógico** comenzando desde el **ciclo 0**, tenemos que **generar la señal time0** conectándola al valor constante ´0´. El **flanco de baja** de ´time0´ es el que indica **cuándo empezar** la captura
+
+# Etiquetas reducidas
+
+Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande, y de momento, hasta la versión 0.12, no se pueden reducir
+
+Sin embargo, en los esquemas presentados en las láminas nos puede interesar reducir el tamaño de las etiquetas para mejorar la legibilidad, y sobre todo, tener más espacio disponible para dibujar circuitos más complejos
+
+Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño menor, aunque en Icestudio se muestran con su tamaño completo
 
 ## Midiendo el nacimiento de la señal de reloj
 
@@ -73,10 +81,17 @@ Este es el **escenario**:
 
 No sólo nos interesa ver lo que ocurre a partir de ciclo 0 (instante t=0), sino lo que ocurre **un poco antes** para comprobar que efectivamente antes del **bit-bang** NO HAY SEÑAL DE RELOJ dentro de la FPGA, y que su pin `D0`, como representante del resto de pines, está a `1`
 
-Esto lo hacemos 
+Esto lo hacemos configurando el **pre-trigger captura ratio** con un valor del 10%. Significa que antes del disparo, que se produce en el flanco de bajada de `time0`, se capturan un 10% del total de muestra. Como lo tenemos configurado para capturar **100 muestras**, en tontal se captura 10 muestras antes del disparo, y luego 100 tras el disparo. Esto nos permite observar lo que ha ocurrido unos instantes antes de la activación de `time0`
 
+(Foto de captura de la configuración)  
+
+Este es el resultado de la captura:
+
+(Foto de la captura!!)
+
+Comprobamos cómo efectivamente, inicialmente tanto la señal `time0` como `clk` están  a `1`. En cuanto se ha terminado la inicialización, `time0` se pone a `0` y la señal de reloj se pone a oscilar, comenzando el **ciclo 0** 
 
 
 🚧 TODO 🚧
 
-* Etiquetas reducidas
+
