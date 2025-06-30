@@ -108,16 +108,17 @@ Esto lo hacemos configurando el **pre-trigger captura ratio** con un valor del 1
 
 Para realizar la captura configuramos la frecuencia de muestreo a **24Mhz** (El doble de la frecuencia del reloj de la Alhambra), y tomamos 100 muestras. Hay que configurar la señal `time0` para que la captura comience en su **flanco de bajada**
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/analizador-2.png)  
 
+Para realizar la captura pinchamos en **RUN** en el **PulseView** y luego en el **botón de reset** de la Alhambra-II. El analizador realiza la captura, y este es el resultado. Hemos añadido un decodificador que muestra el número de **ciclos**. Es el decodificador **counter**, que cuenta los flancos de reloj de la señal de reloj
+
+Este es el resultado de la **captura**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/analizador-3.png)  
 
 (DEBUG)  
  🚧 TODO 🚧
 
-(Foto de captura de la configuración)  
-
-Este es el resultado de la captura:
-
-(Foto de la captura!!)
 
 Comprobamos cómo efectivamente, inicialmente tanto la señal `time0` como `clk` están  a `1`. En cuanto se ha terminado la inicialización, `time0` se pone a `0` y la señal de reloj se pone a oscilar, comenzando el **ciclo 0** 
 
