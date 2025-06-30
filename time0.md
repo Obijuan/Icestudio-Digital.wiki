@@ -79,8 +79,6 @@ En el cronograma de la lámina se muestran los valores de ambas sañales: `time0
 
 # Etiquetas reducidas
 
- 🚧 TODO 🚧
-
 Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande
 
 Sin embargo, en los esquemas presentados en las láminas nos puede interesar **reducir el tamaño** de las **etiquetas** para mejorar la legibilidad, y sobre todo, tener más espacio disponible para dibujar circuitos más complejos
@@ -88,6 +86,8 @@ Sin embargo, en los esquemas presentados en las láminas nos puede interesar **r
 Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño menor, aunque en Icestudio se muestran con su tamaño completo
 
 # Midiendo el nacimiento de la señal de reloj
+
+ 🚧 TODO 🚧
 
 Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar una medición con el analizador lógico. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
 
