@@ -83,7 +83,7 @@ En el cronograma de la lámina se muestran los valores de ambas sañales: `time0
 
 Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande
 
-Sin embargo, en los esquemas presentados en las láminas nos puede interesar reducir el tamaño de las etiquetas para mejorar la legibilidad, y sobre todo, tener más espacio disponible para dibujar circuitos más complejos
+Sin embargo, en los esquemas presentados en las láminas nos puede interesar **reducir el tamaño** de las **etiquetas** para mejorar la legibilidad, y sobre todo, tener más espacio disponible para dibujar circuitos más complejos
 
 Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño menor, aunque en Icestudio se muestran con su tamaño completo
 
