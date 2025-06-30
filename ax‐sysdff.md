@@ -20,6 +20,7 @@
 * [Concepto de tiempo](#concepto-de-tiempo)  
 * [Contador de tiempo](#contador-de-tiempo)  
 * [Retardo de un ciclo](#retardo-de-un-ciclo)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
