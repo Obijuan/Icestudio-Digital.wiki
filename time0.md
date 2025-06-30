@@ -116,10 +116,6 @@ Este es el resultado de la **captura**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/analizador-3.png)  
 
-(DEBUG)  
- 🚧 TODO 🚧
-
-
 Comprobamos cómo efectivamente, inicialmente tanto la señal `time0` como `clk` están  a `1`. En cuanto se ha terminado la inicialización, `time0` se pone a `0` y la señal de reloj se pone a oscilar, comenzando el **ciclo 0** 
 
 # Circuito MEASURE2
