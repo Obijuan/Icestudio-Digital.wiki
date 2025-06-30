@@ -133,10 +133,9 @@ Este es el nombre asignado a un **circuito abstracto** en el que medimos al meno
 
 * **Bit-Bang**: Momento en el que el sistema áparece, y el tiempo empieza a contar (t=0)
 * **Señal time0**: Señal que indica el origen temporal en el **flanco de bajada**
-* 
-
-🚧 TODO 🚧
-
+* **Principio time0**:  Para realizar una medición con el analizador lógico comenzando desde el ciclo 0, tenemos que generar la señal time0 conectándola al valor constante ´0´. El flanco de baja de ´time0´ es el que indica cuándo empezar la captura
+* **Etiquetas reducidas**: Las etiquetas mostradas en los esquemas de las láminas se muestra con un tamaño menor al real, para que los circuitos sean más legibles y se puedan hacer otros más complejos
+* **Circuito MEASURE2**: Circuito para realizar mediciones de 2 señales. Se generan las señales `time0` y `clk` típicamente
 
 # Enlaces
 
