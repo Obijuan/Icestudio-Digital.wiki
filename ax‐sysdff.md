@@ -156,8 +156,8 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 
 # Enlaces
 
-* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
 
 # Autor
 
