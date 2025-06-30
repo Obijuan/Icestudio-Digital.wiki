@@ -136,6 +136,7 @@ Este es el nombre asignado a un **circuito abstracto** en el que medimos al meno
 
 # Enlaces
 
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes
 
 # Autor
 
