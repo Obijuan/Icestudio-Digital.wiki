@@ -87,9 +87,6 @@ Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño men
 
 # Midiendo el nacimiento de la señal de reloj
 
-(DEBUG)  
- 🚧 TODO 🚧
-
 Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar **una medición con el analizador lógico**. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
 
 Por otro lado aplicamos el circuito [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk) para obtener por `D1` la señal de reloj. Necesitamos por tanto **3 cables** de conexión entre la placa Alhambra-II y el analizador lógico:
@@ -102,7 +99,8 @@ Este es el **escenario**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/escenario-1.svg)  
 
-🚧 TODO 🚧
+(DEBUG)  
+ 🚧 TODO 🚧
 
 No sólo nos interesa ver lo que ocurre a partir de ciclo 0 (instante t=0), sino lo que ocurre **un poco antes** para comprobar que efectivamente antes del **bit-bang** NO HAY SEÑAL DE RELOJ dentro de la FPGA, y que su pin `D0`, como representante del resto de pines, está a `1`
 
