@@ -87,7 +87,7 @@ Este circuito es la **sexta implementación** de LEDON-INF: el circuito que mant
 
 Este es el primer circuito en el que **tomaremos medidas**. Sabemos que la señal de reloj está presente, porque la conectamos a un LED y éste se enciende... pero no sabemos su frecuencia. Ni tampoco podemos distinguir con los ojos si realmente es una señal cuadrada o una señal constante a `1`
 
-Al tomar las medidas sabemos exactamente **qué es lo que está pasando**. A partir de ahora no hay que creer la explicación de un circuito, sino que la podemos medir por nosotros mismos y comprobar su funcionamiento
+Al tomar las medidas sabemos exactamente **qué es lo que está pasando**. A partir de ahora no hay que creer la explicación de un circuito, sino que la podemos medir por nosotros mismos y comprobar su funcionamiento **empíricamente**
 
 Para medir utilizamos un **Analizador lógico**, como por ejemplo este de amazon que es compatible con el de saleae: [Analizador lógido en Amazon](https://www.amazon.es/Heevhas-Dispositivo-analizador-canales-coloridos/dp/B0D8Q886W9/ref=sr_1_1?crid=23EFU3HS6R6HC&dib=eyJ2IjoiMSJ9.-pW8EVT5aRsKopHXuyeFMfmizOsBUppnshcO72zN4Q-Fcf6kMf7kSorH1l5C891M9vxobjb3HBNkrKiCsC4G1UF2TSCJKeAwjpHlvl1VEb2SzNa7VhfMAhiL5_eS6xoTNHmlFZZQgboBZz0YVyn7XjjtRQ1dRc82On2TITDObYFTUVYrLAKcrWEMZFdvPbCZf_273be8i7-1RmXAbEAQVhaqwLkFXxPi_Q9S8_tN5vFC0ed9JQSUe9usX4-J4x5d75zoTRgMSmi7LhCWyaI9x6-JYZ6YeKK3S18QaypETPE.7Xiq_VD2uSH48lWUjs0lOm8NRt086m1Shdd5c4AFImE&dib_tag=se&keywords=saleae+logic+analyzer&qid=1750521489&sprefix=saleae%2Caps%2C112&sr=8-1)  
 
