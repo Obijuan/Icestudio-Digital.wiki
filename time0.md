@@ -69,8 +69,6 @@ Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **ge
 
 # El Principio time0
 
- 🚧 TODO 🚧
-
 En esta lámina se describe el **principio time0** que afirma:
 
 > Para realizar una **medición con el analizador lógico** comenzando desde el **ciclo 0**, tenemos que **generar la señal time0** conectándola al valor constante ´0´. El **flanco de baja** de ´time0´ es el que indica **cuándo empezar** la captura
@@ -81,7 +79,9 @@ En el cronograma de la lámina se muestran los valores de ambas sañales: `time0
 
 # Etiquetas reducidas
 
-Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande, y de momento, hasta la versión 0.12, no se pueden reducir
+ 🚧 TODO 🚧
+
+Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande
 
 Sin embargo, en los esquemas presentados en las láminas nos puede interesar reducir el tamaño de las etiquetas para mejorar la legibilidad, y sobre todo, tener más espacio disponible para dibujar circuitos más complejos
 
