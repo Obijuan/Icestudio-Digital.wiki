@@ -87,9 +87,10 @@ Por ello utilizaremos **etiquetas reducidas**, que se dibujan con un tamaño men
 
 # Midiendo el nacimiento de la señal de reloj
 
+(DEBUG)  
  🚧 TODO 🚧
 
-Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar una medición con el analizador lógico. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
+Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar **una medición con el analizador lógico**. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
 
 Por otro lado aplicamos el circuito [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk) para obtener por `D1` la señal de reloj. Necesitamos por tanto **3 cables** de conexión entre la placa Alhambra-II y el analizador lógico:
 
