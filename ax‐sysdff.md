@@ -166,6 +166,9 @@ Esta idea es MUY POTENTE. Y nos permite crear circuitos más complejos y útiles
 * **Diagrama de estado**: Representación gráfica de la evolución del estado
 * **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
 * **Estado inicial**: Valor inicial de los biestables del circuito
+* Este es el primer circuito que genera una **señal NO constante**
+* Este es el primer circuito que tiene **estado**
+* Este es el primer circuito que **almacena un bit**
 
 # Enlaces
 
@@ -179,12 +182,3 @@ Esta idea es MUY POTENTE. Y nos permite crear circuitos más complejos y útiles
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-
-
-🚧 TODO 🚧
-
-* Concepto del tiempo. 
-* Este circuito es también un contador unario, que solo cuenta hasta 1... igual se puede menciar despues...
