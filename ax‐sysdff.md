@@ -154,6 +154,8 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 * **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
 * **iceFF**: Nombre de la colección de Icestudio con Biestables
 * **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
+* **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
+* 
 
 # Enlaces
 
