@@ -151,6 +151,8 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 
 # Conceptos nuevos
 
+* **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
+* **icefff.sysdff**
 
 # Enlaces
 
