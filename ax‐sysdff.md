@@ -163,6 +163,17 @@ Este circuito nos permite también comprender una propiedad del biestable, que e
 
 # Medición con el analizador lógico
 
+La señal generada por **D0** es un escalón en el ciclo 1. PERO, como ya sabemos, el pin está a `1` durante la configuración de la FPGA. Por lo que la señal real que medimos está a `1`, luego se pone un ciclo a `0` y luego de nuevo a `1`
+
+El biestable está inicialmente a `0` (pero el pin estaba a `1` durante la configuración de la FPGA), por lo tanto, aunque esta señal NO es `time0`, en el momento del **Bit-Bang** se produce un **flanco de bajada** en `q`. Es el que podemos aprovechar para realizar la captura con el analizador
+
+Este es el **resultado**:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/medicion-1.png)  
+
+Tras el **BIT-BANG** la señal `q` se pone a `0`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `1`
+
+En el analizador se muestra la temporización, para comprobar que efectivamente la señal `q`está a `0` durante un periodo. También se ha añadido un contador para indicar que estamos en el **ciclo 0**
 
 
 # Recursos
