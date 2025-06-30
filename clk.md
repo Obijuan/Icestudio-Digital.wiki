@@ -70,9 +70,9 @@ La **señal de reloj** es la que permite que nuestros circuitos tengan **noción
 
 Todos los diseños que vamos a realizar en la FPGA son **circuitos síncronos**. Esto significa que **todos los elementos secuenciales** se conectan a la **Misma señal de reloj**. Esta señal que gobierna a todos nuestros componentes es **el reloj del sistema**
 
-En los circuitos síncronos, por tanto, los bits se mueven entre los elementos secuenciales a la vez, de manera síncrona. Hay una única señal de reloj que lo gobierna todo
+En los circuitos síncronos, por tanto, los bits se mueven entre los elementos secuenciales a la vez, de manera síncrona. **Hay una única señal de reloj que lo gobierna todo**
 
-Por eso, en todos nuestros diseños, leemos la señal de reloj a través de una etiqueta, y esta misma etiqueta es la que usamos para conectarla a  **TODOS** los elementos secuenciales, sin excepciones
+Por eso, en todos nuestros diseños, leemos la señal de reloj a través de **una etiqueta**, y esta misma etiqueta es la que usamos para conectarla a  **TODOS** los elementos secuenciales, sin excepciones
 
 # Cronograma
 
