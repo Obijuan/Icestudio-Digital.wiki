@@ -106,6 +106,10 @@ Esto lo hacemos configurando el **pre-trigger captura ratio** con un valor del 1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/analizador-1.png)  
 
+Para realizar la captura configuramos la frecuencia de muestreo a **24Mhz** (El doble de la frecuencia del reloj de la Alhambra), y tomamos 100 muestras. Hay que configurar la señal `time0` para que la captura comience en su **flanco de bajada**
+
+
+
 (DEBUG)  
  🚧 TODO 🚧
 
