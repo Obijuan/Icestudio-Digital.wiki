@@ -19,6 +19,7 @@
   * [Diagrama de estados del circuito ax-sysdff](#diagrama-de-estados-del-circuito-ax-sysdff)  
 * [Concepto de tiempo](#concepto-de-tiempo)  
 * [Contador de tiempo](#contador-de-tiempo)  
+* [Retardo de un ciclo]()  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
@@ -154,6 +155,10 @@ Esta idea es MUY POTENTE. Y nos permite crear circuitos más complejos y útiles
 Este primer circuito se comporta como **un contador**. Cuenta sólo de `0` a `1`. Nos permite saber si ha transcurrido 1 ciclo desde el comienzo del circuito  (desde el Bit-bang!)
 
 Este contador lo podemos considerar como un **contador binario**, pero también como el primer **contador unario**. En el caso unario, `0` significa **sin marca** y `1` es la **marca**
+
+# Retardo de un ciclo
+
+Este circuito nos permite también comprender una propiedad del biestable, que estudiaremos más adelante. Lo que entra por su entrada `d` es el bit que se sacará en el siguiente instante por su salida. Es un valor que se **retrasa** un ciclo. Sin bietable el valor saldría en el ciclo 0, pero al pasarlo por el biestable D del sistema, sale por el ciclo 1. Es decir, que se ha **retrasado** un ciclo
 
 # Recursos
 
