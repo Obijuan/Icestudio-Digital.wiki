@@ -93,6 +93,9 @@ Este es el resultado de la captura:
 
 Comprobamos cómo efectivamente, inicialmente tanto la señal `time0` como `clk` están  a `1`. En cuanto se ha terminado la inicialización, `time0` se pone a `0` y la señal de reloj se pone a oscilar, comenzando el **ciclo 0** 
 
+# Circuito MEASURE2
+
+Este es el nombre asignado a un **circuito abstracto** en el que medimos al menos 2 señales. Típicamente las señales a medir serán `time0`, que es necesaria para empezar la captura en el instante t=0, y la señal de reloj, que nos permite saber en qué ciclo estamos
 
 🚧 TODO 🚧
 
