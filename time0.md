@@ -19,7 +19,35 @@
 
 # Descripción
 
+En este circuito se genera la **señal time0**, y la utilizamos para realizar una **medición** en los primeros ciclos del reloj, empezando desde el **ciclo 0**. Para medir cualquier circuito con el **analizador** lógico necesitamos una **señal de referencia** que indique **cuándo comenzar la captura**. La que vamos a utilizar es `time0`, que  indica el momento exacto en el que **la señal de reloj nace**. Es nuestro **origen** de tiempo (t=0)
+
+La señal `time0` nos indica cuándo comienza el tiempo (t=0), y se saca por el pin `D0`. Por el pin `D1` se saca la señal de reloj, para medirla y comprobar que efectivamente ese es el instante en el que **nace**.  A este nacimiento lo denominamos **Bit-Bang** (En alusión al Big-Bag, momento de nuestro universo donde nació todo, incluso el propio tiempo)
+
+Siempre que necesitemos tomar mediciones comenzando en el **ciclo 0**, tendremos que utilizar la señal **time0**
+
+## Inicialización de la FPGA
+
+Para comprender mejor el **origen del tiempo** dentro de la FPGA necesitamos primero entender **el proceso de configuración**. Al alimentar la placa, el reloj del sistema arranca. Pero el circuito de la FPGA todavía no. Este circuito en realidad se encuentra descrito por su **bitstream**, que está almacenado en la **Memoria flash**
+
+Los pines de la FPGA, en este momento, están en estado de **alta impedancia**. Es decir, están desconectados. Pero si los leemos externamente veremos que están a estado `1`
+
+La FPGA tiene un **circuito controlador** interno que lo primero que hace es acceder a la **memoria Flash** y **cargar el bitstream** en la propia FPGA, para **configurarla**. Para hacer esto usa **el reloj del sistema**, que es externo a la FPGA
+
+Durante el **proceso de configuración**, los pines de la FPGAs han permanecido en **alta impendacia**. Esto es, que se leen a `1` con el analizador. En el momento exacto en el que **finaliza la configuración**, el reloj del sistema se conecta al **pin de entrada clk** de la FPGA, por lo que **comienza el tiempo** en su interior (¡Bit-bang!). También, en ese mismo momento, el resto de pines dejan de estar en **alta impedancia** y se comportan de manera acorde a su configuración (como entradas o como salidas)
+
+## La señal time0
+
+¿Cómo podemos saber cuándo ha terminado el proceso de configuración de la FPGA y nuestro circuito está arrancado? Lo que hacemos es generar la **señal time0**, que simplemente es una señal que conectamos a la constante **bit-0**. De esta manera, durante la configuración, esta señal, que sale por uno de los pines, está a `1`. Recordemos que todos los pines están a `1` durante la configuración. PERO en el momento exacto en el que se terminal esta configuración `time0` pasa a valor 0
+
+Por tanto, es **este flanco de bajada** el que nos indica el **instante exacto** en el que el circuito arranca. Es decir, que utilizaremos el **flanco de bajada de time0** para determinar el arranque del sistema. Y será también en ese instante cuando indicaremos al analizador lógico que comience la **captura de datos**
+
+Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **generar la señal time0** como se indica en este circuito
+
+
+
 
 
 🚧 TODO 🚧
 
+* Etiquetas reducidas
+* Inicialización de la placa...
