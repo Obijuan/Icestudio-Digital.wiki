@@ -103,7 +103,9 @@ En esta imagen se muestra el patillaje. En la parte superior están los 4 canale
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-logico-3.svg)  
 
-Pare realizar las mediciones utilizamos el programa [PulseView](https://sigrok.org/wiki/PulseView). Este es el **resultado**
+Pare realizar las mediciones utilizamos el programa [PulseView](https://sigrok.org/wiki/PulseView). La **señal clk** sale por el pin D0 en cuanto se realiza su carga, y se mantiene hasta que se quite la alimentación. Para capturarla siempre con la misma fase, configuramos el pulseView para que realice una captura en el **flanco de subida**
+
+En esta imagen se muestra el **resultado**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/analizador-1.png)  
 
