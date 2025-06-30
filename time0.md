@@ -131,6 +131,10 @@ Este es el nombre asignado a un **circuito abstracto** en el que medimos al meno
 
 # Conceptos nuevos
 
+* **Bit-Bang**: Momento en el que el sistema áparece, y el tiempo empieza a contar (t=0)
+* **Señal time0**: Señal que indica el origen temporal en el **flanco de bajada**
+* 
+
 🚧 TODO 🚧
 
 
