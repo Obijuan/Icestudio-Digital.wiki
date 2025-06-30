@@ -10,6 +10,8 @@
 * [Inicialización de la FPGA](#inicializaci%C3%B3n-de-la-fpga)  
 * [La señal time0](#la-se%C3%B1al-time0)  
 * [El principio time0](#el-principio-time0)  
+* [Etiquetas reducidas](#etiquetas-reducidas)  
+* []()  
 
 # Ficha: Principio time0
 
