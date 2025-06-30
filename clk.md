@@ -10,6 +10,7 @@
 * [El reloj del sistema](#el-reloj-del-sistema)  
 * [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
 * [Cronograma](#cronograma)   
+* [Circuito LEDON-INF](#circuito-ledon-inf)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
