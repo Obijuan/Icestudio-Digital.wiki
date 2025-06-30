@@ -38,6 +38,8 @@ La FPGA tiene un **circuito controlador** interno que lo primero que hace es acc
 
 Durante el **proceso de configuración**, los pines de la FPGAs han permanecido en **alta impendacia**. Esto es, que se leen a `1` con el analizador. En el momento exacto en el que **finaliza la configuración**, el reloj del sistema se conecta al **pin de entrada clk** de la FPGA, por lo que **comienza el tiempo** en su interior (¡Bit-bang!). También, en ese mismo momento, el resto de pines dejan de estar en **alta impedancia** y se comportan de manera acorde a su configuración (como entradas o como salidas)
 
+(Dibujo)  🚧 TODO 🚧
+
 ## La señal time0
 
 ¿Cómo podemos saber cuándo ha terminado el proceso de configuración de la FPGA y nuestro circuito está arrancado? Lo que hacemos es generar la **señal time0**, que simplemente es una señal que conectamos a la constante **bit-0**. De esta manera, durante la configuración, esta señal, que sale por uno de los pines, está a `1`. Recordemos que todos los pines están a `1` durante la configuración. PERO en el momento exacto en el que se terminal esta configuración `time0` pasa a valor 0
@@ -46,17 +48,35 @@ Por tanto, es **este flanco de bajada** el que nos indica el **instante exacto**
 
 Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **generar la señal time0** como se indica en este circuito
 
+(dibujo)  🚧 TODO 🚧
+
 ## El Principio time0
 
 En esta lámina se describe el **principio time0** que afirma:
 
-> Para realizar una medición con el analizador lógico comenzando desde el ciclo 0, tenemos que generar la señal time0 conectándola al valor constnte 0. El flanco de baja de time0 es el que indica cuándo empezar la captura
+> Para realizar una **medición con el analizador lógico** comenzando desde el **ciclo 0**, tenemos que **generar la señal time0** conectándola al valor constante ´0´. El **flanco de baja** de ´time0´ es el que indica **cuándo empezar** la captura
+
+## Midiendo el nacimiento de la señal de reloj
+
+Para comprobar que efectivamente en el **bit-bang** nace la señal de reloj, y que se trata del **ciclo 0**, vamos a realizar una medición con el analizador lógico. Por un lado necesitamos la señal `time0` para conocer el momento exacto en el que el analizador comenzará a  **capturar datos**
+
+Por otro lado aplicamos el circuito [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk) para obtener por `D1` la señal de reloj. Necesitamos por tanto **3 cables** de conexión entre la placa Alhambra-II y el analizador lógico:
+
+* **GND**: Señal de masa  
+* **time0**: Señal de arranque. Se saca en la FPGAj por `D0` y se conecta al **canal 0** del analizador
+* **clk**: Señal de reloj. Se saca por `D1` y  se conecta al **canal 1** el analizador
 
 
+Este es el **escenario**:
+
+(Dibujo del escenario) 🚧 TODO 🚧
+
+No sólo nos interesa ver lo que ocurre a partir de ciclo 0 (instante t=0), sino lo que ocurre **un poco antes** para comprobar que efectivamente antes del **bit-bang** NO HAY SEÑAL DE RELOJ dentro de la FPGA, y que su pin `D0`, como representante del resto de pines, está a `1`
+
+Esto lo hacemos 
 
 
 
 🚧 TODO 🚧
 
 * Etiquetas reducidas
-* Inicialización de la placa...
