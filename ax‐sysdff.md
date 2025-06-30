@@ -17,6 +17,7 @@
 * [diagramas de estados](#diagramas-de-estados)  
   * [Diagrama de estados del biestable D del sistema](#diagrama-de-estados-del-biestable-d-del-sistema)  
   * [Diagrama de estados del circuito ax-sysdff](#diagrama-de-estados-del-circuito-ax-sysdff)  
+* [Concepto de tiempo](#concepto-de-tiempo)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
