@@ -53,9 +53,15 @@ Durante el **proceso de configuración**, los pines de la FPGAs han permanecido 
 
 En el momento exacto en el que **finaliza la configuración**, el reloj del sistema se conecta al **pin de entrada clk** de la FPGA, por lo que **comienza el tiempo** en su interior (¡Bit-bang!). También, en ese mismo momento, el resto de pines dejan de estar en **alta impedancia** y se comportan de manera acorde a su configuración (como entradas o como salidas). Nuestro circuito **emerge** dentro del a FPGA y empieza a funcionar. La señal `RUN` está ahora a `1`, y los pines se han configurado acorde a este valor
 
-(Dibujo)  🚧 TODO 🚧
+En esta figura se muestra la FPGA **ya configurada**, con el circuito de esta lámina
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/config-2.svg)  
+
+Por **D0** sale la señal `time0` y por **D1** `clk`
 
 # La señal time0
+
+🚧 TODO 🚧
 
 ¿Cómo podemos saber cuándo ha terminado el proceso de configuración de la FPGA y nuestro circuito está arrancado? Lo que hacemos es generar la **señal time0**, que simplemente es una señal que conectamos a la constante **bit-0**. De esta manera, durante la configuración, esta señal, que sale por uno de los pines, está a `1`. Recordemos que todos los pines están a `1` durante la configuración. PERO en el momento exacto en el que se terminal esta configuración `time0` pasa a valor 0
 
