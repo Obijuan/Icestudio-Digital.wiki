@@ -43,9 +43,15 @@ Para comprender mejor el **origen del tiempo** dentro de la FPGA necesitamos pri
 
 Los pines de la FPGA, en este momento, están en estado de **alta impedancia**. Es decir, están desconectados. Pero si los leemos externamente veremos que están a estado `1`
 
-La FPGA tiene un **circuito controlador** interno que lo primero que hace es acceder a la **memoria Flash** y **cargar el bitstream** en la propia FPGA, para **configurarla**. Para hacer esto usa **el reloj del sistema**, que es externo a la FPGA
+La FPGA tiene un **circuito controlador** interno que lo primero que hace es acceder a la **memoria Flash** y **cargar el bitstream** en la propia FPGA, para **configurarla**. Para hacer esto usa **el reloj del sistema**, que es externo a la FPGA. Este circuito genera una señal interna, que hemos denominado `RUN`. Cuando está en modo configuración, `RUN` es `0` y los pines se configuran como se ha indicado
 
-Durante el **proceso de configuración**, los pines de la FPGAs han permanecido en **alta impendacia**. Esto es, que se leen a `1` con el analizador. En el momento exacto en el que **finaliza la configuración**, el reloj del sistema se conecta al **pin de entrada clk** de la FPGA, por lo que **comienza el tiempo** en su interior (¡Bit-bang!). También, en ese mismo momento, el resto de pines dejan de estar en **alta impedancia** y se comportan de manera acorde a su configuración (como entradas o como salidas)
+En esta figura se muestran todos los elementos, cuando estamos en el estado de **configuración**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/config-1.svg)  
+
+Durante el **proceso de configuración**, los pines de la FPGAs han permanecido en **alta impendacia**. Esto es, que se leen a `1` con el analizador.
+
+En el momento exacto en el que **finaliza la configuración**, el reloj del sistema se conecta al **pin de entrada clk** de la FPGA, por lo que **comienza el tiempo** en su interior (¡Bit-bang!). También, en ese mismo momento, el resto de pines dejan de estar en **alta impedancia** y se comportan de manera acorde a su configuración (como entradas o como salidas). Nuestro circuito **emerge** dentro del a FPGA y empieza a funcionar. La señal `RUN` está ahora a `1`, y los pines se han configurado acorde a este valor
 
 (Dibujo)  🚧 TODO 🚧
 
