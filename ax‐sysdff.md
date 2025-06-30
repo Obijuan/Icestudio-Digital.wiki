@@ -141,6 +141,11 @@ La lectura del diagrama es la siguiente
 
 Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué es lo que ocurre en cada ciclo
 
+# Concepto de tiempo
+
+Aunque de una manera muy arcada, al introducir un biestable D del sistema ya somos capaces de **trabajar con el tiempo**. Si nos fijamos en este circuito, que genera la función **escalón**, en el ciclo 0 tiene el valor `1`. En el resto de ciclos tiene el valor `1`. Es decir, mirando el valor de este biestable sabemos si estamos en el ciclo 0 ó NO. Si vemos que tiene el valor `1` no podemos precisar en qué ciclo estamos, pero si sabemos que estamos al menos en el ciclo 1. Estaremos en el ciclo 1 ó mayor
+
+Esta idea es MUY POTENTE. Y nos permite crear circuitos más complejos y útiles
 
 # Recursos
 
@@ -159,7 +164,7 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 * **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
 * **Diagrama de estado**: Representación gráfica de la evolución del estado
 * **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
-* 
+* **Estado inicial**: Valor inicial de los biestables del circuito
 
 # Enlaces
 
