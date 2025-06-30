@@ -30,7 +30,7 @@
 
 Circuito de acceso al **reloj del sistema**. La señal del reloj es **exterior** a la FPGA, y llega a través de un **pin de entrada** que en Icestudio se llama **CLK**
 
-Esta señal de reloj se lleva a través de **un cable** a los elementos que lo necesiten. En este primer circuito de ejemplo, la señal de reloj se lleva directamente al pin de salida `D0` donde la visualizamos
+Esta señal de reloj se lleva a través de **un cable** a los elementos que lo necesiten. En este primer circuito de ejemplo, la señal de reloj se saca directamente al pin de salida `D0`, donde la visualizamos a través de un LED
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/clk/description-1.svg) 
 
