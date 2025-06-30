@@ -10,9 +10,15 @@
 * [Inicialización de la FPGA](#inicializaci%C3%B3n-de-la-fpga)  
 * [La señal time0](#la-se%C3%B1al-time0)  
 * [El principio time0](#el-principio-time0)  
+* [Cronograma](#cronograma)   
 * [Etiquetas reducidas](#etiquetas-reducidas)  
 * [Midiendo el nacimiento de la señal de reloj](#midiendo-el-nacimiento-de-la-se%C3%B1al-de-reloj)  
 * [Circuito measure2](#circuito-measure2)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Principio time0
 
@@ -59,6 +65,8 @@ En esta lámina se describe el **principio time0** que afirma:
 
 > Para realizar una **medición con el analizador lógico** comenzando desde el **ciclo 0**, tenemos que **generar la señal time0** conectándola al valor constante ´0´. El **flanco de baja** de ´time0´ es el que indica **cuándo empezar** la captura
 
+# Cronograma
+
 # Etiquetas reducidas
 
 Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande, y de momento, hasta la versión 0.12, no se pueden reducir
@@ -98,6 +106,42 @@ Comprobamos cómo efectivamente, inicialmente tanto la señal `time0` como `clk`
 
 Este es el nombre asignado a un **circuito abstracto** en el que medimos al menos 2 señales. Típicamente las señales a medir serán `time0`, que es necesaria para empezar la captura en el instante t=0, y la señal de reloj, que nos permite saber en qué ciclo estamos
 
+# Recursos
+
 🚧 TODO 🚧
+
+Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio-Digital/wiki/input), consume los mismos recursos  
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Reloj del sistema**: Señal cuadrada de frecuencia fija, que se genera fuera de la FPGA y que entra en ella a través de un pin de entrada (clk)
+* **Flanco de subida**: Transición de la señal del reloj de nivel bajo (`0`) a nivel alto (`1`)
+* **Flanco de bajada**: Transición de la señal del reloj del nivel alto al nivel bajo
+* **Frecuencia del sistema**: Frecuencia del reloj del sistema. Para la Alhambra-II es de 12Mhz
+* **Periodo**: Tiempo entre dos flancos de subida consecutivas en la señal de reloj. Es el inverso de la frecuencia. En la Alhambra-II es de 83.3ns
+* **Semiperiodo**: Tiempo entre un flanco de subida y uno de bajada consecutivos. Es el mismo que el que hay entre un flanco de bajada y otro de subida consecutivos
+* **Ciclos**: Unidad que utilizamos para medir el tiempo en los circuitos
+* **Circuitos síncronos**: Todos los elementos secuenciales están governados por el reloj del sistema
+
+# Enlaces
+
+* [Videoblog: Capítulo 26: Probando el analizador lógico compatible Saleae con la FPGA](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)  
+
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
