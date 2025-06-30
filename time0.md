@@ -67,6 +67,8 @@ En esta lámina se describe el **principio time0** que afirma:
 
 # Cronograma
 
+En el cronograma de la lámina se muestran los valores de ambas sañales: `time0` y `clk`. En rojo se destaca la zona donde la FPGA NO ESTÁ CONFIGURADA, y por tanto ambas señales son constantes y de valor `1`. A partir del **bit-bang** la señal `time0` se mantiene con valor constante a `0` y el reloj empieza a funcionar
+
 # Etiquetas reducidas
 
 Dado que la señal de reloj se usa mucho, solemos usar una **etiqueta**. En Icestudio las etiquetas ocupan un tamaño relativamente grande, y de momento, hasta la versión 0.12, no se pueden reducir
@@ -114,8 +116,8 @@ Como este circuito es equivalente a [input](https://github.com/Obijuan/Icestudio
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  1       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
