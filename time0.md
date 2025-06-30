@@ -99,12 +99,13 @@ Este es el **escenario**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/time0/escenario-1.svg)  
 
-(DEBUG)  
- 🚧 TODO 🚧
 
 No sólo nos interesa ver lo que ocurre a partir de ciclo 0 (instante t=0), sino lo que ocurre **un poco antes** para comprobar que efectivamente antes del **bit-bang** NO HAY SEÑAL DE RELOJ dentro de la FPGA, y que su pin `D0`, como representante del resto de pines, está a `1`
 
-Esto lo hacemos configurando el **pre-trigger captura ratio** con un valor del 10%. Significa que antes del disparo, que se produce en el flanco de bajada de `time0`, se capturan un 10% del total de muestra. Como lo tenemos configurado para capturar **100 muestras**, en tontal se captura 10 muestras antes del disparo, y luego 100 tras el disparo. Esto nos permite observar lo que ha ocurrido unos instantes antes de la activación de `time0`
+(DEBUG)  
+ 🚧 TODO 🚧
+
+Esto lo hacemos configurando el **pre-trigger captura ratio** con un valor del 10%. Significa que antes del disparo, que se produce en el flanco de bajada de `time0`, se capturan un 10% del total de muestra. Como lo tenemos configurado para capturar **100 muestras**, en total se capturan 10 muestras antes del disparo, y luego 100 tras el disparo. Esto nos permite observar lo que ha ocurrido unos instantes antes de la activación de `time0`
 
 (Foto de captura de la configuración)  
 
