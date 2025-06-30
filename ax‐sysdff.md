@@ -14,6 +14,7 @@
 * [Estado de un circuito](#estado-de-un-circuito)  
 * [Tabla de transiciones](#tabla-de-transiciones)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [diagramas de estados](#diagramas-de-estados)  
 
 # Ficha: Elemento primitivo sys-dff (Biestable D)
 
