@@ -1,5 +1,5 @@
 # Circuito 029-ax-sysdff  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/time0) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/time0) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn) |
 |----|----|---| 
 
 # Contenido
