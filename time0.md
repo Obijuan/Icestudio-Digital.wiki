@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Inicialización de la FPGA](#inicializaci%C3%B3n-de-la-fpga)  
 * [La señal time0](#la-se%C3%B1al-time0)  
+* [El principio time0](#el-principio-time0)  
 
 # Ficha: Principio time0
 
@@ -47,6 +48,9 @@ Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **ge
 
 ## El Principio time0
 
+En esta lámina se describe el **principio time0** que afirma:
+
+> Para realizar una medición con el analizador lógico comenzando desde el ciclo 0, tenemos que generar la señal time0 conectándola al valor constnte 0. El flanco de baja de time0 es el que indica cuándo empezar la captura
 
 
 
