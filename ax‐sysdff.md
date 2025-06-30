@@ -160,6 +160,10 @@ Este contador lo podemos considerar como un **contador binario**, pero también 
 
 Este circuito nos permite también comprender una propiedad del biestable, que estudiaremos más adelante. Lo que entra por su entrada `d` es el bit que se sacará en el siguiente instante por su salida. Es un valor que se **retrasa** un ciclo. Sin bietable el valor saldría en el ciclo 0, pero al pasarlo por el biestable D del sistema, sale por el ciclo 1. Es decir, que se ha **retrasado** un ciclo
 
+# Medición con el analizador lógico
+
+
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
