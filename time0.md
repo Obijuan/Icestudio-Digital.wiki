@@ -61,17 +61,15 @@ Por **D0** sale la señal `time0` y por **D1** `clk`
 
 # La señal time0
 
-🚧 TODO 🚧
-
 ¿Cómo podemos saber cuándo ha terminado el proceso de configuración de la FPGA y nuestro circuito está arrancado? Lo que hacemos es generar la **señal time0**, que simplemente es una señal que conectamos a la constante **bit-0**. De esta manera, durante la configuración, esta señal, que sale por uno de los pines, está a `1`. Recordemos que todos los pines están a `1` durante la configuración. PERO en el momento exacto en el que se terminal esta configuración `time0` pasa a valor 0
 
 Por tanto, es **este flanco de bajada** el que nos indica el **instante exacto** en el que el circuito arranca. Es decir, que utilizaremos el **flanco de bajada de time0** para determinar el arranque del sistema. Y será también en ese instante cuando indicaremos al analizador lógico que comience la **captura de datos**
 
 Siempre que tengamos que **medir el tiempo desde el ciclo 0**, es necesario **generar la señal time0** como se indica en este circuito
 
-(dibujo)  🚧 TODO 🚧
-
 # El Principio time0
+
+ 🚧 TODO 🚧
 
 En esta lámina se describe el **principio time0** que afirma:
 
