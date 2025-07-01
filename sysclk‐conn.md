@@ -11,6 +11,11 @@
 * [Conexión automática al reloj del sistema](#conexi%C3%B3n-autom%C3%A1tica-al-reloj-del-sistema)  
 * [Cronograma](#cronograma)  
 * [Circuito STEP1](#circuito-step1)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Principio del reloj único
 
@@ -45,15 +50,48 @@ Por tanto, ya no es necesario incluir el pin de entrada **CLK** en nuestros dise
 
 El cronograma es el mismo que el del circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff), ya que son equivalente
 
-
-
 # Circuito STEP1
 
-El circuito abstracto **STEP1** es un circuito secuencial que genera por su salida la **funcion escalón1**, la cual se cambia de `0` a `1` en el ciclo 1
+Este circuito es otra implementación del circuito abstracto **STEP1**,  que genera por su salida la **funcion escalón1**, la cual se cambia de `0` a `1` en el ciclo 1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/ax-sysdff/step1.svg)  
 
-Si se conecta un LED a su salida, se verá que está encendido indefinidamente. En realidad está apagado durante el ciclo 0, un ciclo después de encender el circuito, pero es tan rápido que el ojo humano no lo detecta. Para nosotros este circuito es similar a LEDON-INF
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
+* **iceFF**: Nombre de la colección de Icestudio con Biestables
+* **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
+* **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
+* **Estado de un circuito**: Es la cantidad de bits almacenados
+* **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
+* **Diagrama de estado**: Representación gráfica de la evolución del estado
+* **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
+* **Estado inicial**: Valor inicial de los biestables del circuito
+* Este es el primer circuito que genera una **señal NO constante**
+* Este es el primer circuito que tiene **estado**
+* Este es el primer circuito que **almacena un bit**
+* Es el primer circuito que realiza un **retraso** de 1 ciclo
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
 -----
