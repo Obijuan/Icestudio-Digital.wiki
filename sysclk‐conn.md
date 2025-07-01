@@ -26,6 +26,12 @@ PERO en este circuito la **entrada de reloj** del Biestable **se ha conectado au
 
 Esto hace que los **circuitos síncronos** se puedan dibujar de manera **más compacta**, ocupando un poco menos de espacio. Y hace innecesario incluir el pin de entrada CLK
 
-# Circuitos síncronos
+# Principio del reloj único
+
+El **principio del reloj único** es una de las reglas básicas del diseño síncrono. Esta regla nos dice que en los **circuitos síncronos** (que serán todos los que diseñemos), **todos los biestables deben estar gobernados por un único reloj**: el reloj del sistema. Para cumplir esta regla, en Icestudio TODOS los elementos secuenciales se conectan directamente al reloj del sistema. Así se evita que el usuario cometa errores, como conectar la entrada de reloj a otro elemento diferente al del reloj del sistema
+
+Esta **conexión automática** también nos permite mejorar la legibilidad de los circuitos
+
+
 
 
