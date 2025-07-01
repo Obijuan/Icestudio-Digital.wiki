@@ -32,6 +32,10 @@ El **principio del reloj único** es una de las reglas básicas del diseño sín
 
 Esta **conexión automática** también nos permite mejorar la legibilidad de los circuitos
 
+Puedes encontrar más información sobre esto en este capítulo del tutorial Diseño Digital para FPGAs, con herramientas libres : [Reglas del diseño síncrono](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-22%3A-Reglas-de-dise%C3%B1o-s%C3%ADncrono)  
 
 
 
+-----
+
+* [Tutorial: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)  
