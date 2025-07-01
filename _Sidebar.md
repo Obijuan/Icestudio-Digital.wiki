@@ -33,7 +33,7 @@
 027. [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk)  
 028. [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)   
 028. [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff)   
-030. [sysclk-comm](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn)  🚧
+030. [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn)  🚧
 
 🚧 TODO 🚧  
 
