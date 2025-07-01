@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
 * [Circuitos síncronos](#principio-del-reloj-%C3%BAnico)  
+* [Conexión automática al reloj del sistema](#conexi%C3%B3n-autom%C3%A1tica-al-reloj-del-sistema)  
 * [Cronograma](#cronograma)  
 * [Circuito STEP1](#circuito-step1)  
 
