@@ -3,3 +3,5 @@
 |----|----|---| 
 
 # Contenido
+
+# Ficha: Principio del reloj único
