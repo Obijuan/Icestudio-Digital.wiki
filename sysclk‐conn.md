@@ -19,4 +19,12 @@
 
 # Descripción
 
+Este circuito es equivalente a [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff): Un biestable D del sistema con su entrada conectada a `1`. Genera la señal **escalón 1** (STEP1)
+
+PERO en este circuito la **entrada de reloj** del Biestable **se ha conectado automáticamente** al **reloj del sistema**, que llega por el pin CLK. Pero NO es necesario incluir este pin en el diseño
+
+Esto hace que los **circuitos síncronos** se puedan dibujar de manera **más compacta**, ocupando un poco menos de espacio. Y hace innecesario incluir el pin de entrada CLK
+
+# Circuito síncronos
+
 
