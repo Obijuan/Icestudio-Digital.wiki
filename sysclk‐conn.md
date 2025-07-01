@@ -7,6 +7,7 @@
 * [Ficha: Principio del reloj](#ficha-principio-del-reloj-%C3%BAnico)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
+* [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
 
 # Ficha: Principio del reloj único
 
@@ -25,6 +26,6 @@ PERO en este circuito la **entrada de reloj** del Biestable **se ha conectado au
 
 Esto hace que los **circuitos síncronos** se puedan dibujar de manera **más compacta**, ocupando un poco menos de espacio. Y hace innecesario incluir el pin de entrada CLK
 
-# Circuito síncronos
+# Circuitos síncronos
 
 
