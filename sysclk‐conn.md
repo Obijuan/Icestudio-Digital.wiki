@@ -7,7 +7,7 @@
 * [Ficha: Principio del reloj](#ficha-principio-del-reloj-%C3%BAnico)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n) 
-* [Circuitos síncronos](#circuitos-s%C3%ADncronos)  
+* [Circuitos síncronos](#principio-del-reloj-%C3%BAnico)  
 
 # Ficha: Principio del reloj único
 
