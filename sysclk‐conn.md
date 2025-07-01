@@ -46,9 +46,17 @@ Por defecto, Icestudio **conecta automáticamente** la entrada de reloj de todos
 
 Por tanto, ya no es necesario incluir el pin de entrada **CLK** en nuestros diseños. Sólo será necesario si explícitamente queremos referenciar la señal de reloj, o por ejemplo si queremos sacar el reloj por un pin de salida para medirlo con el Analizador lógico
 
+# Reglas de la placa
+
+En Icestudio se realiza esta **conexión automática** del reloj del sistema a las entradas de reloj de los circuitos síncronos. Esta conexión está controlada por la opción  **Edit/Prefereces/Advanced Features/Board Rules**, que por defecto está activada. Si se **desactiva**, al colocar el biestable **icek.sys-dff** la entarda clk se deja sin conectar. Por el contrario, sin está **activa**, al colocar el biestable sale con el recuadro amarillo indicando que se ha conectado automáticamente al reloj del sistema
+
+En este pantallazo se muestra la opción de **Board Rules**, cuando está activada
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysclk-conn/reglas-placa-1.png)  
+
 # Cronograma
 
-El cronograma es el mismo que el del circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff), ya que son equivalente
+El cronograma es el mismo que el del circuito [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff), ya que son equivalentes
 
 # Circuito STEP1
 
