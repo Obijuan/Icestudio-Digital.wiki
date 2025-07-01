@@ -1,5 +1,5 @@
 # Circuito 030-sysclk-conn  
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdff%E2%80%90ini) |
 |----|----|---| 
 
 # Contenido
