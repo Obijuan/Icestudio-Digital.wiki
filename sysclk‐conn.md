@@ -73,24 +73,14 @@ Este circuito es otra implementación del circuito abstracto **STEP1**,  que gen
 
 # Conceptos nuevos
 
-* **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
-* **iceFF**: Nombre de la colección de Icestudio con Biestables
-* **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
-* **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
-* **Estado de un circuito**: Es la cantidad de bits almacenados
-* **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
-* **Diagrama de estado**: Representación gráfica de la evolución del estado
-* **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
-* **Estado inicial**: Valor inicial de los biestables del circuito
-* Este es el primer circuito que genera una **señal NO constante**
-* Este es el primer circuito que tiene **estado**
-* Este es el primer circuito que **almacena un bit**
-* Es el primer circuito que realiza un **retraso** de 1 ciclo
+* **Principio del reloj único**: Todos los biestables deben estar conectados a mismo reloj: el reloj del sistema
+* **Reglas de placa**: Opción de Icestudio para realizar conexiones automáticas según unas reglas. Por ejemplo, la conexión directa al reloj del sisltema. Por defecto la conexión del reloj del sistema se hace automáticamente, para garantizar el prinicpio del reloj único
 
 # Enlaces
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tutorial: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)  
 
 # Autor
 
@@ -99,9 +89,3 @@ Este circuito es otra implementación del circuito abstracto **STEP1**,  que gen
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
------
-
-* [Tutorial: Diseño Digital para FPGAs, con herramientas libres](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki)  
