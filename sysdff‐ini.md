@@ -45,8 +45,6 @@ El valor del **estado inicial** tiene un fuerte impacto en el **circuito real** 
 
 Sin embargo, cuando el **estado inicial** es IGUAL al valor que lleva por su entrada, sucede que el biestable D **NUNCA CAMBIA DE ESTADO**, y se mantiene constante durante toda la vida del circuito. Aplicando el **principio de simplificación**, sabemos que cuando una señal se mantiene constante durante toda la vida del circuito, el sintentizador la sustituye por un **bit constante**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdff-ini/simplificacion-2.svg)  
 
 🚧 TODO 🚧
-
-* Principio del estado inicial: Todo biestable tiene un estado inicial, que se establece mediante el parámetro ini. Por defecto su valor es 0
