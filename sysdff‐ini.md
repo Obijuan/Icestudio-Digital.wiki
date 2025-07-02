@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito real](#circuito-real)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Principio del estado inicial
 
