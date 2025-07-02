@@ -19,6 +19,17 @@
 
 # Descripción
 
+Este circuito es equivalente a [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff), pero estableciendo el valor del **estado inicial**. Este valor, si no se especifica, es de `0`. De manera genérica está determinado por el parámetro **INI**  
+
+El valor del **estado inicial** tiene un fuerte impacto en el funcionamiento del circuito, comportándose de diferentes maneras
+
+Cuando `INI` es `0`, lo que se genera es una función escalón. El circuito es equivalente a [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff). Sin embargo, cuando `INI` es `1`, la señal de salida del biestable es siempre `1`. Es decir, que es una señal constante `1`, que está así indefinidamente, y desde el ciclo 0. Es equivalente al circuito [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  
+
+Matemáticamente lo podemos describir así:
+
+* **INI=0**: D0=step1() (Función escalón)
+* **INI=1**: D0=1  (Bit 1 constante)
+  
 
 🚧 TODO 🚧
 
