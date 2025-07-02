@@ -55,7 +55,8 @@ Como el circuito es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio
 
 # Conceptos nuevos
 
-* 
+* **Biestable constante**: Es un biestable que NO CAMBIA DE ESTADO. Esto ocurre cuando por su entrada se conecta un bit constante, y su estado inicial tiene ese mismo bit constante
+* **Principio de simplificación de biestables constantes**: Si tenemos un biestable constante el **sintetizador** lo simplifica y los sustituye por el bit constante correspondiente
 
 # Enlaces
 
