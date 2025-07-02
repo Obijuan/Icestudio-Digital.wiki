@@ -39,10 +39,13 @@ Todo **biestable D** tiene un **estado inicial** que se puede configurar estable
 
 # Circuito real
 
-El valor del estado inicial tiene un fuerte impacto en el **circuito real** que se sintetiza. Cuando el valor del estado inicial (el del ciclo 0) es diferente al valor que llega por su entrada `d`, hay un **cambio de estado**. Debido a esto el **circuito real** es el mismo del diseño
+El valor del **estado inicial** tiene un fuerte impacto en el **circuito real** que se sintetiza. Cuando el valor del estado inicial (el del ciclo 0) es **diferente** al valor que llega por su entrada `d`, hay un **cambio de estado**. Debido a esto el **circuito real** es el mismo del diseño. El biestable D se comporta como un Biestable D, almacenando un bit
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdff-ini/simplificacion-1.svg)  
+
+Sin embargo, cuando el **estado inicial** es IGUAL al valor que lleva por su entrada, sucede que el biestable D **NUNCA CAMBIA DE ESTADO**, y se mantiene constante durante toda la vida del circuito. Aplicando el **principio de simplificación**, sabemos que cuando una señal se mantiene constante durante toda la vida del circuito, el sintentizador la sustituye por un **bit constante**
 
 (Dibujo)  
-
 
 🚧 TODO 🚧
 
