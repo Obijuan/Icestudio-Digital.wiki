@@ -9,6 +9,11 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Circuito real](#circuito-real)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Principio del estado inicial
 
@@ -50,9 +55,40 @@ Sin embargo, cuando el **estado inicial** es IGUAL al valor que lleva por su ent
 
 # Evolución del estado
 
-En este circuito se sabe a priori cuál es el **estado inicial**(el valor en el ciclo 0), que está dado por el **parámetro INI**. También sabemos que el siguiente estado (en los ciclos >=1) será `1`. Por tanto, la evolución del estado (que coincide con la salida del circuito) se puede describir mediante esta función:
+En este circuito se sabe a priori cuál es el **estado inicial**(el valor en el ciclo 0), que está dado por el **parámetro INI**. También sabemos que el siguiente estado (en los ciclos >=1) será `1`. Por tanto, la **evolución del estado** (que coincide con la salida del circuito) se puede describir mediante esta función:
 
-(dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdff-ini/evolucion-estado.svg)  
 
+# Recursos
 
-🚧 TODO 🚧
+Cuando **INI=0**:
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+Cuando **INI=1**:
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  1       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Parámetro INI**: Valor del Biestable D del sistema en el ciclo 0
+* **Principio del estado inicial**: Todo **biestable D** tiene un **estado inicial** que se puede configurar estableciendo su valor mediante su parámetro. Por defecto su valor es `0`. De esta forma, si no se añade ningún valor al parámetro, su estado inicial será `0`
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
