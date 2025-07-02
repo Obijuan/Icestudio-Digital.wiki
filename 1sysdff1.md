@@ -20,6 +20,12 @@
 
 # Descripción
 
+En este circuito se utiliza un **biestable D** con estado inicial `1`. Su estado siguiente es `1`. Debido a ello la señal que se genera es una señal constante a `1`. Es decir, que este circuito es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)
+
+Este biestable configurado de forma que su salida siempre es constante, lo denominamos **Biestable constante**. Es un biestable que NO cambia de estado nunca
+
+# Principio de simplificación de biestables constantes
+
 🚧 TODO 🚧
 
 * Configuración específica 1-DFF1. Un biestable D con estado inicial 1, que tiene un 1 conectado por su entrada
