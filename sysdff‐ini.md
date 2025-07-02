@@ -1,5 +1,5 @@
 # Circuito 031-sysdff-ini
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff1) |
 |----|----|---| 
 
 # Contenido
