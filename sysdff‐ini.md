@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Principio del estado inicial](#ficha-principio-del-estado-inicial)  
+
 # Ficha: Principio del estado inicial
 
 🚧 TODO 🚧
