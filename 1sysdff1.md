@@ -5,8 +5,20 @@
 # Contenido
 
 * [Ficha: Simplificación de biestables constantes](#ficha-simplificaci%C3%B3n-de-biestables-constantes)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+* [Circuito real](#circuito-real)  
 
 # Ficha: Simplificación de biestables constantes
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff1/1sysdff1.svg)  
+
+# Descargas
+
+* **Circuito Icestudio**: [1sysdff1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff1/1sysdff1.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff1/1sysdff1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff1/1sysdff1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff1/1sysdff1.png?raw=true))  
+
+# Descripción
 
 🚧 TODO 🚧
 
