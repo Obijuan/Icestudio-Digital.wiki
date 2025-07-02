@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Simplificación de biestables constantes](#ficha-simplificaci%C3%B3n-de-biestables-constantes)  
+
 # Ficha: Simplificación de biestables constantes
 
 🚧 TODO 🚧
