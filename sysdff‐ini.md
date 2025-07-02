@@ -50,6 +50,9 @@ Sin embargo, cuando el **estado inicial** es IGUAL al valor que lleva por su ent
 
 # Evolución del estado
 
+En este circuito se sabe a priori cuál es el **estado inicial**(el valor en el ciclo 0), que está dado por el **parámetro INI**. También sabemos que el siguiente estado (en los ciclos >=1) será `1`. Por tanto, la evolución del estado (que coincide con la salida del circuito) se puede describir mediante esta función:
+
+(dibujo)  
 
 
 🚧 TODO 🚧
