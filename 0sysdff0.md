@@ -6,3 +6,4 @@
 
 🚧 TODO 🚧
 
+* Biestable constante 0
