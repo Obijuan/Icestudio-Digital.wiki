@@ -4,6 +4,8 @@
 
 # Contenido
 
+# Ficha: Principio del estado inicial
+
 🚧 TODO 🚧
 
 * Biestable DFF con parámetro. Importante: No hay simplificación!!. Principio del estado inicial: Todo biestable tiene un estado inicial, que se establece mediante el parámetro ini. Por defecto su valor es 0
