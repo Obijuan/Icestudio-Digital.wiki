@@ -47,4 +47,8 @@ Sin embargo, cuando el **estado inicial** es IGUAL al valor que lleva por su ent
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdff-ini/simplificacion-2.svg)  
 
+# Evolución del estado
+
+
+
 🚧 TODO 🚧
