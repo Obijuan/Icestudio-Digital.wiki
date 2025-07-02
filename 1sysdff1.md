@@ -4,6 +4,8 @@
 
 # Contenido
 
+# Ficha: Simplificación de biestables constantes
+
 🚧 TODO 🚧
 
 * Configuración específica 1-DFF1. Un biestable D con estado inicial 1, que tiene un 1 conectado por su entrada
