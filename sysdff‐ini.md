@@ -10,7 +10,7 @@
 
 # Ficha: Principio del estado inicial
 
-![](https://github.com/Obijuan/Icestudio-Digital/tree/main/Fichas/sysdff-ini)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdff-ini/sysdff-ini.svg)  
 
 # Descargas
 
