@@ -38,7 +38,7 @@
 032. [1sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff1) 
 033. [0sysdff0](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff0)  
 034. [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)   
-035. [0sysdff1-not](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not) 🚧
+035. [1sysdff0-not](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not) 🚧
 
 🚧 TODO 🚧  
 
