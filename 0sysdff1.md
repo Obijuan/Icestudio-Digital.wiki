@@ -120,24 +120,12 @@ La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es d
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  2       |  7680  | Celdas lógicas |
+|  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
-* **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
-* **iceFF**: Nombre de la colección de Icestudio con Biestables
-* **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
-* **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
-* **Estado de un circuito**: Es la cantidad de bits almacenados
-* **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
-* **Diagrama de estado**: Representación gráfica de la evolución del estado
-* **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
-* **Estado inicial**: Valor inicial de los biestables del circuito
-* Este es el primer circuito que genera una **señal NO constante**
-* Este es el primer circuito que tiene **estado**
-* Este es el primer circuito que **almacena un bit**
-* Es el primer circuito que realiza un **retraso** de 1 ciclo
+* **Pulso**: Seña que está activa **N** ciclos y luego pasa a `0`
 
 # Enlaces
 
