@@ -13,6 +13,13 @@
 * [Circuito TIC0](#circuito-tic0)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [diagramas de estados](#diagramas-de-estados)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
+
 
 
 # Ficha: Tic en ciclo 0
@@ -93,9 +100,65 @@ La lectura del diagrama es la siguiente
 
 Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué es lo que ocurre en cada ciclo
 
-🚧 TODO 🚧
+# Medición con el analizador lógico
 
-# Medición
+La señal generada en **D0** es un **tic inicial**. Para medirlo correctamente hay que incluir la señal `time0` (Ver circuito [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)). Además, también incluimos el reloj del sistema (clk)
+
+El circuito completo, que incluye las mediciones de `time0` y `clk`, es el mostrado en esta figura, aunque la única señal que nos interesa medir es la salida del biestable
+
+(Dibujo)  
+
+Este es el resultado:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
+
+
+
+-------
+
+
+Tras el **BIT-BANG** la señal `q` se pone a `0`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `1`
+
+En el analizador se muestra la temporización, para comprobar que efectivamente la señal `q`está a `0` durante un periodo. También se ha añadido un contador para indicar que estamos en el **ciclo 0**
+
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  2       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Biestable D del sistema**. Es un elemento primitivo que **almacena 1 bit** de información
+* **iceFF**: Nombre de la colección de Icestudio con Biestables
+* **iceFF.sys-dff**. Nombre del biestable D del sistema en Icestudio
+* **Circuito STEP1**: Circuito que genera la función escalón en el ciclo 1
+* **Estado de un circuito**: Es la cantidad de bits almacenados
+* **Evolución del estado**: Los diferentes valores que toman los bits almacenados a lo largo del tiempo
+* **Diagrama de estado**: Representación gráfica de la evolución del estado
+* **Tabla de transiciones**: Tabla que indica cuál es el siguiente estado en función de las entradas
+* **Estado inicial**: Valor inicial de los biestables del circuito
+* Este es el primer circuito que genera una **señal NO constante**
+* Este es el primer circuito que tiene **estado**
+* Este es el primer circuito que **almacena un bit**
+* Es el primer circuito que realiza un **retraso** de 1 ciclo
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+🚧 TODO 🚧
+
 
