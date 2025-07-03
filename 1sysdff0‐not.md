@@ -19,7 +19,11 @@
 
 # Descripción
 
+En este circuito se genera la función **tic0** de una manera diferente: mediante la negación del circuito [ax-dff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff), que genera la función **step1**
+
+Como se puede ver en este dibujo, al negar la función **step1** se obtiene el **tic inicial**
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
-* Generación alternativa de tic0
-* tic0 y step1 son funciones complementarias: una se obtiene negando la otra
