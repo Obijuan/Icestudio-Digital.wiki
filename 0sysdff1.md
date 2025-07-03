@@ -32,9 +32,15 @@ Este pulso inicial tiene los siguientes **usos**, que irán apareciendo en lámi
 
 Definimos un **pulso** como una señal digital que está **N** ciclos a nivel alto y luego pasa a `0`. Según donde produzca el pulso la forma varía ligeramente
 
-* Si el pulso se produce en el **ciclo 0**, hablamos de **pulso inicial**. Tiene una duración de N ciclos (N>=1). Este pulso, por definición siempre estará a `1` en el ciclo 0. Su valor en los sucesivos ciclos depende de la duracción. En esta figura vemos un ejemplo de 2 pulsos iniciales. El primero tiene duración de 2 ciclos y el siguiente de 3 ciclos
+* Si el pulso se produce en el **ciclo 0**, hablamos de **pulso inicial**. Tiene una duración de N ciclos (N>=1). Este pulso, por definición siempre estará a `1` en el ciclo 0. Su valor en los sucesivos ciclos depende de la duracción. En esta figura vemos un ejemplo de **2 pulsos iniciales**. El primero tiene duración de **2 ciclos** y el siguiente de **3 ciclos**
 
-(Dibujo)   
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/pulso-1.svg)  
+
+El valor de los pulsos antes del ciclo 0 NO APLICA para la definición de pulso. Es a partir del ciclo 0, cuando se contabiliza su duración
+
+* Si el pulso se produce en cualquier otro ciclo distinto del inicial, reciben el nombre de pulsos. En estos casos, antes de ponerse el pulso a `1`, están a `0`. Durante N ciclos están a `1` y vuelve a `0`. En esta figura se muestra un ejemplo de 2 pulsos que se generan en diferentes instantes de tiempo y que tienen también diferentes duraciones
+
+(Dibujo)  
 
 🚧 TODO 🚧
 
