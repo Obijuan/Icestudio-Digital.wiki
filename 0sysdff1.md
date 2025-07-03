@@ -10,6 +10,7 @@
 * [Pulsos](#pulsos)  
 * [TICs](#tics)  
 * [Cronograma](#cronograma)  
+* [Circuito TIC0](#circuito-tic0)  
 
 
 # Ficha: Tic en ciclo 0
