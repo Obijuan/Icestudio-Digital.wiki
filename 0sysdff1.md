@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Pulsos](#pulsos)  
+* [TICs](#tics)  
 
 # Ficha: Tic en ciclo 0
 
