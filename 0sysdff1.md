@@ -30,6 +30,12 @@ Este pulso inicial tiene los siguientes **usos**, que irán apareciendo en lámi
 
 # Pulso
 
+Definimos un **pulso** como una señal digital que está **N** ciclos a nivel alto y luego pasa a `0`. Según donde produzca el pulso la forma varía ligeramente
+
+* Si el pulso se produce en el **ciclo 0**, hablamos de **pulso inicial**. Tiene una duración de N ciclos (N>=1). Este pulso, por definición siempre estará a `1` en el ciclo 0. Su valor en los sucesivos ciclos depende de la duracción. En esta figura vemos un ejemplo de 2 pulsos iniciales. El primero tiene duración de 2 ciclos y el siguiente de 3 ciclos
+
+(Dibujo)   
+
 🚧 TODO 🚧
 
 tic inicial!. Definición de pulso. Pulso inicial. Definición de tic. Base de los contadores one-hot
