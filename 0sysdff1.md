@@ -114,6 +114,8 @@ Este es el resultado:
 
 Tras el **BIT-BANG** la señal `q` se pone a `1`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `0`. Comprobamos que efectivamente se trata de **un tic inicial**
 
+La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es de 1 ciclo. Antes del Bit-bang el pin está a `1`, pero es debido a la configuración de la FPGA
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
