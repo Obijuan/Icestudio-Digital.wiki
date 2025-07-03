@@ -50,9 +50,9 @@ Los **pulsos** que tienen una **duración de 1 ciclo** se denominas **tics**. Ti
 
 Si este tic se genera en el ciclo 0, se denomina **tic inicial**
 
-En esta figura se muestran diferentes tics. El primero es un tic inicial. El segundo se produce en el ciclo 2 y el tercero en el ciclo 6
+En esta figura se muestran **diferentes tics**. El primero es un tic inicial. El segundo se produce en el ciclo 2 y el tercero en el ciclo 6
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/tic-1.svg)  
 
 
 🚧 TODO 🚧
