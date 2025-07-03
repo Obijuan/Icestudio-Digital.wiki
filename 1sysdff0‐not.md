@@ -41,6 +41,8 @@ Esta es la segunda implementación del circuito **TIC0**, que genera un tic inic
 
 # Recursos
 
+Exactamente los mismos que el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)  
+
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
