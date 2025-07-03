@@ -7,6 +7,12 @@
 * [Ficha: Tic0 y Step1 son funciones complementarias](#ficha-tic0-y-step1-son-funciones-complementarias)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Cronograma](#cronograma)  
+* [Circuito TIC0](#circuito-tic0)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [diagramas de estados](#diagramas-de-estados)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
 
 # Ficha: Tic0 y Step1 son funciones complementarias
 
@@ -25,5 +31,38 @@ Como se puede ver en este dibujo, al negar la función **step1** se obtiene el *
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff0-not/step1-tic0.svg)  
 
-🚧 TODO 🚧
+# Cronograma
+
+El cronograma es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
+
+# Circuito TIC0
+
+Esta es la segunda implementación del circuito **TIC0**, que genera un tic inicial
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* Las señales Tic0 y Step1 son **complementarias**. Una se obtiene como negación de la otra
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
