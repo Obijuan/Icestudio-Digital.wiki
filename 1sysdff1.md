@@ -31,7 +31,7 @@ En este circuito se utiliza un **biestable D** con estado inicial `1`. Su estado
 
 Este biestable configurado de forma que su salida siempre es constante, lo denominamos **Biestable constante**. Es un biestable que NO cambia de estado nunca
 
-Esta configuración específica la denotamos como **1-DFF1**. El primer `1` es el valor que entra por su entrada `d` y el último `1` es el valor inicial
+Esta configuración específica la denotamos como **1-SYSDFF1**. El primer `1` es el valor que entra por su entrada `d` y el último `1` es el valor inicial
 
 # Principio de simplificación de biestables constantes
 
@@ -57,6 +57,7 @@ Como el circuito es equivalente a [ax-bit1](https://github.com/Obijuan/Icestudio
 
 * **Biestable constante**: Es un biestable que NO CAMBIA DE ESTADO. Esto ocurre cuando por su entrada se conecta un bit constante, y su estado inicial tiene ese mismo bit constante
 * **Principio de simplificación de biestables constantes**: Si tenemos un biestable constante el **sintetizador** lo simplifica y los sustituye por el bit constante correspondiente
+* **1-SYSDFF-1**: Notación empleada para describir un biestable que tiene un `1` constante por su entrada de datos y su estado inicial es también `1`
 
 # Enlaces
 
