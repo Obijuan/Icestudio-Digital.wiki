@@ -38,13 +38,13 @@ Definimos un **pulso** como una señal digital que está **N** ciclos a nivel al
 
 El valor de los pulsos antes del ciclo 0 NO APLICA para la definición de pulso. Es a partir del ciclo 0, cuando se contabiliza su duración
 
-* Si el pulso se produce en cualquier otro ciclo distinto del inicial, reciben el nombre de pulsos. En estos casos, antes de ponerse el pulso a `1`, están a `0`. Durante N ciclos están a `1` y vuelve a `0`. En esta figura se muestra un ejemplo de 2 pulsos que se generan en diferentes instantes de tiempo y que tienen también diferentes duraciones
+* Si el pulso se produce en cualquier otro ciclo distinto del inicial, reciben el nombre de pulsos. En estos casos, antes de ponerse el pulso a `1`, están a `0`. Durante N ciclos están a `1` y vuelve a `0`. En esta figura se muestra un ejemplo de **2 pulsos** que se generan en diferentes instantes de tiempo y que tienen también diferentes duraciones
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/pulso-2.svg)  
 
 🚧 TODO 🚧
 
-tic inicial!. Definición de pulso. Pulso inicial. Definición de tic. Base de los contadores one-hot
+tic inicial!. Definición de tic. Base de los contadores one-hot
 
 # Medición
 
