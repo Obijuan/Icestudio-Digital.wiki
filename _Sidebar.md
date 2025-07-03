@@ -36,7 +36,8 @@
 030. [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn)  
 031. [sysdff-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdff%E2%80%90ini)  
 032. [1sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff1) 
-033. [0sysdff0](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff0) 🚧  
+033. [0sysdff0](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff0)  
+034. [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1) 🚧  
 
 🚧 TODO 🚧  
 
