@@ -83,13 +83,13 @@ En esta **tabla** se muestra la **evolución**:
 
 En esta figura se muestra el **diagrama de estados** del circuito **0sysdff1**
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/diagrama-estados.svg)  
 
 La lectura del diagrama es la siguiente
 
-* Inicialmente el circuito está en el estado 0 (porque el biestable D vale `0` en el ciclo 0)
-* En el siguiente ciclo se transita al estado 1 (porque ahora el biestable almacena `1`)
-* En el resto de ciclos el biestable sigue estando en el estado 1 (así hasta el infinito...)
+* Inicialmente el circuito está en el estado 1 (porque el biestable D vale `1` en el ciclo 0)
+* En el siguiente ciclo se transita al estado 0 (porque ahora el biestable almacena `0`)
+* En el resto de ciclos el biestable sigue estando en el estado 0 (así hasta el infinito...). Nunca sale de él. Por eso se llama **estado final**
 
 Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué es lo que ocurre en cada ciclo
 
