@@ -60,7 +60,13 @@ En esta figura se muestran **diferentes tics**. El primero es un tic inicial. El
 
 Este circuito genera un **tic inicial**. Es decir, se genera un **pulso inicial de anchura 1 ciclo**. La señal está a `1` en el **ciclo 0** y luego pasa a `0` en el ciclo 1. Permanece en reposo durante todo el tiempo de vida del circuito 
 
-# Circuito STEP1
+# Circuito TIC0
+
+El circuito abstracto **TIC0** es un circuito secuencial que genera por su salida la **funcion tic0**, la cual se cambia de `1` a `0` en el ciclo 1. Se trata de un pulso inicial de 1 ciclo de duración. Por definición, se llama **tic inicial**
+
+![]()  
+
+Si se conecta un LED a su salida, se verá que está apagado indefinidamente. En realidad está encendido durante el ciclo 0, un ciclo después de encender el circuito, pero es tan rápido que el ojo humano no lo detecta. Para nosotros este circuito es similar a LEDOFF-INF
 
 🚧 TODO 🚧
 
