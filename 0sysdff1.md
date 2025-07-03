@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Tic en ciclo 0](#ficha-tic-en-ciclo-0)  
 
 # Ficha: Tic en ciclo 0
 
