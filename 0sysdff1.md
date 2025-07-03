@@ -9,6 +9,8 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Pulsos](#pulsos)  
 * [TICs](#tics)  
+* [Cronograma](#cronograma)  
+
 
 # Ficha: Tic en ciclo 0
 
@@ -54,6 +56,11 @@ En esta figura se muestran **diferentes tics**. El primero es un tic inicial. El
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/tic-1.svg)  
 
+# Cronograma
+
+Este circuito genera un **tic inicial**. Es decir, se genera un **pulso inicial de anchura 1 ciclo**. La señal está a `1` en el **ciclo 0** y luego pasa a `0` en el ciclo 1. Permanece en reposo durante todo el tiempo de vida del circuito 
+
+# Circuito STEP1
 
 🚧 TODO 🚧
 
