@@ -19,6 +19,16 @@
 
 # Descripción
 
+Este circuito es uno de los **fundamentales** y que se utilizará mucho. Nos permite generar un **pulso inicial** cuya duración es **un ciclo**. El **estado inicial** del biestable D es `1`, por lo que al arrancar el circuito la salida es `1` en el ciclo 0. Pero como por su entrada hay un `0` constante, a partir del ciclo 1 su estado cambia a `0`
+
+Se genera una señal que vale `1` en el ciclo 0, y luego pasa a `0` en el ciclo 1, permaneciendo en reposo hasta que se apague el circuito
+
+Este pulso inicial tiene los siguientes **usos**, que irán apareciendo en láminas posteriores:
+* Construir otras señales a partir de este pulso
+* Generar la **señal de arranque** para otros circuitos
+
+# Pulso
+
 🚧 TODO 🚧
 
 tic inicial!. Definición de pulso. Pulso inicial. Definición de tic. Base de los contadores one-hot
