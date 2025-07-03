@@ -125,7 +125,12 @@ La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es d
 
 # Conceptos nuevos
 
-* **Pulso**: Seña que está activa **N** ciclos y luego pasa a `0`
+* **Pulso**: Señal que está activa **N** ciclos y luego pasa a `0`
+* **Pulso inicial**: Un pulso que arranca en el ciclo 0
+* **Tic**: Un pulso de duración 1 ciclo (N = 1)
+* **Tic inicial**: Un pulso inicial de 1 ciclo
+* **Circuito TIC0**: Circuito que genera un tic inicial. Se puede implementar de diferentes maneras
+
 
 # Enlaces
 
@@ -140,7 +145,5 @@ La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es d
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-🚧 TODO 🚧
 
 
