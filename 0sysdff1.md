@@ -104,7 +104,7 @@ Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué
 
 La señal generada en **D0** es un **tic inicial**. Para medirlo correctamente hay que incluir la señal `time0` (Ver circuito [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)). Además, también incluimos el reloj del sistema (clk)
 
-El circuito completo, que incluye las mediciones de `time0` y `clk`, es el mostrado en esta figura, aunque la única señal que nos interesa medir es la salida del biestable
+El circuito completo, que incluye las mediciones de `time0` y `clk`, es el mostrado en esta figura, aunque la única señal que nos interesa medir es la salida del biestable, que en esta medición se saca por el pin `D2`
 
 (Dibujo)  
 
