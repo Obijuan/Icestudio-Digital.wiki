@@ -23,7 +23,7 @@ En este circuito se genera la función **tic0** de una manera diferente: mediant
 
 Como se puede ver en este dibujo, al negar la función **step1** se obtiene el **tic inicial**
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff0-not/step1-tic0.svg)  
 
 🚧 TODO 🚧
 
