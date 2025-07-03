@@ -4,6 +4,10 @@
 
 # Contenido
 
+# Ficha: Tic0 y Step1 son funciones complementarias
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1sysdff0-not/1sysdff0-not.svg)  
+
 🚧 TODO 🚧
 
 * Generación alternativa de tic0
