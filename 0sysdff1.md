@@ -7,7 +7,7 @@
 * [Ficha: Tic en ciclo 0](#ficha-tic-en-ciclo-0)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Pulso](#pulso)  
+* [Pulsos](#pulsos)  
 
 # Ficha: Tic en ciclo 0
 
@@ -28,7 +28,7 @@ Este pulso inicial tiene los siguientes **usos**, que irán apareciendo en lámi
 * Construir otras señales a partir de este pulso
 * Generar la **señal de arranque** para otros circuitos
 
-# Pulso
+# Pulsos
 
 Definimos un **pulso** como una señal digital que está **N** ciclos a nivel alto y luego pasa a `0`. Según donde produzca el pulso la forma varía ligeramente
 
