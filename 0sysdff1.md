@@ -27,6 +27,7 @@ Se genera una señal que vale `1` en el ciclo 0, y luego pasa a `0` en el ciclo 
 Este pulso inicial tiene los siguientes **usos**, que irán apareciendo en láminas posteriores:
 * Construir otras señales a partir de este pulso
 * Generar la **señal de arranque** para otros circuitos
+* Condición inicial para los **contadores one-hot**
 
 # Pulsos
 
@@ -42,10 +43,11 @@ El valor de los pulsos antes del ciclo 0 NO APLICA para la definición de pulso.
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/pulso-2.svg)  
 
+# TICs
+
 🚧 TODO 🚧
 
-tic inicial!. Definición de tic. Base de los contadores one-hot
-
+tic inicial!. Definición de tic
 # Medición
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
