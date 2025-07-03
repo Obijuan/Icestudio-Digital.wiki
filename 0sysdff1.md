@@ -46,9 +46,17 @@ El valor de los pulsos antes del ciclo 0 NO APLICA para la definición de pulso.
 
 # TICs
 
+Los **pulsos** que tienen una **duración de 1 ciclo** se denominas **tics**. Tienen nombre propio porque son unas señales que se utilizan muchísimo. Se usan principalmente para indicar que ha ocurrido un **evento** o suceso en el circuito: el usuario ha apretado un pulsador, un circuito ha completado una tarea, ha transcurrido el tiempo establecido...
+
+Si este tic se genera en el ciclo 0, se denomina **tic inicial**
+
+En esta figura se muestran diferentes tics. El primero es un tic inicial. El segundo se produce en el ciclo 2 y el tercero en el ciclo 6
+
+(Dibujo)  
+
+
 🚧 TODO 🚧
 
-tic inicial!. Definición de tic
 # Medición
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
