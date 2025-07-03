@@ -6,3 +6,5 @@
 
 🚧 TODO 🚧
 
+* Generación alternativa de tic0
+* tic0 y step1 son funciones complementarias: una se obtiene negando la otra
