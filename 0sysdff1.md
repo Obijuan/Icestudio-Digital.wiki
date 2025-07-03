@@ -106,21 +106,13 @@ La señal generada en **D0** es un **tic inicial**. Para medirlo correctamente h
 
 El circuito completo, que incluye las mediciones de `time0` y `clk`, es el mostrado en esta figura, aunque la única señal que nos interesa medir es la salida del biestable, que en esta medición se saca por el pin `D2`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-2.svg)  
 
 Este es el resultado:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
 
-
-
--------
-
-
-Tras el **BIT-BANG** la señal `q` se pone a `0`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `1`
-
-En el analizador se muestra la temporización, para comprobar que efectivamente la señal `q`está a `0` durante un periodo. También se ha añadido un contador para indicar que estamos en el **ciclo 0**
-
+Tras el **BIT-BANG** la señal `q` se pone a `1`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `0`. Comprobamos que efectivamente se trata de **un tic inicial**
 
 # Recursos
 
