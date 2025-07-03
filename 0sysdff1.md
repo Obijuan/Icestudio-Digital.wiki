@@ -6,3 +6,7 @@
 
 🚧 TODO 🚧
 
+# Medición
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
+
