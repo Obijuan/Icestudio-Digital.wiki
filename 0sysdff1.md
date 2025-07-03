@@ -4,9 +4,14 @@
 
 # Contenido
 
+
+# Ficha: Tic en ciclo 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.svg)  
+
 🚧 TODO 🚧
 
-tic inicial!. Tic en ciclo 0. Definición de pulso. Pulso inicial. Definición de tic. Base de los contadores one-hot
+tic inicial!. Definición de pulso. Pulso inicial. Definición de tic. Base de los contadores one-hot
 
 # Medición
 
