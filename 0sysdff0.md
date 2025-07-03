@@ -4,6 +4,10 @@
 
 # Contenido
 
+
+# Ficha: Biestable constante 0
+
+
 🚧 TODO 🚧
 
-* Biestable constante 0
+
