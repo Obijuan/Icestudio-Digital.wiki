@@ -4,5 +4,7 @@
 
 # Contenido
 
+# Ficha: Principio de Delay
+
 🚧 TODO 🚧
 
