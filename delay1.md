@@ -8,6 +8,11 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Señal digital](#se%C3%B1al-digital)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
 
 # Ficha: Principio de Delay
 
@@ -52,7 +57,31 @@ Para comprobarlo basta con calcular el valor de la señal $R[n]$ en los puntos 0
 * SR[2] = tic0[2 - 1] = tic0[1] = 0$
 + ...
 
+# Principio de Delay
 
+Para retrasar una señal digital un ciclo basta con colocar un **Biestable D** del sistema en serie con la señal. A la salida del biestable obtenemos la señal retrasada
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/delay1/principio-delay.svg)  
+
+# Cronograma
+
+En el cronograma de la ficha se muestra una señal **A** que es un **pulso** de anchura 2, que comienza en el ciclo 2. Al retrasarla un ciclo se obtiene otro **pulso** de la misma anchura, pero que ahora comienza en el **ciclo 3**
+
+# Conceptos nuevos
+
+* **Señal digital**. Si bien este concepto ya se había presentado, se ha aprovechado este circuito para **formalizarla**
+* **Principio de Delay**: Para retrasar una señal digital un ciclo basta con colocar un **Biestable D** del sistema en serie con la señal. A la salida del biestable obtenemos la señal retrasada
+
+# Enlaces
+
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
