@@ -31,6 +31,16 @@ $$f: \mathbb{Z} \to \{0,1\}$$
 
 Para valores negativos de los ciclos, estas funciones, por definición, valen `0`:  $f(n)=0$ para $n < 0$
 
+Así, por ejemplo, la **función tic0**, el tic inicial, la podemos definir así:
+
+
+$$tic0[n] = \begin{cases}
+    0 & \text{para } n < 0 \\
+    1 & \text{para } n = 0 \\
+    0 & \text{para } n > 0
+\end{cases}
+$$
+
 
 
 🚧 TODO 🚧
