@@ -7,6 +7,7 @@
 * [Ficha: Principio de Delay](#ficha-principio-de-delay)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Señal digital](#se%C3%B1al-digital)  
 
 # Ficha: Principio de Delay
 
