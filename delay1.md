@@ -29,7 +29,7 @@ Matemáticamente las señales digitales son funciones **discretas**, definidas s
 
 $$f: \mathbb{Z} \to \{0,1\}$$ 
 
-Para valores negativos de los ciclos, estas funciones, por definición, valen `0`:  $ f(n)=0 para n < 0 $
+Para valores negativos de los ciclos, estas funciones, por definición, valen `0`:  $f(n)=0 para n < 0$
 
 
 
