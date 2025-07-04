@@ -26,6 +26,9 @@ Si denotamos por $$A[n]$$ la señal digital de entrada, donde `n` es el tiempo d
 
 Matemáticamente las señales digitales son funciones **discretas**, definidas sólo en instantes de tiempo enteros, que representan los ciclos. A cada ciclo le corresponde un valor binario: `0` ó `1`. Las definimos así:
 
+$$f: \mathbb{Z} \to \{0,1\}$$
+
+
 $$f[n] = \begin{cases}
     0 & \text{para } n < 0 \\
     1 & \text{para } n = 0 \\
@@ -33,14 +36,6 @@ $$f[n] = \begin{cases}
 \end{cases}
 $$
 
-
-$$
-f[n] = \begin{cases}
-    0 & \text{para } n < 0 \\
-    1 & \text{para } n = 0 \\
-    k & \text{para } n > 0
-\end{cases}
-$$
 
 
 🚧 TODO 🚧
