@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Principio de Delay](#ficha-principio-de-delay)  
+
 # Ficha: Principio de Delay
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/delay1/delay1.svg)  
