@@ -41,6 +41,17 @@ $$tic0[n] = \begin{cases}
 \end{cases}
 $$
 
+En esta figura vemos la señal **tic0** dibujada, junto a su misma señal retrasada 1 ciclo
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/delay1/senales-digitales-1.svg)  
+
+Para comprobarlo basta con calcular el valor de la señal $R[n]$ en los puntos 0, 1, 2...:
+
+* $R[0] = tic0[0 - 1] = tic0[-1] = 0$
+* $R[1] = tic0[1 - 1] = tic0[0] = 1$
+* SR[2] = tic0[2 - 1] = tic0[1] = 0$
++ ...
+
 
 
 🚧 TODO 🚧
