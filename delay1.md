@@ -18,5 +18,15 @@
 
 # Descripción
 
+En esta ficha se describe un **fragmento**. Es un **caso de uso** del **Biestable D del sistema** que describe su **propiedad fundamental**: Retrasar una señal 1 ciclo. La señal que se recibe por su entrada de datos sale por la salida un ciclo después. ES exactametne la **misma señal**, pero desplazada un tic en el tiempo. El Biestable D NO la modifica
+
+Si denotamos por $$A[n]$$ la señal digital de entrada, donde `n` es el tiempo discreto (ciclos), la señal de salida se calcula como $$R[n]=A[n-1]$$
+
+# Señal digital
+
+Las señales digitales
+
+Si denotamos por `a` la señal de entrada, y por `x` la señal de salida, matemáticamente escribimos que: $x=\overline{a}$. Es decir, que `x` es la señal complementaria de `a`
+
 🚧 TODO 🚧
 
