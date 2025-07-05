@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Principio de desplazamiento](#ficha-principio-de-desplazamiento)  
+
 # Ficha: Principio de desplazamiento
 
 🚧 TODO 🚧
