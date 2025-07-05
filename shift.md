@@ -7,6 +7,7 @@
 * [Ficha: Principio de desplazamiento](#ficha-principio-de-desplazamiento)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Principio de desplazamiento](#principio-de-desplazamiento)  
 
 # Ficha: Principio de desplazamiento
 
