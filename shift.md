@@ -11,3 +11,7 @@
 🚧 TODO 🚧
 
 * Dualidad: tiempo - espacio (pensar)
+* Desplazamiento: 
+  - Es la clave para la transmisión de la información
+  - Es la clave para la comunicación serie
+  - Permite contar ciclos
