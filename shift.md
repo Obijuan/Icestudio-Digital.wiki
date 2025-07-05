@@ -17,6 +17,15 @@
 
 # Descripción
 
+Este es el primer circuito en el que hay un **desplazamiento** espacial de un bit. Hay dos **biestables D** del sistema que están **conectados en serie**. Significa que la **salida** del primero está **conectada** directamente a la **entrada** del segundo. Esto provoca que el bit a `1` que está inicialmente en el biestable de la izquierda, en el siguiente ciclo se **mueva** hacia el biestable de la derecha
+
+Por el biestable de la izquierda entra siempre un `0`, porque está conectado al bit constante **bit-0**. De esta forma podemos considerar que el **bit-0** es un **generador** de ceros. En cada ciclo genera un `0` que se mueve al biestable al que está conectado
+
+El resultado de este circuito es que se genera un **tic** en el ciclo 1. Pero lo realmente importante es que hay un **bit** moviéndose de un biestable a otro. Esta idea tan báscia es crucial para generar circuitos más complejos
+
+# Principio de desplazamiento
+
+
 🚧 TODO 🚧
 
 * Dualidad: tiempo - espacio (pensar)
