@@ -4,3 +4,8 @@
 
 # Contenido
 
+# Ficha: Principio de desplazamiento
+
+🚧 TODO 🚧
+
+* Dualidad: tiempo - espacio (pensar)
