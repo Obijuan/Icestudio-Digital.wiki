@@ -16,6 +16,7 @@
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito shift](#importancia-del-circuito-shift)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
@@ -137,7 +138,13 @@ Este es el resultado:
 
 # Importancia del circuito Shift
 
+El circuito **Shift**, aunque parece muy simple, es un circuito **clave**, que abre muchas posibilidades nuevas:
 
+Esto se debe a que es el primer circuito en el que hay **MOVIMIENTO DE BITS**. Es decir, que ahora además del tiempo, hay que tener en cuenta el desplazamiento de los bits de unos biestables a otros. Esta es la base para nuevas aplicaciones:
+
+* Transmisión de la información. Tanto dentro del circuito, como hacia el exterior
+* Es la base de los sistemas de comunicación: serie, i2c, spi... donde los bits se desplazan en serie
+* Es la clave para **contar ciclos**. A partir de este desplazamiento **emerge** la propiedad de poder **contar** ciclos de reloj: es decir, este desplazamiento de bits nos habilita el poder **medir el tiempo** 
 
 # Enlaces
 
@@ -152,13 +159,3 @@ Este es el resultado:
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
-
-
-🚧 TODO 🚧
-
-* Desplazamiento: 
-  - Es la clave para la transmisión de la información
-  - Es la clave para la comunicación serie
-  - Permite contar ciclos
