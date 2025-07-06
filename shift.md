@@ -114,7 +114,8 @@ Aprovechamos para hacer la **medición** de las señales de los **dos biestables
 
 Este es el resultado:
 
-(Foto)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/measure-1.png)  
+
 
 🚧 TODO 🚧
 
