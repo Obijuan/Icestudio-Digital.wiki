@@ -40,6 +40,16 @@ Supongamos ahora que en el **ciclo N** el biestable origen contiene el valor `1`
 De esta forma observamos cómo este bit `1` se ha **movido espacialmente** desde el biestable origen al destino. Este principio es la clave del pensamiento espacial
 
 
+# El tablero de juego
+
+Los biestables D son las **casillas** de mi **tablero de juego**. Nuestros circuitos los podemos ver como un **juego de mesa**, constituido por **casillas** donde hay **fichas** que se desplazan entre las casillas. Las fichas son los valores de estos biestables, que sólo pueden ser `0` ó `1`
+
+El **estado del circuito** en un instante dado, está dado por estas fichas
+
+El tablero de juego asociado al circuito **shift** lo representamos como se indica en esta figura. Como hay 2 biestables D, el tablero tiene 2 casillas. La casilla de la izquierda está conectada a la de la derecha. Por la naturaleza de la conexión en serie, las fichas se mueven sólo en la dirección indicadas por las flechas. Se pueden mover de la casilla izquierda a la derecha, pero NO al revés
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 * Dualidad: tiempo - espacio (pensar)
