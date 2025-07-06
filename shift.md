@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de desplazamiento](#principio-de-desplazamiento)  
 * [El tablero de juego](#el-tablero-de-juego)  
+* [Evolución de estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Principio de desplazamiento
 
