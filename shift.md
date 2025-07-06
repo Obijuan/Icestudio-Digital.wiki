@@ -85,6 +85,18 @@ En el siguiente ciclo se pasa al estado `01`, donde el `1` se ha desplazado haci
 
 # Cronograma
 
+La salida del circuito **shift** (D0) es la que se obtiene del segundo biestable. Sin embargo, para entenderlo todo mejor, en el cronograma se muestran las señales de salida de ambos biestables
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/cronograma-1.svg)  
+
+Por un lado podemos hacer un **análisis espacial** en el que nos centramos en el movimiento de la **ficha** sobre el tablero, centrándonos en cómo es este movimiento, de dónde parte, a donde llega... y su evolución ciclo a ciclo
+
+Por otro lado podemos hacer un **análisis temporal**, centrándonos en un señal concreta y viendo cómo cambia
+
+Si nos centramos en la salida del primer biestable, por su estructura ya sabemos que se trata del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1) que genera un tic inicial (función tic0)
+
+Si ahora nos fijamos en la salida del segundo biestable, la señal será la que hay por su entrada (tic0) retrasada 1 ciclo. Es decir, que el tic se desplaza 1 ciclo hacia la derecha (función tic1)
+
 🚧 TODO 🚧
 
 * Dualidad: tiempo - espacio (pensar)
