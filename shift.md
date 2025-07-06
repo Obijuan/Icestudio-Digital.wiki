@@ -135,6 +135,8 @@ Este es el resultado:
 * **Pensamiento espacial**: Debido a que hay "fichas" en movimiento, en los circuitos podemos pensar **espacialmente**. Analizar cómo se mueven estos bits, y cómo avanzan por las casillas hasta llegar a donde se quiere
 * **Circuito TIC1**: Circuito que genera un tic en el ciclo 1
 
+# Importancia del circuito Shift
+
 
 
 # Enlaces
