@@ -11,6 +11,7 @@
 * [El tablero de juego](#el-tablero-de-juego)  
 * [Evolución de estado](#evoluci%C3%B3n-del-estado)  
 
+
 # Ficha: Principio de desplazamiento
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/shift.svg)  
@@ -71,6 +72,8 @@ Esto se representa muy bien mediante una **animación**
 Esta es la evolución de estado usando la notación clásica con los valores `0` y `1` para los biestables:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/estado-4.svg)  
+
+# Diagrama de estados
 
 🚧 TODO 🚧
 
