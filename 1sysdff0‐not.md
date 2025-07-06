@@ -10,7 +10,6 @@
 * [Cronograma](#cronograma)  
 * [Circuito TIC0](#circuito-tic0)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
-* [diagramas de estados](#diagramas-de-estados)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 
