@@ -14,6 +14,7 @@
 * [Cronograma](#cronograma)  
 
 
+
 # Ficha: Principio de desplazamiento
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/shift.svg)  
@@ -96,6 +97,14 @@ Por otro lado podemos hacer un **análisis temporal**, centrándonos en un seña
 Si nos centramos en la **salida del primer biestable**, por su estructura ya sabemos que se trata del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1) que genera un tic inicial (función tic0)
 
 Si ahora nos fijamos en la **salida del segundo biestable**, la señal será la que hay por su entrada (tic0) retrasada 1 ciclo. Es decir, que el tic se desplaza 1 ciclo hacia la derecha (función tic1)
+
+# Circuito TIC1
+
+El circuito abstracto **TIC1** es un circuito secuencial que genera por su salida la **funcion tic1**, la cual se cambia de `0` a `1` en el ciclo 1 y vuelve a cero en el ciclo 2. Se trata de un tic que aparece en el ciclo 1 
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/tic1.svg)  
+
+Si se conecta un LED a su salida, se verá que está apagado indefinidamente. En realidad está encendido durante el ciclo 1, pero como sólo dura un ciclo, el ojo humano no lo aprecia. Por ello, para nosotros es un circuito que mantiene el LED siempre apagado
 
 🚧 TODO 🚧
 
