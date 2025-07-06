@@ -4,7 +4,7 @@
 
 # Contenido
 
-* 
+* [Ficha: Contador unario de ciclos, de 2 marcas](#ficha-contador-unario-de-ciclos-de-2-marcas)  
 
 # Ficha: Contador unario de ciclos, de 2 marcas
 
