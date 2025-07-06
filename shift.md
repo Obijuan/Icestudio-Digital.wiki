@@ -93,9 +93,9 @@ Por un lado podemos hacer un **análisis espacial** en el que nos centramos en e
 
 Por otro lado podemos hacer un **análisis temporal**, centrándonos en un señal concreta y viendo cómo cambia
 
-Si nos centramos en la salida del primer biestable, por su estructura ya sabemos que se trata del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1) que genera un tic inicial (función tic0)
+Si nos centramos en la **salida del primer biestable**, por su estructura ya sabemos que se trata del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1) que genera un tic inicial (función tic0)
 
-Si ahora nos fijamos en la salida del segundo biestable, la señal será la que hay por su entrada (tic0) retrasada 1 ciclo. Es decir, que el tic se desplaza 1 ciclo hacia la derecha (función tic1)
+Si ahora nos fijamos en la **salida del segundo biestable**, la señal será la que hay por su entrada (tic0) retrasada 1 ciclo. Es decir, que el tic se desplaza 1 ciclo hacia la derecha (función tic1)
 
 🚧 TODO 🚧
 
