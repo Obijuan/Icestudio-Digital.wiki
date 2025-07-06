@@ -52,6 +52,15 @@ El tablero de juego asociado al circuito **shift** lo representamos como se indi
 
 Para que el paralelismo con los juegos de mesa sea más claro, el valor del biestable lo podemos representar de otra manera: usando una **ficha** circular. Si el biestable tiene una ficha encima, significa que su valor es `1`. Si NO tiene ficha, su valor es `0`. Este es el tablero de juego del circuito **shift** con esta nueva notación:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/tablero-2.svg)  
+
+# Evolución del estado
+
+Con esta nueva notación del tablero de juego, la **evolución del estado** se representa mediante el **movimiento de las fichas** en este tablero, teniendo en cuenta que este movimiento sólo se produce al pasar de un ciclo a otro
+
+Este es el aspecto del tablero en cada ciclo de reloj. A partir del ciclo 2 el aspecto es siempre el mismo: ya no cambia. Es por tanto nuestro **estado final**
+
+
 
 
 🚧 TODO 🚧
