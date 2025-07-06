@@ -12,6 +12,7 @@
 * [Evolución de estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Circuito TIC1](#circuito-tic1)  
 
 
 
