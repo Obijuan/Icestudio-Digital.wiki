@@ -46,9 +46,13 @@ Los biestables D son las **casillas** de mi **tablero de juego**. Nuestros circu
 
 El **estado del circuito** en un instante dado, está dado por estas fichas
 
-El tablero de juego asociado al circuito **shift** lo representamos como se indica en esta figura. Como hay 2 biestables D, el tablero tiene 2 casillas. La casilla de la izquierda está conectada a la de la derecha. Por la naturaleza de la conexión en serie, las fichas se mueven sólo en la dirección indicadas por las flechas. Se pueden mover de la casilla izquierda a la derecha, pero NO al revés
+El tablero de juego asociado al circuito **shift** lo representamos como se indica en esta figura. Como hay **2 biestables D**, el tablero tiene **2 casillas**. La casilla de la izquierda está conectada a la de la derecha. Por la naturaleza de la conexión en serie, las fichas se mueven sólo en la dirección indicadas por las flechas. Se pueden mover de la casilla izquierda a la derecha, pero NO al revés
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/tablero-1.svg)  
+
+Para que el paralelismo con los juegos de mesa sea más claro, el valor del biestable lo podemos representar de otra manera: usando una **ficha** circular. Si el biestable tiene una ficha encima, significa que su valor es `1`. Si NO tiene ficha, su valor es `0`. Este es el tablero de juego del circuito **shift** con esta nueva notación:
+
+
 
 🚧 TODO 🚧
 
