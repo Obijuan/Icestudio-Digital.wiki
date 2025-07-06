@@ -76,6 +76,12 @@ Esta es la evolución de estado usando la notación clásica con los valores `0`
 
 # Diagrama de estados
 
+Este es el **diagrama de estado** del circuito **shift**. El estado se representa mediante el valor de sus dos biestables. El estado inicial es `10`, representando la idea de que el biestable izquierda vale `1` y el derecho `0`
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/diagrama-estados-1.svg)  
+
+En el siguiente ciclo se pasa al estado `01`, donde el `1` se ha desplazado hacia la derecha. En el siguiente ciclo se pasa al estado `00`, donde ambos biestables valen `0`. A partir del ciclo 2, el estado siempre es `00`, y no se producen más cambios: Ya no hay movimiento de fichas en el tablero 
+
 🚧 TODO 🚧
 
 * Dualidad: tiempo - espacio (pensar)
