@@ -14,7 +14,11 @@
 * [Cronograma](#cronograma)  
 * [Circuito TIC1](#circuito-tic1)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
-
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 # Ficha: Principio de desplazamiento
@@ -115,6 +119,39 @@ Aprovechamos para hacer la **medición** de las señales de los **dos biestables
 Este es el resultado:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/measure-1.png)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Conexión de Biestables D en serie**: En este tipo de conexión, la salida de un biestable se lleva a la entrada del otro, de forma que un biestable puede transmitir información a otro biestable
+* **Principio de desplazamiento**: Cuando se conectan dos biestables D en serie, denotados como origen y destino, el bit almacenado en el origen se transfiere al biestable destino en el siguiente ciclo de reloj
+* **Tablero de juego**: Los circuitos los podemos ver como **tableros de juego** donde hay unas casillas (Biestables) que tienen unos valores que son nuestra **Fichas**. Estas fichas se mueven por el tablero, en cada ciclo, pasando de unos biestables a otros
+* **Pensamiento espacial**: Debido a que hay "fichas" en movimiento, en los circuitos podemos pensar **espacialmente**. Analizar cómo se mueven estos bits, y cómo avanzan por las casillas hasta llegar a donde se quiere
+* **Circuito TIC1**: Circuito que genera un tic en el ciclo 1
+
+
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
 
 
 🚧 TODO 🚧
