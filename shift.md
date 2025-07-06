@@ -26,6 +26,8 @@ El resultado de este circuito es que se genera un **tic** en el ciclo 1. Pero lo
 
 # Principio de desplazamiento
 
+Cuando se conectan **dos biestables D en serie**, denotados como **origen** y **destino**, el bit almacenado en el origen se **transfiere** al biestable destino en el siguiente ciclo de reloj. De esta forma observamos cómo este bit se ha **movido espacialmente** desde el biestable origen al destino. Este principio es la clave del pensamiento espacial
+
 
 🚧 TODO 🚧
 
