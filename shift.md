@@ -60,7 +60,11 @@ Con esta nueva notación del tablero de juego, la **evolución del estado** se r
 
 Este es el aspecto del tablero en cada ciclo de reloj. A partir del ciclo 2 el aspecto es siempre el mismo: ya no cambia. Es por tanto nuestro **estado final**
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/estado-1.svg)  
 
+Esto se representa muy bien mediante una **animación**
+
+(Animación)  
 
 
 🚧 TODO 🚧
