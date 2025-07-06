@@ -66,7 +66,7 @@ Este es el aspecto del tablero en cada ciclo de reloj. A partir del ciclo 2 el a
 
 Esto se representa muy bien mediante una **animación**
 
-(Animación)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/estado-3.gif)  
 
 
 🚧 TODO 🚧
