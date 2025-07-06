@@ -13,6 +13,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Circuito TIC1](#circuito-tic1)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 
 
 
@@ -107,9 +108,16 @@ El circuito abstracto **TIC1** es un circuito secuencial que genera por su salid
 
 Si se conecta un LED a su salida, se verá que está apagado indefinidamente. En realidad está encendido durante el ciclo 1, pero como sólo dura un ciclo, el ojo humano no lo aprecia. Por ello, para nosotros es un circuito que mantiene el LED siempre apagado
 
+# Medición con el analizador lógico
+
+Aprovechamos para hacer la **medición** de las señales de los **dos biestables**. Para ello necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+
+Este es el resultado:
+
+(Foto)  
+
 🚧 TODO 🚧
 
-* Dualidad: tiempo - espacio (pensar)
 * Desplazamiento: 
   - Es la clave para la transmisión de la información
   - Es la clave para la comunicación serie
