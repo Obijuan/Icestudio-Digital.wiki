@@ -68,6 +68,9 @@ Esto se representa muy bien mediante una **animación**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/estado-3.gif)  
 
+Esta es la evolución de estado usando la notación clásica con los valores `0` y `1` para los biestables:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/estado-4.svg)  
 
 🚧 TODO 🚧
 
