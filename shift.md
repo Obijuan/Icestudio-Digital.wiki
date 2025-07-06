@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de desplazamiento](#principio-de-desplazamiento)  
+* [El tablero de juego](#el-tablero-de-juego)  
 
 # Ficha: Principio de desplazamiento
 
