@@ -4,3 +4,9 @@
 
 # Contenido
 
+* 
+
+# Ficha: Contador unario de ciclos, de 2 marcas
+
+🚧 TODO 🚧
+
