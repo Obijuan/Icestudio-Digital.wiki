@@ -9,6 +9,9 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo 2](#contando-hasta-el-ciclo-2)  
 * [Contando tiempo](#contando-tiempo)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+
 
 # Ficha: Contador unario de ciclos, de 2 marcas
 
