@@ -141,7 +141,6 @@ Este es el resultado:
 * **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
 * **Contador de tiempo**. Este es el primer circuito que cuenta tiempo. Es decir, que tiene noción de en qué ciclo estamos, y así poder reaccionar a eso
 * **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
-* 
 
 # Importancia del circuito
 
