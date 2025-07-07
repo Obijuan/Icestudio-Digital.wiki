@@ -31,14 +31,28 @@ La **cuenta unaria de 2 marcas** se puede describir así, usando el elemento �
 
 Los dos biestables son las casillas donde puede o no haber marca. La representación anterior la podemos poner así en forma de tabla, a partir de los valores de los biestables
 
-| Ciclo | Biestable B1 | Biestable B2 | Descripción |
-|-------|--------------|--------------|-------------|
-|  0    |    0         |  0           | Estado inicial. Cuanta a 0 |
-|  1    |    1         |  0           | Una marca. Cuenta a 1 |
-|  2    |    1         |  1           | Dos marcas. Cuenta a 2 |
-|  3    |    1         |  1           | Dos marcas. Cuenta a 2. Estamos en el valor máximo |
+| Biestable B1 | Biestable B2 | Descripción |
+|--------------|--------------|-------------|
+|    0         |  0           | Estado inicial. Cuanta a 0 |
+|    1         |  0           | Una marca. Cuenta a 1 |
+|    1         |  1           | Dos marcas. Cuenta a 2. Estado final |
+|    1         |  1           | Dos marcas. Cuenta a 2. Estado final |
+| ...          | ...          | Estado final |
 
+Vemos que este contador llega hasta `11` (🟢️🟢️, dos marcas), y se queda en este estado
 
+¿Pero qué es lo que cuenta este contador?
+
+Este contador tan básico en realidad **está contando ciclos**. La tabla la podemos redefinir así:
+
+| Ciclo | Cuenta unaria | Cuenta decimal | Descripción |
+|-------|---------------|----------------|-------------|
+|  0    |               |   0            | Estado inicial. Ciclo actual: 0 |
+|  1    |   🟢️          |   1            | Ciclo actual: 1   |
+|  2    |   🟢️🟢️        |   2            | Estado final. Ciclo actual: 2 (ó mayor) |
+|  3    |   🟢️🟢️        |   2            | Estado final... |
+
+A partir del ciclo 2 la cuenta alcanza su valor máximo y por tanto el contador **satura**
 
 🚧 TODO 🚧
 
