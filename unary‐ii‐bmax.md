@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Señal bmax. Máximo NO alcanzado](#ficha-m%C3%A1ximo-no-alcanzado)  
+* [Ficha: Señal bmax. Máximo NO alcanzado](#ficha-se%C3%B1al-bmax-m%C3%A1ximo-no-alcanzado)  
 
 # Ficha: Señal bmax. Máximo NO alcanzado
 
