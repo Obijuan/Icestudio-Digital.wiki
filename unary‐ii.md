@@ -11,6 +11,13 @@
 * [Contando tiempo](#contando-tiempo)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito shift](#importancia-del-circuito-shift)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 # Ficha: Contador unario de ciclos, de 2 marcas
@@ -106,6 +113,59 @@ La señal nueva es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo 
 Pero esta señal, además, tiene otro significado muy importante cuando estamos utilizando este circuito como **contador de ciclos**: La señal **MAX**
 
 Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
+
+# Circuito UCONT2
+
+El circuito **UCONT2** es un circuito que **cuenta en unario** en 2 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **2 LEDs encendidos**, correspondientes a las **2 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor a 2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/UCONT2.svg)  
+
+# Medición con el analizador lógico
+
+Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Contador**. Este es el primer circuito que realiza una cuenta, aunque de manera rudimentaria
+* **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
+* **Contador de tiempo**. Este es el primer circuito que cuenta tiempo. Es decir, que tiene noción de en qué ciclo estamos, y así poder reaccionar a eso
+* **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
+* 
+
+# Importancia del circuito Shift
+
+El circuito **Shift**, aunque parece muy simple, es un circuito **clave**, que abre muchas posibilidades nuevas:
+
+Esto se debe a que es el primer circuito en el que hay **MOVIMIENTO DE BITS**. Es decir, que ahora además del tiempo, hay que tener en cuenta el desplazamiento de los bits de unos biestables a otros. Esta es la base para nuevas aplicaciones:
+
+* Transmisión de la información. Tanto dentro del circuito, como hacia el exterior
+* Es la base de los sistemas de comunicación: serie, i2c, spi... donde los bits se desplazan en serie
+* Es la clave para **contar ciclos**. A partir de este desplazamiento **emerge** la propiedad de poder **contar** ciclos de reloj: es decir, este desplazamiento de bits nos habilita el poder **medir el tiempo** 
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
 
