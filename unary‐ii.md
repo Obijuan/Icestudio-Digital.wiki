@@ -87,7 +87,14 @@ Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo es
 
 ¿Y qué utilidad tiene contar el tiempo? Los circuitos que estamos haciendo hasta ahora son tan simples que apenas tiene utilidad. No obstante, ya somos capaces de generar **señales de arranque** de otros circuitos. Podemos tener circuitos que estén inactivos hasta que los arranquemos en los ciclos que nosotros queramos: uno en el ciclo 0, otro en el 1 y otro en el 2. Basta con usar la señal generada por este contador unario (función step)
 
-(Dibujo señales)  
+# Diagrama de estados
+
+Este es el **diagrama de estado** del circuito **unary-ii**. El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/diagrama-estados-1.svg)  
+
+En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). A partir del ciclo 2, el estado siempre es `11`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+
 
 🚧 TODO 🚧
 
