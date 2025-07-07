@@ -1,5 +1,5 @@
 # Circuito 038-unary-ii
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/shift) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/shift) | Navegar por los circuitos | [Next](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax) |
 |----|----|---| 
 
 # Contenido
