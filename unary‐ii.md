@@ -17,6 +17,29 @@
 
 # Descripción
 
+Este es el primer circuito que nos permite **contar**. La forma más básica de contar es mediante el **sistema unario**, en el que sólo se usa una **marca**. Por cada elemento a contar **se dibuja una marca**. Este sistema, aunque muy primitivo, todavía lo seguimos usando cuando contamos con los dedos, cuando contamos votos en una pizarra, o cuando los presos marcan en las paredes de sus celdas los días que llevan encerrados
+
+Puedes encontrar más información sobre el **sistema unario** en el [cuaderno ténico CT18: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+El circuito presentado en esta lámina **sólo permite contar hasta 2**. Para almacenar las marcas se usan 2 Biestables. El valor del biestable indica si está **marcado** o no. Así, una valor de `1` significa marca. Un valor de `0` es la ausencia de marca
+
+La **cuenta unaria de 2 marcas** se puede describir así, usando el elemento 🟢️ como marca:
+
+* Ninguna marca (significa 0)
+* 🟢️: Una marca. Significa 1
+* 🟢️🟢️: Dos marcas. Significa 2
+
+Los dos biestables son las casillas donde puede o no haber marca. La representación anterior la podemos poner así en forma de tabla, a partir de los valores de los biestables
+
+| Ciclo | Biestable B1 | Biestable B2 | Descripción |
+|-------|--------------|--------------|-------------|
+|  0    |    0         |  0           | Estado inicial. Cuanta a 0 |
+|  1    |    1         |  0           | Una marca. Cuenta a 1 |
+|  2    |    1         |  1           | Dos marcas. Cuenta a 2 |
+|  3    |    1         |  1           | Dos marcas. Cuenta a 2. Estamos en el valor máximo |
+
+
+
 🚧 TODO 🚧
 
 * Señal Max
