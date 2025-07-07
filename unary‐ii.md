@@ -145,19 +145,16 @@ Este es el resultado:
 
 # Importancia del circuito Shift
 
-El circuito **Shift**, aunque parece muy simple, es un circuito **clave**, que abre muchas posibilidades nuevas:
+El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
 
-Esto se debe a que es el primer circuito en el que hay **MOVIMIENTO DE BITS**. Es decir, que ahora además del tiempo, hay que tener en cuenta el desplazamiento de los bits de unos biestables a otros. Esta es la base para nuevas aplicaciones:
-
-* Transmisión de la información. Tanto dentro del circuito, como hacia el exterior
-* Es la base de los sistemas de comunicación: serie, i2c, spi... donde los bits se desplazan en serie
-* Es la clave para **contar ciclos**. A partir de este desplazamiento **emerge** la propiedad de poder **contar** ciclos de reloj: es decir, este desplazamiento de bits nos habilita el poder **medir el tiempo** 
+* Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
+* Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
 
 # Enlaces
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
-* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
 # Autor
 
@@ -166,9 +163,4 @@ Esto se debe a que es el primer circuito en el que hay **MOVIMIENTO DE BITS**. E
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-🚧 TODO 🚧
-
 
