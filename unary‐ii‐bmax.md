@@ -10,3 +10,5 @@
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
+
