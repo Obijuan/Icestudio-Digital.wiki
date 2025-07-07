@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Máximo NO alcanzado](#ficha-m%C3%A1ximo-no-alcanzado)  
+
 # Ficha: Máximo NO alcanzado
 
 🚧 TODO 🚧
