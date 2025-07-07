@@ -65,11 +65,13 @@ Como sólo tenemos **2 biestables**, sólo podemos representar **2 marcas** y po
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cuenta-1.svg)  
 
-La salida de estos biestables está conectada a los **LEDs 7** y **6** respectivamente. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo en estos **LEDs** aparece la **cuenta en unario**, que nos indica **el ciclo en el que estamos**, hasta que se alcanza el **valor máximo**, donde saturamos y ya no sabemos exactamente en qué ciclo estamos
+La salida de estos biestables está conectada a los **LEDs 7** y **6** respectivamente. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo en estos **LEDs** aparece la **cuenta en unario**, que nos indica **el ciclo en el que estamos**, hasta que se alcanza el **valor máximo** (2), donde saturamos y ya no sabemos exactamente en qué ciclo estamos
 
 En esta **animación** veríamos esta cuenta:
 
-(Animación)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cuenta-2.gif)  
+
+
 
 🚧 TODO 🚧
 
