@@ -58,6 +58,14 @@ Si nos fijamos en la salida del biestable **B0**, vemos que se pone a `1` **cuan
 
 Por eso, esta señal la denominamos **MAX**. Hemos alcanzado el valor máximo. Estamos en saturación
 
+# Contando hasta el ciclo 2
+
+Como sólo tenemos **2 biestables**, sólo podemos representar **2 marcas** y por tanto sólo podemos **contar hasta 2**. La salida de estos biestables está conectada a los **LEDs 7** y **6** respectivamente. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo en estos **LEDs** aparece la **cuenta en unario**, que nos indica en **el ciclo en el que estamos**, hasta que se alcanza el **valor máximo**, donde saturamos y ya no sabemos exactamente en qué ciclo estamos
+
+En esta animación veríamos esta cuenta:
+
+(Animación)  
+
 🚧 TODO 🚧
 
 
