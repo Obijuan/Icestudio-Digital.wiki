@@ -91,7 +91,7 @@ Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo es
 
 Este es el **diagrama de estado** del circuito **unary-ii**. El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/diagrama-estados-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/diagrama-estado.svg)  
 
 En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). A partir del ciclo 2, el estado siempre es `11`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
 
