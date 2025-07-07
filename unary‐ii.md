@@ -10,3 +10,4 @@
 
 🚧 TODO 🚧
 
+* Señal Max
