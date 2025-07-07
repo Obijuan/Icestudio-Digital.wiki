@@ -11,3 +11,6 @@
 🚧 TODO 🚧
 
 * Señal Max
+* Idea de contar
+* Idea de contar "tiempo"
+
