@@ -54,9 +54,10 @@ Este contador tan básico en realidad **está contando ciclos**. La tabla la pod
 
 A partir del ciclo 2 la cuenta alcanza su valor máximo y por tanto el contador **satura**
 
+Si nos fijamos en la salida del biestable **B0**, vemos que se pone a `1` **cuando alcanza el valor máximo**. Mirando la información de este biestable sabemos que el número de ciclos será >=2. En el **flanco de subida** de esta señal sabremos que estas exactamente en el **ciclo 2**
+
+Por eso, esta señal la denominamos **MAX**. Hemos alcanzado el valor máximo. Estamos en saturación
+
 🚧 TODO 🚧
 
-* Señal Max
-* Idea de contar
-* Idea de contar "tiempo"
 
