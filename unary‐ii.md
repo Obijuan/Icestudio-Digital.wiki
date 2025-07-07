@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo 2](#contando-hasta-el-ciclo-2)  
+* [Contando tiempo](#contando-tiempo)  
 
 # Ficha: Contador unario de ciclos, de 2 marcas
 
@@ -83,7 +84,7 @@ Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo es
 
 ¿Y qué utilidad tiene contar el tiempo? Los circuitos que estamos haciendo hasta ahora son tan simples que apenas tiene utilidad. No obstante, ya somos capaces de generar **señales de arranque** de otros circuitos. Podemos tener circuitos que estén inactivos hasta que los arranquemos en los ciclos que nosotros queramos: uno en el ciclo 0, otro en el 1 y otro en el 2. Basta con usar la señal generada por este contador unario (función step)
 
-
+(Dibujo señales)  
 
 🚧 TODO 🚧
 
