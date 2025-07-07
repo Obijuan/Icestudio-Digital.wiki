@@ -1,4 +1,5 @@
 🚧 TODO 🚧
+- [ ] unary-ii-bmax: Máximo NO alcanzado
 - [ ] Unary-iii: contador unario de 3 marcas
 - [ ] unary-mod2: Contador unario modulo 2
 - [ ] unary-mod3: Contador unario modulo 3
