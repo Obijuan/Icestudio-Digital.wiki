@@ -71,6 +71,18 @@ En esta **animación** veríamos esta cuenta:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cuenta-2.gif)  
 
+Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo estamos:
+
+* **Estado 00**: 100% de seguridad que estamos en el ciclo 0
+* **Estado 10**: 100% de seguridad que estamos en el ciclo 1
+* **Estado 11**: 
+  - Si flanco de subida en biestable B0, 100% que estamos en el ciclo 2
+  _ Resto de casos, 100% seguro que estamos en un ciclo mayor a 2. Es decir, que podemos garantizar que al menos han pasado 2 ciclos desde el arranque del circuito
+
+# Contando tiempo
+
+¿Y qué utilidad tiene contar el tiempo? Los circuitos que estamos haciendo hasta ahora son tan simples que apenas tiene utilidad. No obstante, ya somos capaces de generar **señales de arranque** de otros circuitos. Podemos tener circuitos que estén inactivos hasta que los arranquemos en los ciclos que nosotros queramos: uno en el ciclo 0, otro en el 1 y otro en el 2. Basta con usar la señal generada por este contador unario (función step)
+
 
 
 🚧 TODO 🚧
