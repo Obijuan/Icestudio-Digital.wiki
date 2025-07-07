@@ -67,6 +67,8 @@ Para que el paralelismo con los juegos de mesa sea más claro, el valor del bies
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift/tablero-2.svg)  
 
+Puedes aprender más sobre esta idea en la sección [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales) del Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
 # Evolución del estado
 
 Con esta nueva notación del tablero de juego, la **evolución del estado** se representa mediante el **movimiento de las fichas** en este tablero, teniendo en cuenta que este movimiento sólo se produce al pasar de un ciclo a otro
@@ -150,6 +152,7 @@ Esto se debe a que es el primer circuito en el que hay **MOVIMIENTO DE BITS**. E
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
 
 # Autor
 
