@@ -14,7 +14,7 @@
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
-* [Importancia del circuito shift](#importancia-del-circuito-shift)  
+* [Importancia del circuito](#importancia-del-circuito)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
@@ -143,7 +143,7 @@ Este es el resultado:
 * **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
 * 
 
-# Importancia del circuito Shift
+# Importancia del circuito
 
 El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
 
