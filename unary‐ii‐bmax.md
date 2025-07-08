@@ -78,7 +78,7 @@ Esta es la primera implementación
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
-* [Colección iceGates]([iceGates](https://github.com/FPGAwars/iceGates/wiki)): Colección de Icestudio con puertas lógicas
+* [Colección iceGates](https://github.com/FPGAwars/iceGates/wiki)): Colección de Icestudio con puertas lógicas)
 * [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
 # Autor
