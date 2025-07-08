@@ -48,7 +48,11 @@ Comprobamos que:
 * Las señales MAX y bmax son complementarias (una es la negada de la otra)
 * La señal bmax es un pulso inicial de 2 ciclos de duración
 
+# Circuito Pulse0-2
 
+El circuito **Pulse0-2** es el encargado de generar un pulso inicial de 2 ciclos de duración, que también denominamos función o señal Pulse0-2
+
+Esta es la primera implementación
 
 🚧 TODO 🚧
 
