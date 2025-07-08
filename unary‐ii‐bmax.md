@@ -10,6 +10,12 @@
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Circuito Pulse0-2](#circuito-pulse0-2)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito](#importancia-del-circuito)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 # Ficha: Señal bmax. Máximo NO alcanzado
@@ -55,7 +61,32 @@ El circuito **Pulse0-2** es el encargado de generar un pulso inicial de 2 ciclos
 
 Esta es la primera implementación
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/PULSE0-2.svg)  
 
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Señal bmax**: Señal usada en los contadores unarios para indicar que no se ha alcanzado todavía el máximo. Es la negada de MAX
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Colección iceGates]([iceGates](https://github.com/FPGAwars/iceGates/wiki)): Colección de Icestudio con puertas lógicas
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
