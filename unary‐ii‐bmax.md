@@ -24,6 +24,7 @@ El circuito es un **contador unario de 2 marcas** similar a [unary-ii](https://g
 
 La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen
 
+* La señal bmax
 
 🚧 TODO 🚧
 
