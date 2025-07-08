@@ -17,6 +17,14 @@
 
 # Descripción
 
+El circuito es un **contador unario de 2 marcas** similar a [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii), pero añadiendo una señal nueva: **bmax**. El significado del nombre es: **below max**. Esta señal es la **inversa** de **MAX**. Su comportamiento se describe así:
+
+* **bmax=1**: El contador unario NO ha alcanzado el valor máximo, está por debajo
+* **bmax=0**: El contador NO está por debajo del máximo, está en el máximo
+
+La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen
+
+
 🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
