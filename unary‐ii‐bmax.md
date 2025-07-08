@@ -43,6 +43,13 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
 
+Comprobamos que:
+
+* Las señales MAX y bmax son complementarias (una es la negada de la otra)
+* La señal bmax es un pulso inicial de 2 ciclos de duración
+
+
+
 🚧 TODO 🚧
 
 
