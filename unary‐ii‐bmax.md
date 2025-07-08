@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Circuito Pulse0-2](#circuito-pulse0-2)  
 
 
 # Ficha: Señal bmax. Máximo NO alcanzado
