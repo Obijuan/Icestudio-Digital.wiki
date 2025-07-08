@@ -7,7 +7,9 @@
 * [Ficha: Señal bmax. Máximo NO alcanzado](#ficha-se%C3%B1al-bmax-m%C3%A1ximo-no-alcanzado)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [La señal bmax](#la-se%C3%B1al-bmax)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+
 
 # Ficha: Señal bmax. Máximo NO alcanzado
 
@@ -25,13 +27,23 @@ El circuito es un **contador unario de 2 marcas** similar a [unary-ii](https://g
 
 La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen
 
-# La señal bmax
+# Cronograma
 
-En esta gráfica se muestra la señal bmax. Como se trata de un contador unario de 2 marcas, la cuenta se realiza en los ciclos 0, 1 y 2. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
+En esta gráfica se muestra la **señal bmax**, junto a **MAX**. Como se trata de un contador unario de 2 marcas, la cuenta se realiza en los ciclos **0**, **1** y **2**. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/cronograma.svg)  
+
+Observamos también que la señal **bmax** es en realidad un **Pulso** que comienza en el ciclo 0 (pulso inicial) y que tiene una anchura de 2 ciclos. Por ello a esta función la denominamos **pulse0-2**: Un pulso inicial de anchura 2
+
+# Medición con el analizador lógico
+
+Realizamos la **medición** de las señales **MAX** y **bmax**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**. También añadimos la señal **clk** para observar los **ciclos**, y comprobar que la anchura de **bmax** es efectivamente de 2 ciclos
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
 
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
+
 
