@@ -7,6 +7,7 @@
 * [Ficha: Señal bmax. Máximo NO alcanzado](#ficha-se%C3%B1al-bmax-m%C3%A1ximo-no-alcanzado)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [La señal bmax](#la-se%C3%B1al-bmax)  
 
 # Ficha: Señal bmax. Máximo NO alcanzado
 
@@ -25,6 +26,10 @@ El circuito es un **contador unario de 2 marcas** similar a [unary-ii](https://g
 La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen
 
 # La señal bmax
+
+En esta gráfica se muestra la señal bmax. Como se trata de un contador unario de 2 marcas, la cuenta se realiza en los ciclos 0, 1 y 2. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
+
+(Dibujo)  
 
 🚧 TODO 🚧
 
