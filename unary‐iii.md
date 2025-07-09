@@ -24,39 +24,32 @@ Este circuito es un **contador unario** de **3 marcas**, y se incrementa en cada
 
 Puedes encontrar más información sobre el **sistema unario** en el [cuaderno ténico CT18: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
-El circuito tiene **3 biestables**, cada uno almacena una marca. 
+El circuito tiene **3 biestables**, cada uno almacena una marca. En esta tabla se muestra la **evolución del estado**:
 
-🚧 TODO 🚧
+| Biestable B1 | Biestable B2 | Biestable B3 | Descripción |
+|--------------|--------------|--------------|-------------|
+|    0         |  0           | 0            | Estado inicial. Cuenta a 0 |
+|    1         |  0           | 0            | Una marca. Cuenta a 1  |
+|    1         |  1           | 0            | Dos marcas. Cuenta a 2 |
+|    1         |  1           | 1            | Tres marcas. Cuenta a 3. Estado final |
+| ...          | ...          | ...          | Estado final |
 
+El contador llega hasta `111` (🟢️🟢️🟢️, tres marcas), y se queda en este estado
 
-Los dos biestables son las casillas donde puede o no haber marca. La representación anterior la podemos poner así en forma de tabla, a partir de los valores de los biestables
-
-| Biestable B1 | Biestable B2 | Descripción |
-|--------------|--------------|-------------|
-|    0         |  0           | Estado inicial. Cuanta a 0 |
-|    1         |  0           | Una marca. Cuenta a 1 |
-|    1         |  1           | Dos marcas. Cuenta a 2. Estado final |
-|    1         |  1           | Dos marcas. Cuenta a 2. Estado final |
-| ...          | ...          | Estado final |
-
-Vemos que este contador llega hasta `11` (🟢️🟢️, dos marcas), y se queda en este estado
-
-¿Pero qué es lo que cuenta este contador?
-
-Este contador tan básico en realidad **está contando ciclos**. La tabla la podemos redefinir así:
+Lo que cuenta **son ciclos**. En esta tabla se resume la cuenta unaria de los ciclos:
 
 | Ciclo | Cuenta unaria | Cuenta decimal | Descripción |
 |-------|---------------|----------------|-------------|
 |  0    |               |   0            | Estado inicial. Ciclo actual: 0 |
 |  1    |   🟢️          |   1            | Ciclo actual: 1   |
-|  2    |   🟢️🟢️        |   2            | Estado final. Ciclo actual: 2 (ó mayor) |
-|  3    |   🟢️🟢️        |   2            | Estado final... |
+|  2    |   🟢️🟢️        |   2            | Estado final. Ciclo actual: 2  |
+|  3    |   🟢️🟢️🟢️      |   3            | Estado final. Ciclo actual: 3 (ó mayor) |
 
-A partir del ciclo 2 la cuenta alcanza su valor máximo y por tanto el contador **satura**
+A partir del ciclo 3 la cuenta alcanza su valor **máximo** y por tanto el contador **satura**
 
-Si nos fijamos en la salida del biestable **B0**, vemos que se pone a `1` **cuando alcanza el valor máximo**. Mirando la información de este biestable sabemos que el número de ciclos será >=2. En el **flanco de subida** de esta señal sabremos que estas exactamente en el **ciclo 2**
+La salida del Biestable **B0** es la **señal MAX**, que ya conocemos. Indica que el contador ha llegado a su valor máximo. Si la negamos, obtenemos la señal **bmax**, que está a `1` mientras el contador NO ha alcanzado el máximo
 
-Por eso, esta señal la denominamos **MAX**. Hemos alcanzado el valor máximo. Estamos en saturación
+🚧 TODO 🚧
 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/measure-1.png)  
