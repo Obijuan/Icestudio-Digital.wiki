@@ -5,6 +5,9 @@
 # Contenido
 
 * [Ficha: Contador unario de ciclos, de 3 marcas](#ficha-contador-unario-de-ciclos-de-3-marcas)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+* [Contando hasta el ciclo 3](#contando-hasta-el-ciclo-3)  
 
 # Ficha: Contador unario de ciclos, de 3 marcas
 
@@ -48,6 +51,9 @@ Lo que cuenta **son ciclos**. En esta tabla se resume la cuenta unaria de los ci
 A partir del ciclo 3 la cuenta alcanza su valor **máximo** y por tanto el contador **satura**
 
 La salida del Biestable **B0** es la **señal MAX**, que ya conocemos. Indica que el contador ha llegado a su valor máximo. Si la negamos, obtenemos la señal **bmax**, que está a `1` mientras el contador NO ha alcanzado el máximo
+
+# Contando hasta el ciclo 3
+
 
 🚧 TODO 🚧
 
