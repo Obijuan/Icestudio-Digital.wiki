@@ -109,16 +109,16 @@ El circuito **UCONT3** es un circuito que **cuenta en unario** en 3 LEDs. Como f
 
 # Medición con el analizador lógico
 
-🚧 (DEBUG)
-🚧 TODO 🚧
-
-Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+Realizamos la **medición** de las señales de los **tres biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/measure-1.png)  
 # Recursos
+
+🚧 (DEBUG)
+🚧 TODO 🚧
+
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -166,4 +166,3 @@ El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidad
 
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/measure-1.png)  
