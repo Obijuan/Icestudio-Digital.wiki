@@ -54,18 +54,22 @@ La salida del Biestable **B0** es la **señal MAX**, que ya conocemos. Indica qu
 
 # Contando hasta el ciclo 3
 
+Como tenemos **3 biestables**, sólo podemos representar **3 marcas** y por tanto sólo podemos **contar hasta 3**. En esta figura se representa la evolución del estado a medida que transcurren los ciclos. En vez de los valores `1` y `0` se utiliza la marca 🟢️ y su ausencia
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/cuenta-1.svg)  
 
-Como sólo tenemos **2 biestables**, sólo podemos representar **2 marcas** y por tanto sólo podemos **contar hasta 2**. En esta figura se representa la evolución del estado a medida que transcurren los ciclos. En vez de los valores `1` y `0` se utiliza la marca 🟢️ y su ausencia
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cuenta-1.svg)  
-
-La salida de estos biestables está conectada a los **LEDs 7** y **6** respectivamente. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo en estos **LEDs** aparece la **cuenta en unario**, que nos indica **el ciclo en el que estamos**, hasta que se alcanza el **valor máximo** (2), donde saturamos y ya no sabemos exactamente en qué ciclo estamos
+La salida de estos biestables está conectada a los **LEDs 7**, **6** y **5** respectivamente. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo en estos **LEDs** aparece la **cuenta en unario**, que nos indica **el ciclo en el que estamos**, hasta que se alcanza el **valor máximo** (3), donde saturamos y ya no sabemos exactamente en qué ciclo estamos
 
 En esta **animación** veríamos esta cuenta:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cuenta-2.gif)  
+
+
+🚧 (DEBUG)
+🚧 TODO 🚧
+
+
+
 
 Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo estamos:
 
