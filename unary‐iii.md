@@ -105,7 +105,7 @@ La señal que sale por **B0** es un escalón en el ciclo 3. Un escalón en el ci
 
 El circuito **UCONT3** es un circuito que **cuenta en unario** en 3 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **3 LEDs encendidos**, correspondientes a las **3 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor o igual a 3**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCONT3.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCON3.svg)  
 
 # Medición con el analizador lógico
 
