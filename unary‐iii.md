@@ -93,9 +93,6 @@ En el siguiente ciclo se pasa al estado `100` (ciclo 1 en unario), luego al esta
 
 # Cronograma
 
-🚧 (DEBUG)
-🚧 TODO 🚧
-
 La salida del circuito **unary-iii** la podemos tomar de cualquiera de los biestables **B2**,**B1** ó **B0**. La señal correspondiente a **B2** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/cronograma.svg)  
@@ -108,9 +105,12 @@ La señal que sale por **B0** es un escalón en el ciclo 3. Un escalón en el ci
 
 El circuito **UCONT3** es un circuito que **cuenta en unario** en 3 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **3 LEDs encendidos**, correspondientes a las **3 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor o igual a 3**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/UCONT2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCONT3.svg)  
 
 # Medición con el analizador lógico
+
+🚧 (DEBUG)
+🚧 TODO 🚧
 
 Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
