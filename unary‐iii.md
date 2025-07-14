@@ -14,7 +14,6 @@
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
-* [Importancia del circuito](#importancia-del-circuito)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
 * [Licencia](#licencia)  
