@@ -4,6 +4,12 @@
 
 # Contenido
 
-(DEBUG)
-🚧 TODO 🚧
+(DEBUG)  
+🚧 TODO 🚧  
+
+* Esquema de circuito
+* Cómo construir un contador genérico de N
+* Cuanta tiempo! Hasta donde queramos
+* Problema de los recursos!
+* Cuántos biestables necesitamos para contar 1 segundo?
 
