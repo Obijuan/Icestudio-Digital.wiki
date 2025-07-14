@@ -124,20 +124,7 @@ Este es el resultado:
 
 # Conceptos nuevos
 
-🚧 (DEBUG)
-🚧 TODO 🚧
-
-* **Contador**. Este es el primer circuito que realiza una cuenta, aunque de manera rudimentaria
-* **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
-* **Contador de tiempo**. Este es el primer circuito que cuenta tiempo. Es decir, que tiene noción de en qué ciclo estamos, y así poder reaccionar a eso
-* **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
-
-# Importancia del circuito
-
-El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
-
-* Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
-* Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario de 2 marcas
 
 # Enlaces
 
@@ -153,16 +140,4 @@ El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidad
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
-🚧 (DEBUG)
-🚧 TODO 🚧
-
-
-
-
-
-
-
-🚧 TODO 🚧
 
