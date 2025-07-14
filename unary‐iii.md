@@ -8,6 +8,15 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo 3](#contando-hasta-el-ciclo-3)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito](#importancia-del-circuito)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Contador unario de ciclos, de 3 marcas
 
@@ -72,6 +81,76 @@ Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo es
 * **Estado 111**: 
   - Si flanco de subida en biestable B0, 100% que estamos en el ciclo 3
   - Resto de casos, 100% seguro que estamos en un ciclo mayor a 3. Es decir, que podemos garantizar que al menos han pasado 3 ciclos desde el arranque del circuito
+
+# Diagrama de estados
+
+Este es el **diagrama de estado** del circuito **unary-ii**. El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/diagrama-estado.svg)  
+
+En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). A partir del ciclo 2, el estado siempre es `11`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+
+# Cronograma
+
+La salida del circuito **unary-ii** la podemos tomar de cualquiera de los biestables **B1** ó **B0**. La señal correspondiente a **B1** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cronograma.svg)  
+
+La señal nueva es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
+
+Pero esta señal, además, tiene otro significado muy importante cuando estamos utilizando este circuito como **contador de ciclos**: La señal **MAX**
+
+Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
+
+# Circuito UCONT3
+
+El circuito **UCONT2** es un circuito que **cuenta en unario** en 2 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **2 LEDs encendidos**, correspondientes a las **2 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor a 2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/UCONT2.svg)  
+
+# Medición con el analizador lógico
+
+Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* **Contador**. Este es el primer circuito que realiza una cuenta, aunque de manera rudimentaria
+* **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
+* **Contador de tiempo**. Este es el primer circuito que cuenta tiempo. Es decir, que tiene noción de en qué ciclo estamos, y así poder reaccionar a eso
+* **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
+
+# Importancia del circuito
+
+El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
+
+* Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
+* Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
 🚧 (DEBUG)
