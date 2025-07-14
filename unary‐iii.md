@@ -85,16 +85,16 @@ Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo es
 
 # Diagrama de estados
 
-🚧 (DEBUG)
-🚧 TODO 🚧
-
 Este es el **diagrama de estado** del circuito **unary-iii**. El estado inicial es `000`, que representa la cuenta 0 (ciclo 0)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/diagrama-estado.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/diagrama-estados.svg)  
 
 En el siguiente ciclo se pasa al estado `100` (ciclo 1 en unario), luego al estado `110` y por último al estado final `111` (ciclo 3 en unario). A partir del ciclo 3, el estado siempre es `111`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
 
 # Cronograma
+
+🚧 (DEBUG)
+🚧 TODO 🚧
 
 La salida del circuito **unary-ii** la podemos tomar de cualquiera de los biestables **B1** ó **B0**. La señal correspondiente a **B1** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
 
