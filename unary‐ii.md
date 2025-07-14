@@ -11,6 +11,7 @@
 * [Contando tiempo](#contando-tiempo)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Circuito UCONT2](#circuito-ucont2)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
