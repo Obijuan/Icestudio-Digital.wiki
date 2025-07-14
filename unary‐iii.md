@@ -116,16 +116,16 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/measure-1.png)  
 # Recursos
 
-🚧 (DEBUG)
-🚧 TODO 🚧
-
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  3       |  7680  | Celdas lógicas |
-|  IO      |  3       |  256   | Bloques de E/S |
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
+
+🚧 (DEBUG)
+🚧 TODO 🚧
 
 * **Contador**. Este es el primer circuito que realiza una cuenta, aunque de manera rudimentaria
 * **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
