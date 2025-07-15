@@ -44,7 +44,8 @@
 038. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)  
 039. [unary-ii-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax)
 040. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)     
-041. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n) 🚧  
+041. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)  
+042. [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait)🚧   
 
 🚧 TODO 🚧  
 
