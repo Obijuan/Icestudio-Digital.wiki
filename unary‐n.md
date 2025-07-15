@@ -77,11 +77,12 @@ $$ D = N.T = \frac{N}{F_{sys}}$$
 
 Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
 
-(DEBUG)  
-🚧 TODO 🚧 
+Esta fórmula es muy **importante** porque nos permite determinar **cuántos biestables** necesitamos para esperar un tiempo **D**, o a la inversa, conocer cuánto tiempo tarda un contador de **N biestables**
 
 # Caso de estudio: Contador unario de 12 Biestables
 
+(DEBUG)  
+🚧 TODO 🚧 
 
 
 (DEBUG)  
