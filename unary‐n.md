@@ -65,7 +65,7 @@ Cuando tomamos la salida del último biestable (el del extremo derecho) del circ
 (DEBUG)  
 🚧 TODO 🚧 
 
-El circuito **UCONT3** es un circuito que **cuenta en unario** en 3 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **3 LEDs encendidos**, correspondientes a las **3 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor o igual a 3**
+El circuito **STEP-N** es un circuito que **cuenta en unario** ciclos y que enciende el LED a su salida cuánto se ha alcanzado el **ciclo N**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCON3.svg)  
 
