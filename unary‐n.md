@@ -7,6 +7,7 @@
 * [Ficha: Contador unario de ciclos, de N marcas](#ficha-contador-unario-de-ciclos-de-n-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
 
 # Ficha: Contador unario de ciclos de N marcas
 
