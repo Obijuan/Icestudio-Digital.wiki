@@ -71,6 +71,12 @@ El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en 
 
 # Midiendo el tiempo
 
+Este circuito genera una **señal de arranque** que tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración es de:
+
+$$ D = N.T = frac{N}{F_sys}$$
+
+Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_sys$
+
 (DEBUG)  
 🚧 TODO 🚧 
 
