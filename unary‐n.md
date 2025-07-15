@@ -86,7 +86,7 @@ Vamos a estudiar el caso particular de **un contador unario** de **12 biestables
 
 Sustituyendo en la fórmula tenemos que:
 
-$$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^-6 = 1µs$$
+$$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
 (DEBUG)  
 🚧 TODO 🚧 
