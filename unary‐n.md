@@ -71,7 +71,7 @@ El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en 
 
 # Midiendo el tiempo
 
-Este circuito genera una **señal de arranque** que tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración es de:
+Este circuito genera una **señal de arranque** que tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
 
 $$ D = N.T = \frac{N}{F_{sys}}$$
 
