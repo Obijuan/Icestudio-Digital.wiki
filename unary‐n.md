@@ -105,8 +105,34 @@ Para comprobar su funcionamiento realizamos las **mediciones** con el **analizad
 
 Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs**
 
+# Recursos
+
 (DEBUG)  
 🚧 TODO 🚧 
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario de 2 marcas
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
 (DEBUG)  
