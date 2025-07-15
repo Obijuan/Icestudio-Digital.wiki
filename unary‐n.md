@@ -117,6 +117,12 @@ En cada celda lógica hay un biestable D. Por tanto para implementar un contador
 
 # Limitaciones en la cuenta y el tiempo medido
 
+¿Cuál es la cuenta máxima ($N_{max}$) a la que podemos llegar? Dado que es un contador unario de $N_{max}$ marcas, necesitamos $N_{max}$ biestables (+1 adicional). Sabiendo que en total tenemos **7680 celdas lógicas** en la placa **Alhambra-II**, llegamos a la conclusión de que **como mucho** podríamos contar hasta **7680** ciclos (sería uno menos, pero lo redondeamos)
+
+Si esto lo pasamos a tiempo (calculando $$D_{max}$$), tenemos que **el tiempo máximo** que se puede medir es:
+
+$$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640 10^{-6}$$
+
 (DEBUG)  
 🚧 TODO 🚧  
 
