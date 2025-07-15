@@ -34,7 +34,6 @@ Como tenemos **N biestables**, sólo podemos representar **N marcas** y por tant
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg)  
 
 
-
 La salida del último biestable se conecta al **LED0**. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo la marca se va desplazando hacia la derecha, por las casillas (Biestables D) hasta que llega al último y se enciende el LED. Esta es la señal que nos indica que se ha alcanzado el valor máximo. A partir de ahí sabemos que han transcurrido al menos N ciclos
 
 En esta **animación** veríamos esta cuenta:
@@ -56,22 +55,16 @@ A partir del ciclo N, el estado siempre es `111...1`, y no se producen más camb
 
 # Cronograma
 
-(DEBUG)  
-🚧 TODO 🚧 
+Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **unary-n**, lo que se obtiene es la función **step-N**: Un escalón en el **ciclo N**. Esta es la señal que se utiliza como **arranque** o inicialización de otros circuitos
 
-La salida del circuito **unary-iii** la podemos tomar de cualquiera de los biestables **B2**,**B1** ó **B0**. La señal correspondiente a **B2** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/cronograma.svg)  
-
-La señal que sale por **B1**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
-
-La señal que sale por **B0** es un escalón en el ciclo 3. Un escalón en el ciclo 2 al que se le aplica un retraso de 1 ciclo. Esta señal, además, es la señal **MAX** que nos indica cuándo se ha alcanzado el valor máximo de la cuenta
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cronograma.svg)  
 
 
 
 # Caso de estudio: Contador unario de 12 Biestables
 
-
+(DEBUG)  
+🚧 TODO 🚧 
 
 (DEBUG)  
 🚧 TODO 🚧  
