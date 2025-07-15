@@ -1,5 +1,5 @@
 # Circuito 034-0sysdff1
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff0) | Navegar por los circuitos | [Next](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff0) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not) |
 |----|----|---| 
 
 # Contenido
