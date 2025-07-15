@@ -37,19 +37,14 @@ La salida del último biestable se conecta al **LED0**. Si pudiésemos ver el fu
 
 En esta **animación** veríamos esta cuenta:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cuenta-2.gif)  
+
+Observamos cómo se produce la cuenta unaria. En cada ciclo aparece una marca nueva, hasta que en el ciclo N se genera la marca N, y se enciende el LED. En los ciclos sucesivos el LED permanece encendido
+
+Mirando el LED0 sabemos cuánto se ha alcanzado el final de la cuenta, y por tanto sabemos cuánto tiempo ha pasado desde el inicio del circuito. ¡Lo que tenemos es un cronómetro unario!
+
 (DEBUG)  
 🚧 TODO 🚧  
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/cuenta-2.gif)  
-
-Aunque es una forma muy rudimentaria, mirando el estado sabemos en qué ciclo estamos:
-
-* **Estado 00**: Estamos en el ciclo 0
-* **Estado 10**: Estamos en el ciclo 1
-* **Estado 11**: Estamos en el ciclo 2
-* **Estado 111**: 
-  - Si flanco de subida en biestable B0, 100% que estamos en el ciclo 3
-  - Resto de casos, 100% seguro que estamos en un ciclo mayor a 3. Es decir, que podemos garantizar que al menos han pasado 3 ciclos desde el arranque del circuito
 
 # Caso de estudio: Contador unario de 12 Biestables
 
