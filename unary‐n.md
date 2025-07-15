@@ -154,6 +154,8 @@ Y de manera **más concreta**, nos podemos hacer las siguientes preguntas (son a
 
 Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo que sabemos ahora, tendríamos que utilizar **12 millones de Biestables D** para construir un contador unario que active una señal al cabo de 1 segundo
 
+Estos problemas aparecen porque **la cuenta unaria es muy limitada**. Es muy sencilla y fácil de implementar, pero tiene esta **limitación** de que **NO ESCALA**. Se necesitan muchísimos biestables para realizar cuentas grandes. Aunque el sistema unario lo seguiremos usando, por su simplicidad, necesitamos nuevas ideas para superar estas limitaciones
+
 # Conceptos nuevos
 
 Al **generalizar** el contador unario de 2 y 3 marcas, nos encontramos con que ***aparecen problemas nuevos**, que de momento no podemos resolver con lo que tenemos:
