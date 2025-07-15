@@ -103,7 +103,7 @@ Para comprobar su funcionamiento realizamos las **mediciones** con el **analizad
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/measure-1.png)  
 
-Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs**
+Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs** (En la captura del analizador la señal se llama s_1us)  
 
 # Recursos
 
