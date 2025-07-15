@@ -75,7 +75,7 @@ Este circuito genera una **señal de arranque** que tarda un tiempo **D** en act
 
 $$ D = N.T = \frac{N}{F_sys}$$
 
-Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_sys$
+Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
 
 (DEBUG)  
 🚧 TODO 🚧 
