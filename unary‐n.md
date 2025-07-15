@@ -121,7 +121,7 @@ En cada celda lógica hay un biestable D. Por tanto para implementar un contador
 
 Si esto lo pasamos a tiempo (calculando $$D_{max}$$), tenemos que **el tiempo máximo** que se puede medir es:
 
-$$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640 10^{-6}$$
+$$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640x10^{-6} = 640µs$$
 
 (DEBUG)  
 🚧 TODO 🚧  
