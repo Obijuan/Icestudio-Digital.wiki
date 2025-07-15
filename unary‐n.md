@@ -90,9 +90,15 @@ $$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
 Este circuito activa la señal (o enciende el LED) transcurridos exactamente **1µs** (un micro-segundo)
 
-Este es el primer circuito con el que podemos medir este tiempo de 1µs
+Este es el primer circuito con el que podemos medir este tiempo de 1µs. Esta es la pinta que tiene en **Icestudio**:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
 
+Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/measure-1.png)  
+
+Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs**
 
 (DEBUG)  
 🚧 TODO 🚧 
