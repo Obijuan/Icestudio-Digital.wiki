@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
+* [Contando hasta el ciclo N](#contando-hasta-el-ciclo-n)  
 
 # Ficha: Contador unario de ciclos de N marcas
 
@@ -21,6 +22,8 @@
 Este circuito es en realidad un **esquema de circuito**, que generaliza la idea de un contador unario de N marcas. Si queremos **contar hasta N**, necesitamos **conectar en serie N biestables D del sistema**. Ya sabemos construir contadores genéricos de N marcas, que cuentan hasta el ciclo N
 
 De esta manera, con este esquema podemos construir **cualquier** contador unario. Esto es muy útil porque significa que ya podemos medir, en principio, **cualquier intervalo de tiempo** a partir del **ciclo 0**
+
+# Contando hasta el ciclo N
 
 # Caso de estudio: Contador unario de 12 Biestables
 
