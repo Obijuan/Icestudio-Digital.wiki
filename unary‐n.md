@@ -11,6 +11,7 @@
 * [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Circuito STEPN](#circuito-stepn)  
 
 
 # Ficha: Contador unario de ciclos de N marcas
@@ -59,12 +60,20 @@ Cuando tomamos la salida del último biestable (el del extremo derecho) del circ
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cronograma.svg)  
 
+# Circuito STEP-N
+
+(DEBUG)  
+🚧 TODO 🚧 
+
+El circuito **UCONT3** es un circuito que **cuenta en unario** en 3 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **3 LEDs encendidos**, correspondientes a las **3 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor o igual a 3**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCON3.svg)  
+
 
 
 # Caso de estudio: Contador unario de 12 Biestables
 
-(DEBUG)  
-🚧 TODO 🚧 
+
 
 (DEBUG)  
 🚧 TODO 🚧  
