@@ -13,3 +13,5 @@
 * Más lento que el reloj del sistema!. 
 * Primer circuito que es más lento que el reloj del sistema... 
 * Biestables + puertas enable --> Circuitos lentos!
+* Concepto de reset
+
