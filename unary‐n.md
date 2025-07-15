@@ -88,6 +88,12 @@ Sustituyendo en la fórmula tenemos que:
 
 $$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
+Este circuito activa la señal (o enciende el LED) transcurridos exactamente **1µs** (un micro-segundo)
+
+Este es el primer circuito con el que podemos medir este tiempo de 1µs
+
+
+
 (DEBUG)  
 🚧 TODO 🚧 
 
