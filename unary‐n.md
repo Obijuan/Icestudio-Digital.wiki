@@ -144,12 +144,12 @@ Son problemas generales, pero de momento como lo único que sabemos es **contar 
 
 Añadimos, además, otros problemas importantes:
 
-* **Problema del almacenamiento durante más de un ciclo**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?. Su comportamiento es capturar el dato de la entrada en cada ciclo del sistema...
-* **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sean eventos?
+* **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?. Su comportamiento es capturar el dato de la entrada en cada ciclo del sistema...
+* **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
 
 Y de manera **más concreta**, nos podemos hacer las siguientes preguntas (son aplicación de lo anterior):
 
-* **Problema del sengudo**: ¿Cómo podemos medir un intervalo de tiempo de 1 segundo?
+* **Problema del segundo**: ¿Cómo podemos medir un intervalo de tiempo de 1 segundo?
 * **Problema de la señal de 1Hz**: ¿Cómo podemos generar una señal de frecuencia 1Hz? (Periodo total de 1 segundos. Medio seugundo a nivel alto y medio a nivel bajo, que se repita indefinidamente)
 
 Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo que sabemos ahora, tendríamos que utilizar **12 millones de Biestables D** para construir un contador unario que active una señal al cabo de 1 segundo
@@ -159,7 +159,14 @@ Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo
 (DEBUG)  
 🚧 TODO 🚧  
 
-No hay conceptos nuevos en este circuito. Es una extensión del contador unario de 2 marcas
+No hay conceptos nuevos en este circuito. Es una generalización del contador unario de 2 marcas
+
+Lo que sí hay son **Problemas** nuevos, que recopilamos aquí:
+
+* **Problema de la cuenta única**:  ¿Cómo hacer para que una cuenta se pueda repetir más de una vez?
+* **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
+* **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?
+* **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
 
 # Enlaces
 
@@ -174,11 +181,4 @@ No hay conceptos nuevos en este circuito. Es una extensión del contador unario 
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-(DEBUG)  
-🚧 TODO 🚧  
-
-* Cuántos biestables necesitamos para contar 1 segundo?
 
