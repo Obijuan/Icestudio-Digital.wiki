@@ -156,12 +156,7 @@ Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo
 
 # Conceptos nuevos
 
-(DEBUG)  
-🚧 TODO 🚧  
-
-No hay conceptos nuevos en este circuito. Es una generalización del contador unario de 2 marcas
-
-Lo que sí hay son **Problemas** nuevos, que recopilamos aquí:
+Al **generalizar** el contador unario de 2 y 3 marcas, nos encontramos con que ***aparecen problemas nuevos**, que de momento no podemos resolver con lo que tenemos:
 
 * **Problema de la cuenta única**:  ¿Cómo hacer para que una cuenta se pueda repetir más de una vez?
 * **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
