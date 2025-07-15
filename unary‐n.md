@@ -12,6 +12,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Circuito STEPN](#circuito-step-n)  
+* [Midiendo el tiempo](#midiendo-el-tiempo)  
 
 
 # Ficha: Contador unario de ciclos de N marcas
