@@ -4,5 +4,12 @@
 
 # Contenido
 
+(DEBUG)  
 🚧 TODO 🚧
 
+* Contador unario de dos marcas con espera en I. 
+* Concepto de Ruta de datos y control. 
+* Wait!. 
+* Más lento que el reloj del sistema!. 
+* Primer circuito que es más lento que el reloj del sistema... 
+* Biestables + puertas enable --> Circuitos lentos!
