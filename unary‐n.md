@@ -47,16 +47,17 @@ Mirando el LED0 sabemos cuánto se ha alcanzado el final de la cuenta, y por tan
 
 # Diagrama de estados
 
-Este es el **diagrama de estado** del circuito **unary-n**. El estado inicial es `000...0` (Hay N `0`s, que representa la cuenta 0 (ciclo 0)
+Este es el **diagrama de estado** del circuito **unary-n**. El estado inicial es `000...0` (Hay N `0`s, que representa la cuenta 0 (ciclo 0)  
+Es una generalización de los diagramas que hemos visto en los circuitos [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) y [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/diagrama-estados.svg)  
+
+A partir del ciclo N, el estado siempre es `111...1`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+
+# Cronograma
 
 (DEBUG)  
 🚧 TODO 🚧 
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/diagrama-estados.svg)  
-
-En el siguiente ciclo se pasa al estado `100` (ciclo 1 en unario), luego al estado `110` y por último al estado final `111` (ciclo 3 en unario). A partir del ciclo 3, el estado siempre es `111`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
-
-# Cronograma
 
 La salida del circuito **unary-iii** la podemos tomar de cualquiera de los biestables **B2**,**B1** ó **B0**. La señal correspondiente a **B2** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
 
