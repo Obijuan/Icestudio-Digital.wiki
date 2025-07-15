@@ -17,10 +17,17 @@
 
 # Descripción
 
+Este circuito es en realidad un **esquema de circuito**, que generaliza la idea de un contador unario de N marcas. Si queremos **contar hasta N**, necesitamos **conectar en serie N biestables D del sistema**. Ya sabemos construir contadores genéricos de N marcas, que cuentan de N marcas
+
+De esta manera, con este esquema podemos construir **cualquier** contador unario. Esto es muy útil porque significa que ya podemos medir, en principio, **cualquier intervalo de tiempo** a partir del **ciclo 0**
+
+# Caso de estudio: Contador unario de 12 Biestables
+
+
+
 (DEBUG)  
 🚧 TODO 🚧  
 
-* Esquema de circuito
 * Cómo construir un contador genérico de N
 * Cuanta tiempo! Hasta donde queramos
 * Problema de los recursos!
