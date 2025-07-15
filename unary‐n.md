@@ -107,15 +107,22 @@ Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 
 
 # Recursos
 
-(DEBUG)  
-🚧 TODO 🚧 
+En cada celda lógica hay un biestable D. Por tanto para implementar un contador unario de N biestables necesitamos al menos **N celdas lógicas**. Debido a la inclusión de la constante `1`, necesitamos un bloque adicional, porque lo que, de manera general (y aproximada) el número celdas lógicas utilizadas por un contador unario de N marcas es de **N+1**
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  4       |  256   | Bloques de E/S |
 
+# Limitaciones en la cuenta y el tiempo medido
+
+(DEBUG)  
+🚧 TODO 🚧  
+
 # Conceptos nuevos
+
+(DEBUG)  
+🚧 TODO 🚧  
 
 No hay conceptos nuevos en este circuito. Es una extensión del contador unario de 2 marcas
 
