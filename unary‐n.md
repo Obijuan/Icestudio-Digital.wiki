@@ -16,6 +16,7 @@
 * [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
 * [Recursos](#recursos)  
 * [Limitaciones en la cuenta y el tiepo medido](#limitaciones-en-la-cuenta-y-el-tiempo-medido)  
+* [Problemas a resolver](#problemas-a-resolver)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
