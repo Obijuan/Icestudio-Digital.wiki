@@ -62,14 +62,16 @@ Cuando tomamos la salida del último biestable (el del extremo derecho) del circ
 
 # Circuito STEP-N
 
-(DEBUG)  
-🚧 TODO 🚧 
-
 El circuito **STEP-N** es un circuito que **cuenta en unario** ciclos y que enciende el LED a su salida cuánto se ha alcanzado el **ciclo N**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/UCON3.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/STEP-N.svg)  
 
+El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N ciclos**
 
+# Midiendo el tiempo
+
+(DEBUG)  
+🚧 TODO 🚧 
 
 # Caso de estudio: Contador unario de 12 Biestables
 
