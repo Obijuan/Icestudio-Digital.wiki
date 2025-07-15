@@ -128,8 +128,31 @@ $$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640x10^{-6} = 640µs$
 
 # Problemas a resolver
 
-(DEBUG)  
-🚧 TODO 🚧  
+Ya sabemos hacer circuitos para **contar**. Y más concretamente para contar **ciclos**. PERO nos encontramos con la limitación de que sólo podemos contar hasta **7680**, que en tiempo es igual a 640µs
+
+Además, esta cuenta se realiz **una única vez**, comenzando en el **Bit-Bang**. Pero una vez alcanzado el valor máximo, ya NO PODEMOS VOLVER A CONTAR
+
+Así que nos surgen los siguientes **PROBLEMAS**:
+
+* **Problema de la cuenta única**:  ¿Cómo hacer para que una cuenta se pueda repetir más de una vez?
+* **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
+
+Son problemas generales, pero de momento como lo único que sabemos es **contar tiempo**, estos problemas los aplicamos a la medida del tiempo, y los podemos reformular de la siguiente manera:
+
+* **Problema del tiempo relativo**: ¿Cómo podemos medir un intervalo de tiempo? (y no sólo absoluto, desde el Bit-Bang)
+* **Problema del tiempo máximo**: ¿Cómo podemos hacer para medir un tiempo mayor a 640µs?
+
+Añadimos, además, otros problemas importantes:
+
+* **Problema del almacenamiento durante más de un ciclo**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?. Su comportamiento es capturar el dato de la entrada en cada ciclo del sistema...
+* **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sean eventos?
+
+Y de manera **más concreta**, nos podemos hacer las siguientes preguntas (son aplicación de lo anterior):
+
+* **Problema del sengudo**: ¿Cómo podemos medir un intervalo de tiempo de 1 segundo?
+* **Problema de la señal de 1Hz**: ¿Cómo podemos generar una señal de frecuencia 1Hz? (Periodo total de 1 segundos. Medio seugundo a nivel alto y medio a nivel bajo, que se repita indefinidamente)
+
+Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo que sabemos ahora, tendríamos que utilizar **12 millones de Biestables D** para construir un contador unario que active una señal al cabo de 1 segundo
 
 # Conceptos nuevos
 
@@ -157,7 +180,5 @@ No hay conceptos nuevos en este circuito. Es una extensión del contador unario 
 (DEBUG)  
 🚧 TODO 🚧  
 
-* Cuanta tiempo! Hasta donde queramos
-* Problema de los recursos!
 * Cuántos biestables necesitamos para contar 1 segundo?
 
