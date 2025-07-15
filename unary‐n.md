@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Contador unario de ciclos, de 3 marcas](#ficha-contador-unario-de-ciclos-de-3-marcas)  
+* [Ficha: Contador unario de ciclos, de N marcas](#ficha-contador-de-ciclos-de-n-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 
@@ -12,8 +12,8 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/unary-iii.svg)  
 
-* **Circuito Icestudio**: [unary-iii.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/unary-iii.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/unary-iii.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/unary-iii.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/unary-iii.png?raw=true))  
+* **Circuito Icestudio**: Caso de estudio: [unary-12.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.png?raw=true))  
 
 # Descripción
 
