@@ -13,6 +13,7 @@
 * [Cronograma](#cronograma)  
 * [Circuito STEPN](#circuito-step-n)  
 * [Midiendo el tiempo](#midiendo-el-tiempo)  
+* [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
 
 
 # Ficha: Contador unario de ciclos de N marcas
