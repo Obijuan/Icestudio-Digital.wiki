@@ -11,7 +11,7 @@
 * [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
-* [Circuito STEPN](#circuito-stepn)  
+* [Circuito STEPN](#circuito-step-n)  
 
 
 # Ficha: Contador unario de ciclos de N marcas
