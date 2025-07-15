@@ -4,11 +4,11 @@
 
 # Contenido
 
-* [Ficha: Contador unario de ciclos, de N marcas](#ficha-contador-de-ciclos-de-n-marcas)  
+* [Ficha: Contador unario de ciclos, de N marcas](#ficha-contador-unario-de-ciclos-de-n-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 
-# Ficha: Contador de ciclos de N marcas
+# Ficha: Contador unario de ciclos de N marcas
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg)  
 
