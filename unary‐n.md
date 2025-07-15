@@ -9,6 +9,8 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo N](#contando-hasta-el-ciclo-n)  
 * [Caso de estudio: Contador unario de 12 biestables](#caso-de-estudio-contador-unario-de-12-biestables)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
 
 
 # Ficha: Contador unario de ciclos de N marcas
@@ -43,8 +45,28 @@ Observamos cómo se produce la cuenta unaria. En cada ciclo aparece una marca nu
 
 Mirando el LED0 sabemos cuánto se ha alcanzado el final de la cuenta, y por tanto sabemos cuánto tiempo ha pasado desde el inicio del circuito. ¡Lo que tenemos es un cronómetro unario!
 
+# Diagrama de estados
+
+Este es el **diagrama de estado** del circuito **unary-n**. El estado inicial es `000...0` (Hay N `0`s, que representa la cuenta 0 (ciclo 0)
+
 (DEBUG)  
-🚧 TODO 🚧  
+🚧 TODO 🚧 
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/diagrama-estados.svg)  
+
+En el siguiente ciclo se pasa al estado `100` (ciclo 1 en unario), luego al estado `110` y por último al estado final `111` (ciclo 3 en unario). A partir del ciclo 3, el estado siempre es `111`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+
+# Cronograma
+
+La salida del circuito **unary-iii** la podemos tomar de cualquiera de los biestables **B2**,**B1** ó **B0**. La señal correspondiente a **B2** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/cronograma.svg)  
+
+La señal que sale por **B1**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
+
+La señal que sale por **B0** es un escalón en el ciclo 3. Un escalón en el ciclo 2 al que se le aplica un retraso de 1 ciclo. Esta señal, además, es la señal **MAX** que nos indica cuándo se ha alcanzado el valor máximo de la cuenta
+
+
 
 # Caso de estudio: Contador unario de 12 Biestables
 
