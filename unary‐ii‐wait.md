@@ -27,4 +27,5 @@
 * Primer circuito que es más lento que el reloj del sistema... Primera aproximación al Problema del almacenamiento persistente
 * Biestables + puertas enable --> Circuitos lentos!
 * Concepto de reset
+* Se aborda el problema de la alta velocidad
 
