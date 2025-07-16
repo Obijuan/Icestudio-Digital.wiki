@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Contador unario de 2 marcas con espera en I](#ficha-contador-unario-de-2-marcas-con-espera-en-i)  
 
 # Ficha: Contador unario de 2 marcas con espera en I
 
