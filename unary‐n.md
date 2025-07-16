@@ -146,6 +146,7 @@ Añadimos, además, otros problemas importantes:
 
 * **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?. Su comportamiento es capturar el dato de la entrada en cada ciclo del sistema...
 * **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
+* **Problema de la alta velocidad**: ¿Cómo hacer circuitos que funcionen más lentamente para que los humanos podamos ver su evolución?
 
 Y de manera **más concreta**, nos podemos hacer las siguientes preguntas (son aplicación de lo anterior):
 
