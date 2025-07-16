@@ -20,7 +20,6 @@
 (DEBUG)  
 🚧 TODO 🚧
 
-* Contador unario de dos marcas con espera en I. 
 * Concepto de Ruta de datos y control. 
 * Wait!. 
 * Más lento que el reloj del sistema!. 
