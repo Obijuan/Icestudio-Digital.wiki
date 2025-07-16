@@ -165,6 +165,7 @@ Al **generalizar** el contador unario de 2 y 3 marcas, nos encontramos con que *
 * **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
 * **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?
 * **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
+* **Problema de la alta velocidad**: ¿Cómo hacer circuitos que funcionen más lentamente para que los humanos podamos ver su evolución?
 
 # Enlaces
 
