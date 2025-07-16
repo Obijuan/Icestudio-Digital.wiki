@@ -24,7 +24,7 @@
 * Concepto de Ruta de datos y control. 
 * Wait!. 
 * Más lento que el reloj del sistema!. 
-* Primer circuito que es más lento que el reloj del sistema... 
+* Primer circuito que es más lento que el reloj del sistema... Primera aproximación al Problema del almacenamiento persistente
 * Biestables + puertas enable --> Circuitos lentos!
 * Concepto de reset
 
