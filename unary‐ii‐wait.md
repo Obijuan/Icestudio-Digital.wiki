@@ -4,6 +4,9 @@
 
 # Contenido
 
+
+# Ficha: Contador unario de 2 marcas con espera en I
+
 (DEBUG)  
 🚧 TODO 🚧
 
