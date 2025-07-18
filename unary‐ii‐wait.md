@@ -64,6 +64,8 @@ En la ruta de dato se colocan **elementos de control**, como una **puerta AND** 
 
 La ruta de datos, que es nuestro tablero de juegos, lo podemos ver como las **calles de una ciudad**, por donde se mueven los coches (bits). En las calles hay unos elmentos de control como **semáforos**, **señales de tráfico**, **policías**... que regulan el tráfico, parando o dejando pasar los coches. El circuito que gobierta estos semáforos sería nuestro circuito de control
 
+# Evolución del estado
+
 (DEBUG)  
 🚧 TODO 🚧
 
