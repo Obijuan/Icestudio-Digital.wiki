@@ -96,10 +96,20 @@ Esta idea de **reset**, aunque en este circuito es poco útil, es muy potente y 
 
 # Diagrama de estado
 
-(DEBUG)  
-🚧 TODO 🚧
+Toda la información sobre la evolución del estado se resume en este **diagrama de estados**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/diagrama-estado.svg)  
+
+Se comienza en el estado inicial (init) cuyo valor es `00`. En el ciclo 1 se pasa automáticamente al estado `10`. HAsta aquí es todo igual que en los circuitos anteriores, donde cada ciclo nuevo supone un cambio de estado hasta llegar al estado final
+
+Sin embargo el estado `10` (wait) ya NO está controlado por los ciclos del sistema, sino por **la señal de control SW1**. Cada vez que llega un ciclo nuevo, si esta señal es `0`, el estado **NO CAMBIA**. Decimos que permanecemos en el **mismo estado**. Sin embargo, al llegar un ciclo nuevo y la señal de control está a `1` (botón apretado) se cambia al **estado siguiente**, que es `11`
+
+El estado `11` está también gobernado por la señal de control, y NO por los ciclos. Este estado representa la **cuenta máxima**, y se permanece en él mientra el botón esté apretado. Sin embargo, si se suelta el botón, al llegar el siguiente ciclo el circuito cambia al **estado anterior**. Como el biestable derecho vuelve a tener el valor `0`, decimos que se ha hecho un **reset**
+
+Pbservando el diagrama vemos que este contador en realidad NO tiene un estado final, sino que alterna entre los estados `10` (cuenta i) y `11` (cuenta ii) según el valor del pulsador. ¡Nosotros controlamos el estado del circuito manualmente!
+
+(DEBUG)  
+🚧 TODO 🚧
 
 
 # Conceptos nuevos
