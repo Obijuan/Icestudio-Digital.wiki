@@ -141,6 +141,13 @@ Si repetimos la medición con el pulsador SW1 apretado desde el **ciclo 0**, el 
 
 En la medión lo comprobamos. El sistema evoluciona automáticamente, en cada ciclo, por los estados `00`, `10` y `11`. El contador unario cuenta con normalidad
 
+En la siguiente medición empezamos a medir cuándo se aprieta el pulsador, y NO desde el ciclo 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-3.png)  
+
+Aunque en la captura aparecen los números de ciclos, pero son relativos al momento de comenzar la captura (que es ligeramente anterior a apretar el pulsador). En esta captura YA NO VEMOS el Bit-Bang!, sino unos ciclos N desde el comienzo. Comprobamos que efectivamente, el estado era `10`, y al apretar el pulsador, el estado evoluciona a `11`
+
+Y ya por último, 
 
 
 (DEBUG)  
