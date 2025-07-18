@@ -157,10 +157,13 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  3       |  7680  | Celdas lógicas |
-|  IO      |  3       |  256   | Bloques de E/S |
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
+
+(DEBUG)  
+🚧 TODO 🚧
 
 * **Estado de espera**
 * **Wait**
@@ -174,6 +177,9 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 * **Señal asíncrona**
 
 # Importancia del circuito
+
+(DEBUG)  
+🚧 TODO 🚧
 
 El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
 
