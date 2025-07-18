@@ -135,6 +135,14 @@ Lo comprobamos con la medición:
 
 Efectivamente el **estado inicial**, tras el **Bit-bang** es `00`. En el siguiente ciclo se pasa directamente al estado `10` (b1=1, b0=0), y PERMANECE AHÍ. Con esto comprobamos que efectivamente este es un **estado de espera**
 
+Si repetimos la medición con el pulsador SW1 apretado desde el **ciclo 0**, el resultado es exactamente el mismo que el circuito [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). Se realiza la cuenta hasta II y permanece en ese estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-2.png)  
+
+En la medión lo comprobamos. El sistema evoluciona automáticamente, en cada ciclo, por los estados `00`, `10` y `11`. El contador unario cuenta con normalidad
+
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
