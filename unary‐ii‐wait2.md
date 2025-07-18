@@ -4,3 +4,5 @@
 
 # Contenido
 
+🚧 TODO 🚧
+- [ ] unary-ii-wait2: Contador unario de dos marcas y espera en 0 y I
