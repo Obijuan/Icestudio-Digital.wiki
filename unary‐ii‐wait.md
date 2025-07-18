@@ -67,10 +67,22 @@ La ruta de datos, que es nuestro tablero de juegos, lo podemos ver como las **ca
 
 # Evolución del estado
 
+El circuito tiene 2 biestables, cuyos valores iniciales son `0`. En el ciclo 0, el estado es `00`. En el **ciclo 1** se activa el biestable de la izquierda. Si suponemos que en pulsador NO está apretado inicialmente, cuando se está en el ciclo 1 la puerta AND está **deshabilitada**. Debido a esto el `1` del biestable izquierdo NO se transmite al biestable de la derecha. Cuando se llega al **ciclo 2** por la entrada del biestable derecho llega `0`, por lo que este biestable sigue en su estado inicial.
+
+El resultado es que NO HAY EVOLUCIÓN del estado. Y por eso llamamos al estado `10` como **estado de espera**. Es un estado que no evoluciona hasta que se produzca una condición. En este caso es que `SW` se ponga a `1` para que se habilite la AND
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/estado-1.svg)  
+
+En este estado se permanece un número de ciclos (N). Cuando el usuario aprieta el pulsador (pongamos como referencia que lo hace en el ciclo N-1), la puerta AND se habilita y ahora ya sí que el **estado puede evolucionar** en el siguiente ciclo, alcanzándose el estado `11`. Se permanece en ese estado mientras SW esté pulsado
+
+Por tanto, la evolución del estado la podemos controlar manualmente con el pulsador `SW1`. Y por ello el estado ya no evoluciona a la máxima velocidad, sino a la determinada por `SW1`
+
+# Diagrama de estado
+
 (DEBUG)  
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/estado-1.svg)  
+
 
 # Conceptos nuevos
 
@@ -81,6 +93,7 @@ La ruta de datos, que es nuestro tablero de juegos, lo podemos ver como las **ca
 * **Señal de control**
 * **Circuito de control**
 * **Elementos de control**
+* **Estado de espera**
 
 (DEBUG)  
 🚧 TODO 🚧
