@@ -52,7 +52,7 @@ Ya sabemos que los bits se **mueven** entre los biestables. En el caso de los co
 
 Este **tablero** de juego por donde se mueven los biestables es lo que conocemos con el nombre ténico de **Ruta de datos**. Es la parte del circuito por donde se mueven los bits que consideramos como nuestros Datos. En el caso del contador unario, los datos son **las marcas** del contador, que representan su valor
 
-En un **contador unario genérico**, como el presentado en [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n), los bits de mueven y ya está. **Sólo hay ruta de datos**. Sin embargo, en el circuito presentado en esta ficha hay **una señal de control**, que determina **cómo se produce este movimiento** de las fichas en el tablero de juego
+En un **contador unario genérico**, como el presentado en [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n), los bits se mueven y ya está. **Sólo hay ruta de datos**. Sin embargo, en el circuito presentado en esta ficha hay **una señal de control**, que determina **cómo se produce este movimiento** de las fichas en el tablero de juego
 
 El circuito que genera estas señales de control se denomina **Circuito de control**. En este circuito la señal de control es manual, generada por el propio usuario con el pulsador **SW1**  
 
