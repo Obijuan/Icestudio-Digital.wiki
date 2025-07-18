@@ -99,6 +99,7 @@ Esta idea de **reset**, aunque en este circuito es poco útil, es muy potente y 
 (DEBUG)  
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/diagrama-estado.svg)  
 
 
 # Conceptos nuevos
@@ -111,6 +112,7 @@ Esta idea de **reset**, aunque en este circuito es poco útil, es muy potente y 
 * **Circuito de control**
 * **Elementos de control**
 * **Estado de espera**
+* **Concepto de reset**
 
 (DEBUG)  
 🚧 TODO 🚧
