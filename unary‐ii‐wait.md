@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Barra de progreso](#barra-de-progreso)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 
 # Ficha: Contador unario de 2 marcas con espera en I
