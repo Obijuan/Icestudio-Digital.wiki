@@ -56,7 +56,13 @@ En un **contador unario genérico**, como el presentado en [unary-n](https://git
 
 El circuito que genera estas señales de control se denomina **Circuito de control**. En este circuito la señal de control es manual, generada por el propio usuario con el pulsador **SW1**  
 
-(Esquema del circuito, con ruta de datos y control)  
+En esta figura se muestra el esquema del circuito, dividido en sus dos partes: **Ruta de datos** y **Circuito de control**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/ruta-datos-1.svg)  
+
+En la ruta de dato se colocan **elementos de control**, como una **puerta AND** de habilitación, que dejan pasar los datos o NO en función de la señal de control generada en el circuito de control
+
+La ruta de datos, que es nuestro tablero de juegos, lo podemos ver como las **calles de una ciudad**, por donde se mueven los coches (bits). En las calles hay unos elmentos de control como **semáforos**, **señales de tráfico**, **policías**... que regulan el tráfico, parando o dejando pasar los coches. El circuito que gobierta estos semáforos sería nuestro circuito de control
 
 (DEBUG)  
 🚧 TODO 🚧
@@ -69,6 +75,7 @@ El circuito que genera estas señales de control se denomina **Circuito de contr
 * **Ruta de datos**
 * **Señal de control**
 * **Circuito de control**
+* **Elementos de control**
 
 (DEBUG)  
 🚧 TODO 🚧
