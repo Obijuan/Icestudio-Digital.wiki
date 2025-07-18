@@ -180,10 +180,13 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 El circuito **Unary-ii-wait** es otro circuito **clave**, que abre muchas posibilidades nuevas
 
 * Es el primer circuito que NO funciona a la velocidad del sistema, sino de manera más lenta. Esto es debido a que su funcionamiento depende de lo que haga el usuario. Por tanto funciona a velocidad humana
+* Este es el primer circuito que **reacciona** a un evento. Aquí por reaccionar nos referimos a **cambiar de estado**
 
+Con este circuito se empiezan a **abordar problemas** planteados anteriormente:
 
-* Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
-* Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
+* **Problema de la cuenta de eventos**: Todavía no se ha solucionado, PERO este circuito evoluciona de un estado a otro SOLO cuando se produce el evento de apretar el pulsador
+* **Problema de la alta velocidad**: Usando esta misma idea de los estados de espera, logramos un circuito que NO funciona a la máxima velocidad. Esto nos da pistas para solucionarlo por completo: hay que introducir estados de espera
+* **Problema del almacenamiento persistente**: Si bien todavía NO está resuelto, ya tenemos pistas de cómo lograrlo... también con estados de espera
 
 # Enlaces
 
@@ -198,13 +201,4 @@ El circuito **Unary-ii-wait** es otro circuito **clave**, que abre muchas posibi
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-(DEBUG)  
-🚧 TODO 🚧
-
-* Más lento que el reloj del sistema!. 
-* Primer circuito que es más lento que el reloj del sistema... Primera aproximación al Problema del almacenamiento persistente
-* Biestables + puertas enable --> Circuitos lentos!
-* Se aborda el problema de la alta velocidad
 
