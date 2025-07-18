@@ -34,6 +34,12 @@ Por otro lado, cuando el contador está en el estado 🟢🟢, si se **suelta** 
 
 # Barra de progreso
 
+Un **contador unario** se comporta como una **barra de progreso** discreta, en la que se van añadiendo marcas hacia la derecha. El circuito de esta lámina tiene sólo 2 marcas, por lo que representa a una barra de progreso de 2 posiciones, que es muy pequeña
+
+Hasta ahora no se había presentado este concepto porque los contadores unarios que hemos visto hasta ahora **funcionan a la velocidad** del **reloj del sistema**. Es decir, que **¡cuentan muy rápido!**. Por ello el concepto barra de progreso **no tiene sentido** porque los humanos no lo podemos apreciar
+
+Sin embargo, en este circuito la evolución de la barra de progreso es apreciable por el ojo humano. Es el primer circuito que funciona **mucho más lento**, y podemos apreciar su evolución con el ojo
+
 (DEBUG)  
 🚧 TODO 🚧
 
