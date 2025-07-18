@@ -7,6 +7,7 @@
 * [Ficha: Contador unario de 2 marcas con espera en I](#ficha-contador-unario-de-2-marcas-con-espera-en-i)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Barra de progreso](#barra-de-progreso)  
 
 # Ficha: Contador unario de 2 marcas con espera en I
 
