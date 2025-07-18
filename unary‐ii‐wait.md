@@ -78,6 +78,12 @@ En este estado se permanece un número de ciclos (N). Cuando el usuario aprieta 
 
 Por tanto, la evolución del estado la podemos controlar manualmente con el pulsador `SW1`. Y por ello el estado ya no evoluciona a la máxima velocidad, sino a la determinada por `SW1`
 
+# Concepto de reset
+
+(DEBUG)  
+🚧 TODO 🚧
+
+
 # Diagrama de estado
 
 (DEBUG)  
@@ -102,6 +108,5 @@ Por tanto, la evolución del estado la podemos controlar manualmente con el puls
 * Más lento que el reloj del sistema!. 
 * Primer circuito que es más lento que el reloj del sistema... Primera aproximación al Problema del almacenamiento persistente
 * Biestables + puertas enable --> Circuitos lentos!
-* Concepto de reset
 * Se aborda el problema de la alta velocidad
 
