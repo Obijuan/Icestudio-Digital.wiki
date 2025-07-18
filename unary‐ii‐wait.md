@@ -127,6 +127,14 @@ En el cronograma se ha representando SW1 como que en la mitad del ciclo N-1 se a
 
 # Medición con el analizador lógico
 
+Vamos a realizar diferentes mediciones. La primera la realizamos al arrancar el circuito, sin tener el pulsador SW1 apretado. Sabemos que en este caso el circuito debe evolucionar el estado `10` y quedarse ahí (wait)
+
+Lo comprobamos con la medición:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-1.png)  
+
+Efectivamente el **estado inicial**, tras el **Bit-bang** es `00`. En el siguiente ciclo se pasa directamente al estado `10` (b1=1, b0=0), y PERMANECE AHÍ. Con esto comprobamos que efectivamente este es un **estado de espera**
+
 (DEBUG)  
 🚧 TODO 🚧
 
