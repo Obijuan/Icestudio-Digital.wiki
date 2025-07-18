@@ -56,6 +56,8 @@ En un **contador unario genérico**, como el presentado en [unary-n](https://git
 
 El circuito que genera estas señales de control se denomina **Circuito de control**. En este circuito la señal de control es manual, generada por el propio usuario con el pulsador **SW1**  
 
+(Esquema del circuito, con ruta de datos y control)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
