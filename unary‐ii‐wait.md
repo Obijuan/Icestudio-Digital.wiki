@@ -10,6 +10,7 @@
 * [Barra de progreso](#barra-de-progreso)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Concepto de reset](#concepto-de-reset)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 
