@@ -70,6 +70,8 @@ La ruta de datos, que es nuestro tablero de juegos, lo podemos ver como las **ca
 (DEBUG)  
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/estado-1.svg)  
+
 # Conceptos nuevos
 
 * **Estado de espera**
