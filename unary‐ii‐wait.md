@@ -42,7 +42,7 @@ Sin embargo, en este circuito la evolución de la barra de progreso es apreciabl
 
 En esta **animación** vemos el funcionamiento de este contador, suponiendo que el usuario aprieta el pulsador **SW1** cuando la cuenta es 🟢 
 
-(Animación)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/barra-progreso-1.gif)  
 
 (DEBUG)  
 🚧 TODO 🚧
