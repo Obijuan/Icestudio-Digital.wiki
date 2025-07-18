@@ -147,17 +147,11 @@ En la siguiente medición empezamos a medir cuándo se aprieta el pulsador, y NO
 
 Aunque en la captura aparecen los números de ciclos, pero son relativos al momento de comenzar la captura (que es ligeramente anterior a apretar el pulsador). En esta captura YA NO VEMOS el Bit-Bang!, sino unos ciclos N desde el comienzo. Comprobamos que efectivamente, el estado era `10`, y al apretar el pulsador, el estado evoluciona a `11`
 
-Y ya por último, 
+Y ya por último, la última medición es comprobar el **Reset**: lo que ocurre al liberar el pulsador
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-4.png)  
 
-(DEBUG)  
-🚧 TODO 🚧
-
-Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
-
-Este es el resultado:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
+Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de la derecha (b0) se ha reseteado
 
 # Recursos
 
