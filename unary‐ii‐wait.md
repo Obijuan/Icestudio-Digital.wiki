@@ -17,6 +17,14 @@
 
 # Descripción
 
+Este circuito es un **contador unario de 2 marcas**, que funciona de manera similar a [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). Pero es capaz de **detenerse** en la cuenta I mientras que el pulsador **SW1** está apretado. Es decir, que es un contador que realiza **una espera** en la cuenta I, hasta que se ponga a `1` la señal del pulsador **SW1**
+
+Esta cuenta la representamos de la siguiente manera:
+
+* **Cuenta**: (sin marca), 🟢 (wait), 🟢🟢
+
+Cuando el contador alcanza la cuenta I, en el ciclo 1, entra un **estado de espera**, que denominamos **wait**. El circuito permanece en este estado indefinidamente, mientras que **SW** sea `0`. En el momento en el que **SW1** se activa, el circuito evoluciona hacia el **siguiente estado**: 🟢🟢
+
 (DEBUG)  
 🚧 TODO 🚧
 
