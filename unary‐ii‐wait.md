@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Barra de progreso](#barra-de-progreso)  
+* [Conceptos nuevos](#conceptos-nuevos) 
 
 # Ficha: Contador unario de 2 marcas con espera en I
 
@@ -47,6 +48,14 @@ En esta **animación** vemos el funcionamiento de este contador, suponiendo que 
 (DEBUG)  
 🚧 TODO 🚧
 
+# Conceptos nuevos
+
+* **Estado de espera**
+* **Wait**
+* **Barra de progreso**
+
+(DEBUG)  
+🚧 TODO 🚧
 * Concepto de Ruta de datos y control. 
 * Wait!. 
 * Más lento que el reloj del sistema!. 
