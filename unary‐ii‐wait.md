@@ -25,6 +25,14 @@ Esta cuenta la representamos de la siguiente manera:
 
 Cuando el contador alcanza la cuenta I, en el ciclo 1, entra un **estado de espera**, que denominamos **wait**. El circuito permanece en este estado indefinidamente, mientras que **SW** sea `0`. En el momento en el que **SW1** se activa, el circuito evoluciona hacia el **siguiente estado**: 🟢🟢
 
+Este estado de **wait** se logra gracias a una **And de habilitación**, presentada en el circuito [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/enable). La entrada **enable** de esta AND se controla mediante el **pulsador**. Cuando el pulsador NO está apretado, la entrada `enable` vale `0`. Y por tanto los **bits 1 NO pasan** desde el biestable iquierdo al derecho. Se quedan **bloqueados**
+
+Pero cuando **SW** es `1`, la puerta AND se habilita, y deja pasar los 1s hacia la derecha
+
+Por otro lado, cuando el contador está en el estado 🟢🟢, si se **suelta** el pulsador `SW1`, el biestable de la derecha se pone a `0`. Es decir, que se **reinicia** a su valor inicial. ¡Lo hemos reseteado!. Decimos que hemos hecho un **reset**
+
+# Barra de progreso
+
 (DEBUG)  
 🚧 TODO 🚧
 
