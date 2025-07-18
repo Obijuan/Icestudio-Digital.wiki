@@ -81,6 +81,18 @@ Por tanto, la evolución del estado la podemos controlar manualmente con el puls
 
 # Concepto de reset
 
+La **puerta AND de habilitación** es la que permite que el bit 1 de la izquierda paso al biestable de la derecha. Es decir, que es el que habilita que el contador unario siga contando, y que pase del estado 🟢 al estado 🟢🟢
+
+PERO también se puede ver del modo contrario. Supongamos que la cuenta ha llegado a su máximo (🟢🟢) y por tanto el biestable derecha está a `1`. Si ahora soltamos el pulsador SW1, la AND de habilitación se desactiva y por su salida saca un `0`, por lo que en el siguiente ciclo el biestable derecho se pone a `0`. Es decir, que **vuelve a su estado inicial de 0**. Decimos que se ha hecho un **reset**
+
+Cuando un biestable vuelve a su estado inicial, decimos que se ha **reseteado** (o que se le ha hecho un reset)
+
+Hasta ahora, en los circuitos que hemos visto el biestable pasa del estado inicial a otro, y permanece en él hasta el final. En este circuito podemos **inicializar** el biestable derecho y **retroceder** al estado 🟢
+
+Esta idea de reset, aunque en este circuito es poco útil, es muy potente y la utilizaremos más adelante
+
+(Dibujo)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
