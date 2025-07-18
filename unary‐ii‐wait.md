@@ -12,7 +12,14 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Concepto de reset](#concepto-de-reset)  
 * [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito](#importancia-del-circuito)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Contador unario de 2 marcas con espera en I
 
