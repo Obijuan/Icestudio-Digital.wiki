@@ -165,16 +165,15 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 (DEBUG)  
 🚧 TODO 🚧
 
-* **Estado de espera**
-* **Wait**
-* **Barra de progreso**
-* **Ruta de datos**
-* **Señal de control**
-* **Circuito de control**
-* **Elementos de control**
-* **Estado de espera**
-* **Concepto de reset**
-* **Señal asíncrona**
+* **Estado de espera**: Estado del circuito que NO evoluciona automáticamente en el siguiente ciclo, sino que permanece en ese mismo estado hasta que se activa alguna señal
+* **Wait**: Es el nombre que usamos para denominar a los estados de espera
+* **Barra de progreso**: Así denominamos a la cuenta unaria, cuando se realiza a una velocidad que los humanos podemos ver. El resultado es unas "luces" que avanzan de izquierda a derecha, similar a una barra de progreso o un vúmetro digital de LEDs
+* **Ruta de datos**: Es la parte del circuito por donde se mueven los datos (fichas). Es lo que hasta ahora hemos conocido como **tablero de juego**
+* **Señal de control**: Es una señal especial de 1 bit que sirve para establecer cómo se debe comportar un bit de datos. Decimos que esta señal controla ese dato (Ej. dejándolo pasar o no)
+* **Circuito de control**: Es el circuito que genera las señales de control
+* **Elementos de control**: Componentes de la ruta de datos que son gobernados por las señales de control, y que son los que físicamente modifican el comportamiento del dato
+* **Concepto de reset**: Decimos que un biestable se ha inicializado, que se ha reseteado o que recibe un **reset** cuándo vuelve a su estado inicial
+* **Señal asíncrona**: Son las señales que se generan con independencia del reloj del sistema. Por ejemplo las señales que se 
 
 # Importancia del circuito
 
