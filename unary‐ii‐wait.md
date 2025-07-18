@@ -89,12 +89,9 @@ Cuando un biestable vuelve a su estado inicial, decimos que se ha **reseteado** 
 
 Hasta ahora, en los circuitos que hemos visto el biestable pasa del estado inicial a otro, y permanece en él hasta el final. En este circuito podemos **inicializar** el biestable derecho y **retroceder** al estado 🟢
 
-Esta idea de reset, aunque en este circuito es poco útil, es muy potente y la utilizaremos más adelante
+Esta idea de **reset**, aunque en este circuito es poco útil, es muy potente y la utilizaremos más adelante
 
-(Dibujo)  
-
-(DEBUG)  
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/estado-2.svg)  
 
 
 # Diagrama de estado
