@@ -45,6 +45,8 @@ En esta **animación** vemos el funcionamiento de este contador, suponiendo que 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/barra-progreso-1.gif)  
 
+# Ruta de datos y control
+
 (DEBUG)  
 🚧 TODO 🚧
 
@@ -56,8 +58,7 @@ En esta **animación** vemos el funcionamiento de este contador, suponiendo que 
 
 (DEBUG)  
 🚧 TODO 🚧
-* Concepto de Ruta de datos y control. 
-* Wait!. 
+
 * Más lento que el reloj del sistema!. 
 * Primer circuito que es más lento que el reloj del sistema... Primera aproximación al Problema del almacenamiento persistente
 * Biestables + puertas enable --> Circuitos lentos!
