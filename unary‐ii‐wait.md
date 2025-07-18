@@ -177,7 +177,10 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 (DEBUG)  
 🚧 TODO 🚧
 
-El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
+El circuito **Unary-ii-wait** es otro circuito **clave**, que abre muchas posibilidades nuevas
+
+* Es el primer circuito que NO funciona a la velocidad del sistema, sino de manera más lenta. Esto es debido a que su funcionamiento depende de lo que haga el usuario. Por tanto funciona a velocidad humana
+
 
 * Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
 * Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
