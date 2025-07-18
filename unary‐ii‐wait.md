@@ -10,6 +10,7 @@
 * [Barra de progreso](#barra-de-progreso)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 
 # Ficha: Contador unario de 2 marcas con espera en I
