@@ -41,7 +41,7 @@ De esta manera, con este esquema podemos construir **cualquier** contador unario
 Como tenemos **N biestables**, sólo podemos representar **N marcas** y por tanto sólo podemos **contar hasta N**. En esta figura se representa la evolución del estado a medida que transcurren los ciclos. En vez de los valores `1` y `0` se utiliza la marca 🟢️ y su ausencia
 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cuenta-1.svg)  
 
 
 La salida del último biestable se conecta al **LED0**. Si pudiésemos ver el funcionamiento del circuito a **cámara lenta**, veríamos cómo la marca se va desplazando hacia la derecha, por las casillas (Biestables D) hasta que llega al último y se enciende el LED. Esta es la señal que nos indica que se ha alcanzado el valor máximo. A partir de ahí sabemos que han transcurrido al menos N ciclos
