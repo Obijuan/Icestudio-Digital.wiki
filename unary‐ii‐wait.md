@@ -115,9 +115,43 @@ El estado `11` está también gobernado por la señal de control, y NO por los c
 
 Pbservando el diagrama vemos que este contador en realidad NO tiene un estado final, sino que alterna entre los estados `10` (cuenta i) y `11` (cuenta ii) según el valor del pulsador. ¡Nosotros controlamos el estado del circuito manualmente!
 
+# Cronograma
+
+
 (DEBUG)  
 🚧 TODO 🚧
 
+
+La salida del circuito **unary-ii** la podemos tomar de cualquiera de los biestables **B1** ó **B0**. La señal correspondiente a **B1** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cronograma.svg)  
+
+La señal nueva es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
+
+Pero esta señal, además, tiene otro significado muy importante cuando estamos utilizando este circuito como **contador de ciclos**: La señal **MAX**
+
+Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
+
+# Circuito UCONT2
+
+El circuito **UCONT2** es un circuito que **cuenta en unario** en 2 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **2 LEDs encendidos**, correspondientes a las **2 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor a 2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/UCONT2.svg)  
+
+# Medición con el analizador lógico
+
+Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
@@ -130,6 +164,28 @@ Pbservando el diagrama vemos que este contador en realidad NO tiene un estado fi
 * **Elementos de control**
 * **Estado de espera**
 * **Concepto de reset**
+
+# Importancia del circuito
+
+El circuito **Unary-ii** es otro circuito **clave**, que abre muchas posibilidades nuevas:
+
+* Debido al movimiento de sus bits, este circuito es capaz de **contar**. Esta es una **habilidad** nueva que hasta ahora NO TENIAMOS
+* Además, lo que cuenta este circuito son **ciclos**. Esto nos permite **cronometrar**. Ahora sabemos cuánto tarda en llegar una señal, o activar una señal transcurridos un número de ciclos
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 (DEBUG)  
 🚧 TODO 🚧
