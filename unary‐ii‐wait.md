@@ -117,9 +117,13 @@ Pbservando el diagrama vemos que este contador en realidad NO tiene un estado fi
 
 # Cronograma
 
-En este cronograma se muestra la evolución de las señales de salida de los biestables, cuando se aprieta el pulsador en el ciclo N
+En este cronograma se muestra la evolución de las señales de salida de los biestables, cuando se aprieta el pulsador en el ciclo N-1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/cronograma.svg)  
+
+Hay que hacer una observación **importante**. El cambio de estado es siempre **síncrono**. Si se produce, se hace en el cambio de ciclo. Sin embargo, la señal **SW1** es **asíncrona**. Se puede producir en cualquier momento, con independencia de cuándo se cambie el ciclo. Es decir, que no NO ESTÁ SINCRONIZADA con el relog. Es la voluntad del usuario la que prima
+
+En el cronograma se ha representando SW1 como que en la mitad del ciclo N-1 se activa. Por tanto, no se tiene en cuenta hasta que llegue el flanco de reloj del cambio de ciclo
 
 # Medición con el analizador lógico
 
@@ -150,6 +154,7 @@ Este es el resultado:
 * **Elementos de control**
 * **Estado de espera**
 * **Concepto de reset**
+* **Señal asíncrona**
 
 # Importancia del circuito
 
