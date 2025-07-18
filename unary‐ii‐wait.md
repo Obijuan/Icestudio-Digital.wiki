@@ -117,28 +117,14 @@ Pbservando el diagrama vemos que este contador en realidad NO tiene un estado fi
 
 # Cronograma
 
+En este cronograma se muestra la evolución de las señales de salida de los biestables, cuando se aprieta el pulsador en el ciclo N
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/cronograma.svg)  
+
+# Medición con el analizador lógico
 
 (DEBUG)  
 🚧 TODO 🚧
-
-
-La salida del circuito **unary-ii** la podemos tomar de cualquiera de los biestables **B1** ó **B0**. La señal correspondiente a **B1** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cronograma.svg)  
-
-La señal nueva es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
-
-Pero esta señal, además, tiene otro significado muy importante cuando estamos utilizando este circuito como **contador de ciclos**: La señal **MAX**
-
-Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
-
-# Circuito UCONT2
-
-El circuito **UCONT2** es un circuito que **cuenta en unario** en 2 LEDs. Como funciona a **la velocidad del reloj del sistema**, esto es, muy rápido, los humanos no apreciamos esta cuenta. Simplemente veremos cómo hay **2 LEDs encendidos**, correspondientes a las **2 marcas** de la cuenta unaria. El significado es: estamos en un **ciclo mayor a 2**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/UCONT2.svg)  
-
-# Medición con el analizador lógico
 
 Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
