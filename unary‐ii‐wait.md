@@ -174,9 +174,6 @@ Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de
 
 # Importancia del circuito
 
-(DEBUG)  
-🚧 TODO 🚧
-
 El circuito **Unary-ii-wait** es otro circuito **clave**, que abre muchas posibilidades nuevas
 
 * Es el primer circuito que NO funciona a la velocidad del sistema, sino de manera más lenta. Esto es debido a que su funcionamiento depende de lo que haga el usuario. Por tanto funciona a velocidad humana
