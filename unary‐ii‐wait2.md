@@ -17,7 +17,17 @@
 
 # Descripción
 
+Este circuito implementa un **contador unario** de 2 marcas que funciona manualmente. Tiene **2 estados de espera**, asociados a los estados `00` (Cuenta 0, sin marcas) y `10` (Cuenta: 🟢)
+
+Este circuito es similar al  [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait), pero añadiendo un estado de espera adicional al comienzo. Esto se logra añadiendo otra **puerta AND de habilitación**, entre el `1` de la izquierda y el primer biestable D
+
+Debido a este estado de espera inicial, al arrancar el circuito permanece en el estado `00`. Cuando se deja pulsado el botón `SW1`, el `1`se conecta queda conectado con el primer biestable y se escribe la primera marca: El contador cuenta I, y pasa al estado `10`. Y aquí permanece en el segundo estado de espera, que es el mismo que el del circuito  [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait)
+
+Si se aprita `SW2` (manteniendo pulsador `SW1`), el sistema realiza la siguiente cuenta: 🟢🟢, y alcanza su valor máximo
+
+Cuando se liberan ambos pulsadores, los dos biestables se **reinicial** (se hace un reset) y el contador vuelve a su **estado inicial**, por lo que la cuenta puede volver a comenzar
+
+En este circuito la **ruta de datos** está controlada por **2 señales** de control, ambas provenientes de los pulsadores (Control manual)
+
 🚧 TODO 🚧
-* Igual que unary-ii-wait, pero añadiendo otra AND de habilitación. En este caso en el bit izquierdo
-* Dos señales de control, que determinan la evolución del circuito (y el reset!)  
-* Contador manual!!
+
