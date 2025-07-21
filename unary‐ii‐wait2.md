@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Barra de progreso](#barra-de-progreso)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I
@@ -35,7 +36,7 @@ En este circuito la **ruta de datos** está controlada por **2 señales** de con
 
 Al ser un contador unario de 2 marcas, en realidad está representando una **barra de progreso** de 2 marcas, pero esta vez el avance de la barra se produce **manualmente** mediante la pulsación de los botones `SW1` y `SW2`
 
-(Animación)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/unary-ii-wait2.svg)  
 
 Lo que estamos haciendo **manualmente** es introducir un número unario, especificando la primera marca con `SW1`, y la segunda con `SW2`. El resultado se refleja en los LEDs, y la barra avanza hacia la derecha
 
@@ -43,6 +44,7 @@ Una vez que se suelta los pulsadores, el contador vuelve a **su estado inicial**
 
 Este es el **primer circuito** que sufre un **reset** y puede volver a su estado inicial, por lo que el proceso de cuenta se puede repetir indefinidamente. ¡Es el primer circuito que no tiene un fin! ¡Podemos repetir su funcionamiento cuantas veces queramos!
 
+# Ruta de datos y control
 
 🚧 TODO 🚧
 
