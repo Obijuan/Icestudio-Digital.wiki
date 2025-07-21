@@ -7,6 +7,8 @@
 * [Ficha: Contador unario de 2 marcas con espera en 0 y I](#ficha-contador-unario-de-2-marcas-con-espera-en-0-y-i)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Barra de progreso](#barra-de-progreso)  
+
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I
 
@@ -28,6 +30,10 @@ Si se aprita `SW2` (manteniendo pulsador `SW1`), el sistema realiza la siguiente
 Cuando se liberan ambos pulsadores, los dos biestables se **reinicial** (se hace un reset) y el contador vuelve a su **estado inicial**, por lo que la cuenta puede volver a comenzar
 
 En este circuito la **ruta de datos** está controlada por **2 señales** de control, ambas provenientes de los pulsadores (Control manual)
+
+# Barra de progreso
+
+
 
 🚧 TODO 🚧
 
