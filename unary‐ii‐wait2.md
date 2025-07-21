@@ -33,6 +33,15 @@ En este circuito la **ruta de datos** está controlada por **2 señales** de con
 
 # Barra de progreso
 
+Al ser un contador unario de 2 marcas, en realidad está representando una **barra de progreso** de 2 marcas, pero esta vez el avance de la barra se produce **manualmente** mediante la pulsación de los botones `SW1` y `SW2`
+
+(Animación)  
+
+Lo que estamos haciendo **manualmente** es introducir un número unario, especificando la primera marca con `SW1`, y la segunda con `SW2`. El resultado se refleja en los LEDs, y la barra avanza hacia la derecha
+
+Una vez que se suelta los pulsadores, el contador vuelve a **su estado inicial**
+
+Este es el **primer circuito** que sufre un **reset** y puede volver a su estado inicial, por lo que el proceso de cuenta se puede repetir indefinidamente. ¡Es el primer circuito que no tiene un fin! ¡Podemos repetir su funcionamiento cuantas veces queramos!
 
 
 🚧 TODO 🚧
