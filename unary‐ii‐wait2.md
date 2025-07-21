@@ -36,7 +36,7 @@ En este circuito la **ruta de datos** está controlada por **2 señales** de con
 
 Al ser un contador unario de 2 marcas, en realidad está representando una **barra de progreso** de 2 marcas, pero esta vez el avance de la barra se produce **manualmente** mediante la pulsación de los botones `SW1` y `SW2`
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/unary-ii-wait2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/barra-progreso-1.gif)  
 
 Lo que estamos haciendo **manualmente** es introducir un número unario, especificando la primera marca con `SW1`, y la segunda con `SW2`. El resultado se refleja en los LEDs, y la barra avanza hacia la derecha
 
