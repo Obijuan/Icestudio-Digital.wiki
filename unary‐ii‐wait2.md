@@ -55,5 +55,17 @@ La misión de estas dos puertas es dejar pasar los `1`s (enable), o bien realiza
 
 # Evolución del estado
 
+El estado es el mismo que en el circuito [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait). Hay 2 biestables, porque es un contador unario de 2 marcas. La diferencia es que ahora, al arrancar en el **ciclo 0** el estado NO evoluciona automáticamente y cambia en el ciclo 1, sino que permanece a `00` (los dos biestables en estado de reset) hasta que en el **instante i** se aprieta el pulador `SW1`
+
+En ese **ciclo i** se habilita la entrada del primer biestable y se captura el primer `1`. El estado ahora es `10`. Mientras `SW1` siga pulsado el estado permanece igual, hasta que en el instante `j` está apretado el pusaldor `SW2` y por tanto el circuito evoluciona hacia el estado `11`, alcanzando su valor **máximo**. Ambos biestables valen `1`. El contador **ha finalizado la cuenta**. Lo podríamos considerar como un **estado final**
+
+# Reset
+
+
+
+
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/estado-1.svg)  
+
 🚧 TODO 🚧
 
