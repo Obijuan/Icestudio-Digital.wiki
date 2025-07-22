@@ -11,6 +11,7 @@
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Reset](#reset)  
+* [Diagrama de estado](#diagrama-de-estado)  
 
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I
@@ -64,10 +65,17 @@ En ese **ciclo i** se habilita la entrada del primer biestable y se captura el p
 
 # Reset
 
+Mientras los dos pulsadores estén apretados, el circuto se mantiene con la cuenta máxima. En un momento determinado, por ejemplo en el **ciclo w**, se sueltan los dos pulsadores. En ese momento las AND de habilitación sacan un `0` por sus salidas y ambos biestables capturan ese valor `0`, volviendo a **su estado inicial**
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/estado-2.svg)  
 
+Este proceso no se tiene por qué realizar en un único ciclo. Si sólo se suelta `SW1`, primero se resetea el biestable izquierdo y en el siguiente ciclo se propaga al derecho (da igual si `SW2` está o no apretado)
 
+Como este circuito está controlado por un humano, trabajamos a velocidad **humana**, por tanto no nos fijamos en los detalles. El resultado es que el contador vuelve a `0`, aunque el transitorio puede durar más de un ciclo
 
+TODO: Recalcar que es el primer circuito que hace RESET!!!!
+
+# Diagrama de estado
 
 
 🚧 TODO 🚧
