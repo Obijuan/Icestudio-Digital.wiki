@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Barra de progreso](#barra-de-progreso)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I
@@ -45,6 +46,14 @@ Una vez que se suelta los pulsadores, el contador vuelve a **su estado inicial**
 Este es el **primer circuito** que sufre un **reset** y puede volver a su estado inicial, por lo que el proceso de cuenta se puede repetir indefinidamente. ¡Es el primer circuito que no tiene un fin! ¡Podemos repetir su funcionamiento cuantas veces queramos!
 
 # Ruta de datos y control
+
+La **ruta de datos** está formada por los **dos biestables** conectados entre ellos por la **puerta AND** de habilitación (Igual que en el circuito [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait)), y por el **bit-1** constante que ahora está conectado al biestable izquierdo a través de otra **puerta AND** de habilitación
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/ruta-datos-1.svg)  
+
+La misión de estas dos puertas es dejar pasar los `1`s (enable), o bien realizar un **reset** (poner a `0`) los biestables. El **circuito de control** lo componen las **2 señales de control** que vienen de los **pulsadores externos**
+
+# Evolución del estado
 
 🚧 TODO 🚧
 
