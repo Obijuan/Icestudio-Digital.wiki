@@ -133,31 +133,11 @@ Del estado `11` se pasa al `01` y de ahí al `00`. Lo importante es que pasado e
 
 # Conceptos nuevos
 
-(DEBUG)  
-🚧 TODO 🚧
-
-* **Estado de espera**: Estado del circuito que NO evoluciona automáticamente en el siguiente ciclo, sino que permanece en ese mismo estado hasta que se activa alguna señal
-* **Wait**: Es el nombre que usamos para denominar a los estados de espera
-* **Barra de progreso**: Así denominamos a la cuenta unaria, cuando se realiza a una velocidad que los humanos podemos ver. El resultado es unas "luces" que avanzan de izquierda a derecha, similar a una barra de progreso o un vúmetro digital de LEDs
-* **Ruta de datos**: Es la parte del circuito por donde se mueven los datos (fichas). Es lo que hasta ahora hemos conocido como **tablero de juego**
-* **Señal de control**: Es una señal especial de 1 bit que sirve para establecer cómo se debe comportar un bit de datos. Decimos que esta señal controla ese dato (Ej. dejándolo pasar o no)
-* **Circuito de control**: Es el circuito que genera las señales de control
-* **Elementos de control**: Componentes de la ruta de datos que son gobernados por las señales de control, y que son los que físicamente modifican el comportamiento del dato
-* **Concepto de reset**: Decimos que un biestable se ha inicializado, que se ha reseteado o que recibe un **reset** cuándo vuelve a su estado inicial
-* **Señal asíncrona**: Son las señales que se generan con independencia del reloj del sistema. Por ejemplo las señales que se activan por la voluntad del usuario (como los pulsadores)
+* **Reset**: El reset se produce cuando un circuito llega al estado inicial, de manera voluntaria
 
 # Importancia del circuito
 
-El circuito **Unary-ii-wait** es otro circuito **clave**, que abre muchas posibilidades nuevas
-
-* Es el primer circuito que NO funciona a la velocidad del sistema, sino de manera más lenta. Esto es debido a que su funcionamiento depende de lo que haga el usuario. Por tanto funciona a velocidad humana
-* Este es el primer circuito que **reacciona** a un evento. Aquí por reaccionar nos referimos a **cambiar de estado**
-
-Con este circuito se empiezan a **abordar problemas** planteados anteriormente:
-
-* **Problema de la cuenta de eventos**: Todavía no se ha solucionado, PERO este circuito evoluciona de un estado a otro SOLO cuando se produce el evento de apretar el pulsador
-* **Problema de la alta velocidad**: Usando esta misma idea de los estados de espera, logramos un circuito que NO funciona a la máxima velocidad. Esto nos da pistas para solucionarlo por completo: hay que introducir estados de espera
-* **Problema del almacenamiento persistente**: Si bien todavía NO está resuelto, ya tenemos pistas de cómo lograrlo... también con estados de espera
+Este es el primer circuito en el que se realiza **reset**. Esto es muy importante porque significa que el circuito puede volver a comenzar. Esta es la clave para solucionar el **problema de la cuenta única**, lo que permite que nuestros circuitos realicen muchas cosas nuevas, como por ejemplo generar **señales periódicas**
 
 # Enlaces
 
@@ -172,6 +152,4 @@ Con este circuito se empiezan a **abordar problemas** planteados anteriormente:
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
