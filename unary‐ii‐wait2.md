@@ -73,10 +73,18 @@ Este proceso no se tiene por qué realizar en un único ciclo. Si sólo se suelt
 
 Como este circuito está controlado por un humano, trabajamos a velocidad **humana**, por tanto no nos fijamos en los detalles. El resultado es que el contador vuelve a `0`, aunque el transitorio puede durar más de un ciclo
 
-TODO: Recalcar que es el primer circuito que hace RESET!!!!
+Este es el **primer circuito** en el que se puede hacer un **RESET**, para llevar el circuito a su estado inicial, y por así volver a comenzar (repetir)
+
 
 # Diagrama de estado
 
+El diagrama de estados **aproximado** es el mostrado en este figura
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/diagrama-estado.svg)  
+
+No están dibujados todos los detalles. Se tiene en cuenta que las señales `SW1` y `SW2` funcionan a velocidad **humana**. El RESET en realidad tiene un transitorio que se está obviando en este diagrama. Estrictamente el reset sólo se podruce cuando `SW1` y `SW2` son `0` a la vez. Cuando el usuario tiene ambos pulsadores apretados y los suelta, no se ponen ambas señales a `0` a la vez, sino que uno lo hace antes. Por ello hay un transitorio inapreciable por el ojo humano en el que el circuito pasa por diferentes estados antes de llegar de nuevo al inicial. También ocurre que las señales `SW1` y `SW2` tiene efectos "rebotes" y no pasan de `1` a `0` de manera limpia. Todos estos efectos se han ignorado porque lo que nos interesa es el comportamiento en la velocidad humana
+
+Es irrelevante, en este circuito, los ciclos que tarde en llegar al estado inicial de manera estable. Lo importante es que lo alcanzará, completando el reset
 
 🚧 TODO 🚧
 
