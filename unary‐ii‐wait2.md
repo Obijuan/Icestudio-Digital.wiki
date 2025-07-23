@@ -12,6 +12,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Reset](#reset)  
 * [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
 
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I
@@ -85,6 +86,8 @@ El diagrama de estados **aproximado** es el mostrado en este figura
 No están dibujados todos los detalles. Se tiene en cuenta que las señales `SW1` y `SW2` funcionan a velocidad **humana**. El RESET en realidad tiene un transitorio que se está obviando en este diagrama. Estrictamente el reset sólo se podruce cuando `SW1` y `SW2` son `0` a la vez. Cuando el usuario tiene ambos pulsadores apretados y los suelta, no se ponen ambas señales a `0` a la vez, sino que uno lo hace antes. Por ello hay un transitorio inapreciable por el ojo humano en el que el circuito pasa por diferentes estados antes de llegar de nuevo al inicial. También ocurre que las señales `SW1` y `SW2` tiene efectos "rebotes" y no pasan de `1` a `0` de manera limpia. Todos estos efectos se han ignorado porque lo que nos interesa es el comportamiento en la velocidad humana
 
 Es irrelevante, en este circuito, los ciclos que tarde en llegar al estado inicial de manera estable. Lo importante es que lo alcanzará, completando el reset
+
+# Cronograma
 
 🚧 TODO 🚧
 
