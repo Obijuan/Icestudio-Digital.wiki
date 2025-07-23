@@ -104,9 +104,15 @@ Igual que en el circuito anterior, hay que tener en cuenta que `SW1` y `SW2` son
 
 # Medición con el analizador lógico
 
-Vamos a realizar diferentes mediciones. En la primera comprobamos lo que ocurre tras el **Bit-Bang**, cuando ninguno de los pulsadores `SW1` ó `SW2` están apretado
+Vamos a realizar diferentes mediciones. En la primera comprobamos lo que ocurre tras el **Bit-Bang**, cuando ninguno de los pulsadores `SW1` o `SW2` están apretados
 
-(Medición)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/meassure-1.png)  
+
+Comprobamos que el circuito se queda en el estado de **wait0**: el estado inicial `00`. No evoluciona mientras no se apriete el pulsador SW1
+
+En la segunda medición verificamos la transición del estado `00` al estado `10` al apretar el pulsador `SW1` y cómo permanece en el nuevo estado (estado de `wait1`)
+
+(captura)  
 
 (DEBUG)  
 🚧 TODO 🚧
