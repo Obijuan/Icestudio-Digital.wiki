@@ -104,6 +104,10 @@ Igual que en el circuito anterior, hay que tener en cuenta que `SW1` y `SW2` son
 
 # Medición con el analizador lógico
 
+Vamos a realizar diferentes mediciones. En la primera comprobamos lo que ocurre tras el **Bit-Bang**, cuando ninguno de los pulsadores `SW1` ó `SW2` están apretado
+
+(Medición)  
+
 (DEBUG)  
 🚧 TODO 🚧
 
