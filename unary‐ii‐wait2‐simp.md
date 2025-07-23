@@ -5,3 +5,6 @@
 # Contenido
 
 🚧 TODO 🚧
+
+- [ ] unary-ii-wait2-simp: Simplificación del circuito. Circuito equivalente a unary-ii-wait2. Esquema con menos elementos
+
