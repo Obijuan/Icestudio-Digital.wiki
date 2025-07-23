@@ -89,5 +89,11 @@ Es irrelevante, en este circuito, los ciclos que tarde en llegar al estado inici
 
 # Cronograma
 
+En este cronograma se muestra la evolución de las señales de salida de los biestables cuando se aprietan los pulsadores SW1 y SW2 en los ciclos i y j respectivamente (En realidad se supone que se prietan un ciclo antes, y que tienen efecto en el ciclo siguiente)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/cronograma.svg)  
+
+Igual que en el circuito anterior, hay que tener en cuenta que `SW1` y `SW2` son señanes **asíncronas**, que se pueden producir en cualquier momento. Se ha supuesto que se han generado en la mitad de los ciclos i-1 y j-1, pero podrían ocurrir en cualquier momento. El cambio de estado, no obstante, se produce de manera **síncrona** con el reloj
+
 🚧 TODO 🚧
 
