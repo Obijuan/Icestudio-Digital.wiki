@@ -116,7 +116,11 @@ En la segunda medición verificamos la transición del estado `00` al estado `10
 
 En la tercera medición comprobamos la transición del estado `10` al estado `11` al apretar el pulsador `SW2` y cómo permanece en el nuevo estado (estado de `wait1`)
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/meassure-3.png)  
+
+Por último vamos a medir el **reset**
+
+
 
 (DEBUG)  
 🚧 TODO 🚧
