@@ -124,17 +124,17 @@ Por último vamos a medir el **reset**. Partimos del estado `11` y soltamos el p
 
 Del estado `11` se pasa al `01` y de ahí al `00`. Lo importante es que pasado el transitorio llegamos al **estado inicial**. ¡Se ha completado el reset!
 
-(DEBUG)  
-🚧 TODO 🚧
-
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  IO      |  5       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
+
+(DEBUG)  
+🚧 TODO 🚧
 
 * **Estado de espera**: Estado del circuito que NO evoluciona automáticamente en el siguiente ciclo, sino que permanece en ese mismo estado hasta que se activa alguna señal
 * **Wait**: Es el nombre que usamos para denominar a los estados de espera
