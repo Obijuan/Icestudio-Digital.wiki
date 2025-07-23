@@ -118,9 +118,11 @@ En la tercera medición comprobamos la transición del estado `10` al estado `11
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/meassure-3.png)  
 
-Por último vamos a medir el **reset**
+Por último vamos a medir el **reset**. Partimos del estado `11` y soltamos el pulsador `SW1`. Observamos el transitorio:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/meassure-4.png)  
 
+Del estado `11` se pasa al `01` y de ahí al `00`. Lo importante es que pasado el transitorio llegamos al **estado inicial**. ¡Se ha completado el reset!
 
 (DEBUG)  
 🚧 TODO 🚧
