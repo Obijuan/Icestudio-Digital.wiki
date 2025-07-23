@@ -110,38 +110,16 @@ Vamos a realizar diferentes mediciones. En la primera comprobamos lo que ocurre 
 
 Comprobamos que el circuito se queda en el estado de **wait0**: el estado inicial `00`. No evoluciona mientras no se apriete el pulsador SW1
 
-En la segunda medición verificamos la transición del estado `00` al estado `10` al apretar el pulsador `SW1` y cómo permanece en el nuevo estado (estado de `wait1`)
+En la segunda medición verificamos la transición del estado `00` al estado `10` al apretar el pulsador `SW1` y cómo permanece en el nuevo estado (estado de `wait0`)
 
-(captura)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/meassure-2.png)  
+
+En la tercera medición comprobamos la transición del estado `10` al estado `11` al apretar el pulsador `SW2` y cómo permanece en el nuevo estado (estado de `wait1`)
+
+(Dibujo)  
 
 (DEBUG)  
 🚧 TODO 🚧
-
-Vamos a realizar diferentes mediciones. La primera la realizamos al arrancar el circuito, sin tener el pulsador SW1 apretado. Sabemos que en este caso el circuito debe evolucionar el estado `10` y quedarse ahí (wait)
-
-Lo comprobamos con la medición:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-1.png)  
-
-Efectivamente el **estado inicial**, tras el **Bit-bang** es `00`. En el siguiente ciclo se pasa directamente al estado `10` (b1=1, b0=0), y PERMANECE AHÍ. Con esto comprobamos que efectivamente este es un **estado de espera**
-
-Si repetimos la medición con el pulsador SW1 apretado desde el **ciclo 0**, el resultado es exactamente el mismo que el circuito [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). Se realiza la cuenta hasta II y permanece en ese estado
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-2.png)  
-
-En la medión lo comprobamos. El sistema evoluciona automáticamente, en cada ciclo, por los estados `00`, `10` y `11`. El contador unario cuenta con normalidad
-
-En la siguiente medición empezamos a medir cuándo se aprieta el pulsador, y NO desde el ciclo 0
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-3.png)  
-
-Aunque en la captura aparecen los números de ciclos, pero son relativos al momento de comenzar la captura (que es ligeramente anterior a apretar el pulsador). En esta captura YA NO VEMOS el Bit-Bang!, sino unos ciclos N desde el comienzo. Comprobamos que efectivamente, el estado era `10`, y al apretar el pulsador, el estado evoluciona a `11`
-
-Y ya por último, la última medición es comprobar el **Reset**: lo que ocurre al liberar el pulsador
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait/meassure-4.png)  
-
-Efectivamente el estado evoluciona de `11` hacia `10`. Es decir, el biestable de la derecha (b0) se ha reseteado
 
 # Recursos
 
