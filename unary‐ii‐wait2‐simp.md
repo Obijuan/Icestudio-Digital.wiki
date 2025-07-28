@@ -26,6 +26,10 @@ En conclusión, este circuito simplificado tiene menos componentes, pero funcion
 
 # Circuito real
 
+En esta imagen se muestra gráficamente la aplicación del **principio de la AND transparente** en el circuito original, y cuál es el circuito resultante
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/simplificacion.svg)  
+
 🚧 TODO 🚧
 
 
