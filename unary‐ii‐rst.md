@@ -38,5 +38,11 @@ La **señal de reset**, modificada mediante la NOT que no se muestra en el esque
 
 La clave del reset es que esta señal de control es **la misma** para ambos elementos, a diferencia de los circuitos anteriores que se usaban 2 señales de control
 
+# Microórden Reset
+
+Las señales de control, generadas en el circuito de control, reciben el nombre genérico de **microórdenes**. Decimos que este circuito de control genera la **microórden Reset**. En realidad viene del exterior, y es manual, pero el circuito de control realiza un procesamiento (puerta NOT) y a su salida se obtiene la señal que realiza la acción del reset
+
+(Dibujo genérico)  
+
 🚧 TODO 🚧
 
