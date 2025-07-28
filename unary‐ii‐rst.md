@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Contador unario de 2 marcas con Reset](#ficha-contador-unario-de-2-marcas-con-reset)  
+
 # Ficha: Contador unario de 2 marcas con reset
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.svg)  
