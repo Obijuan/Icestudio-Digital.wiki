@@ -52,6 +52,8 @@ En estas figura se muestra un circuito de control genérico, que incluye la **mi
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/estado-1.svg)  
+
 # Conceptos nuevos
 
 Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
