@@ -6,6 +6,13 @@
 
 * [Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación](#ficha-contador-unario-de-2-marcas-con-espera-en-0-y-i-simplificaci%C3%B3n)  
 * [Circuito real](#circuito-real)  
+* [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación
 
