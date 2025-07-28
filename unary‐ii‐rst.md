@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Contador unario de 2 marcas con reset
 
@@ -46,10 +47,14 @@ En estas figura se muestra un circuito de control genérico, que incluye la **mi
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/control-microordenes.svg)  
 
+# Evolución del estado
+
 
 🚧 TODO 🚧
 
 # Conceptos nuevos
+
+Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
 
 * **Microórden**: Señal de salida del **circuito de control**, que se usa para gobernar los elmementos de control de la ruta de datos
 * **Micrórden de Reset**: Señal, en lógica positiva, que lleva a todos los biestables de la ruta de datos a **su estado inicial**
