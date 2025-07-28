@@ -7,6 +7,7 @@
 * [Ficha: Contador unario de 2 marcas con Reset](#ficha-contador-unario-de-2-marcas-con-reset)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 
 # Ficha: Contador unario de 2 marcas con reset
 
@@ -26,6 +27,8 @@ El comportamiento del **reset** se define con **lógica positiva**. Cuando se ap
 El circuito se basa en [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2%E2%80%90simp), pero usando una única señal `ena` que habilita ambas puertas. De esta forma ambas puertas AND se habilitan o no a la vez. Cuando `ena` es `1`, el circuito tiene conectados los biestables con lo que viene por su izquierda, por lo que la cuenta se realiza con normalidad. Cuando `ena` es `0`, los biestables capturan el valor `0`, por lo que se hace un **reset**
 
 Para adaptar este circuito al **reset con lógica positiva**, se añade una **puerta NOT** a la señal del pulsador de entrada
+
+# Ruta de datos y control
     
 
 🚧 TODO 🚧
