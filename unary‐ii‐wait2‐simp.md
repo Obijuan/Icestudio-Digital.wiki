@@ -4,6 +4,8 @@
 
 # Contenido
 
+# Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación
+
 🚧 TODO 🚧
 
 - [ ] unary-ii-wait2-simp: Simplificación del circuito. Circuito equivalente a unary-ii-wait2. Esquema con menos elementos
