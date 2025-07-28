@@ -15,6 +15,9 @@
 
 # Descripción
 
+Este circuito es **equivalente a** [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2). Se trata de un contador unario de 2 marcas, con cuenta manual. Para construir el circuito original se parte de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii), que es un contador unario de 2 marcas. Empieza a contar desde el ciclo 0 y llega a II en el ciclo 2. A este circuito se le añaden 2 puertas AND de habilitación para introducir 2 estados de espera (wait) en los ciclos 0 y 1
+
+
 
 🚧 TODO 🚧
 
