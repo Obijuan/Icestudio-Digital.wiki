@@ -5,6 +5,7 @@
 # Contenido
 
 * [Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación](#ficha-contador-unario-de-2-marcas-con-espera-en-0-y-i-simplificaci%C3%B3n)  
+* [Circuito real](#circuito-real)  
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación
 
