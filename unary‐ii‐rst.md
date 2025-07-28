@@ -42,7 +42,14 @@ La clave del reset es que esta señal de control es **la misma** para ambos elem
 
 Las señales de control, generadas en el circuito de control, reciben el nombre genérico de **microórdenes**. Decimos que este circuito de control genera la **microórden Reset**. En realidad viene del exterior, y es manual, pero el circuito de control realiza un procesamiento (puerta NOT) y a su salida se obtiene la señal que realiza la acción del reset
 
-(Dibujo genérico)  
+En estas figura se muestra un circuito de control genérico, que incluye la **microórden de Reset**, además de muchas otras
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/control-microordenes.svg)  
+
 
 🚧 TODO 🚧
 
+# Conceptos nuevos
+
+* **Microórden**: Señal de salida del **circuito de control**, que se usa para gobernar los elmementos de control de la ruta de datos
+* **Micrórden de Reset**: Señal, en lógica positiva, que lleva a todos los biestables de la ruta de datos a **su estado inicial**
