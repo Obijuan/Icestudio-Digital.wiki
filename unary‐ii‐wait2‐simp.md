@@ -37,6 +37,41 @@ En esta imagen se muestra gráficamente la aplicación del **principio de la AND
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/simplificacion.svg)  
 
-🚧 TODO 🚧
+# Diagrama de estado
+
+Mismo que el circuito [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
+
+# Cronograma
+
+Mismo que el circuito [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
+
+# Recursos
+
+Mismos que el circuito [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  5       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* No hay conceptos nuevos introducidos en este circuito. Es un ejemplo de aplicación del **Principio de la AND transparente**
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
 
