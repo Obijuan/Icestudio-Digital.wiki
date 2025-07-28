@@ -17,9 +17,14 @@
 
 Este circuito es **equivalente a** [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2). Se trata de un contador unario de 2 marcas, con cuenta manual. Para construir el circuito original se parte de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii), que es un contador unario de 2 marcas. Empieza a contar desde el ciclo 0 y llega a II en el ciclo 2. A este circuito se le añaden 2 puertas AND de habilitación para introducir 2 estados de espera (wait) en los ciclos 0 y 1
 
+A este circuito se le aplica el **principio de la and transparente**: [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/and1) obteniendo la versión simplificada. Según este principio, si una puerta AND tiene una de sus entradas conectada a un bit constante (bit-1), el sintentizador la sustituye por un cable, por lo que **la AND desaparece**
 
+Lo importante de esto es que NO ES UNA ELECCIÓN NUESTRA. Esta simplificación la hace el **sintetizador**. Por ello ambos circuitos son **exactamente iguales**, y **consumen los mismos recursos**. En la versión original se ven las 2 ANDs, para recalcar que hay 2 estados de espera. En su versión simplificada se elimina la de la izquierda, pero conservando exactamente la misma funcionalidad. Esta versión simplificada es quizás un poco menos intuitiva, y no se ve a simple vista que hay un estado de espera en el ciclo 0
+
+En conclusión, este circuito simplificado tiene menos componentes, pero funciona igual. A partir de ahora utilizaremos siempre esta simplificación en los contadores unarios con estados de espera
+
+# Circuito real
 
 🚧 TODO 🚧
 
-- [ ] unary-ii-wait2-simp: Simplificación del circuito. Circuito equivalente a unary-ii-wait2. Esquema con menos elementos
 
