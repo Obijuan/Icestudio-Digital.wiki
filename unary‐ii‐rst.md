@@ -15,5 +15,13 @@
 
 # Descripción
 
+Se trata de un **contador unario** de 2 marcas, que funciona igual que [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). PERO incorpora **un pulsador de reset**. Al apretarlo los biestables pasan a valer `0`, y al soltar el pulsador, el contador comienza de nuevo a contar
+
+El comportamiento del **reset** se define con **lógica positiva**. Cuando se aprieta el **pulsador de reset** (RST=1), es cuando el estado vuelve a su valor inicial `00`. Cuando el pulsador NO está apretado (RST=0), el contador funciona con normalidad, contando de 0 a II
+
+El circuito se basa en [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2%E2%80%90simp), pero usando una única señal `ena` que habilita ambas puertas. De esta forma ambas puertas AND se habilitan o no a la vez. Cuando `ena` es `1`, el circuito tiene conectados los biestables con lo que viene por su izquierda, por lo que la cuenta se realiza con normalidad. Cuando `ena` es `0`, los biestables capturan el valor `0`, por lo que se hace un **reset**
+
+    
+
 🚧 TODO 🚧
 
