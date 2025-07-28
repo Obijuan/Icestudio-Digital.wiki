@@ -1,7 +1,19 @@
 🚧 TODO 🚧
-- [ ] unary-ii-wait2-simp: Simplificación del circuito. Circuito equivalente a unary-ii-wait2. Esquema con menos elementos
 - [ ] unary-ii-rst: Contador unario de 2 marcas con reset
-- [ ] unary-mod2: Contador unario modulo 2
-- [ ] unary-mod2-simp: Contador unario modulo 2 simplificado
-- [ ] unary-mod3: Contador unario modulo 3
-
+- [ ] unary-iii-rst: Contador unario de 3 marcas con reset
+- [ ] unary-n-rst: Contador unario de n marcas con reset
+- [ ] unary-mod3: Contador unario modulo 3 (2 marcas)
+- [ ] unary-mod4: Contador unario modulo 4 (3 marcas)
+- [ ] unary-modN: Contador unario módulo N (N+1 marcas)
+- [ ] unary-mod2: Contador unario módulo 2 (1 marca). Divisor %2!
+- [ ] Igual es buen momento para introducir los biestables del sistema con reset. Para ello hay que introducir primero el multiplexor de 1-bit
+- [ ] divfreq2: Divisor de frecuencia entre 2! (es el mismo circuito unary-mod2). Aplicación de los contadores módulo N
+- [ ] divfreq3
+- [ ] divfreqN: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N
+- [ ] Aquí se puede empezar la rama de los contadores one-hot... Contar las limitaciones de los unarios tal vez
+- [ ] Contadores one-hot: la señal max es siempre un pulso. ¡¡Es nuestro primer evento!! Contador terminado...
+- [ ] Contadores one-hot con estados de espera
+- [ ] Contadores one-hot modulo N: El concepto de reset es distinto... se reinician sin señal de señal de reset, por realimentación...
+- [ ] Contadores one-hot modulo N con reset: El reset arranca el sistema, pero usando biestables del sistema con reset
+- [ ] Divisores de frecuencia con contadores one-hot
+- [ ] Igual es buen momento para introducir la Persistencia de la información: Biestables DFF!
