@@ -29,7 +29,14 @@ El circuito se basa en [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudi
 Para adaptar este circuito al **reset con lógica positiva**, se añade una **puerta NOT** a la señal del pulsador de entrada
 
 # Ruta de datos y control
+
+En este figura se muestra el esquema del circuito, para entender **su esencia**. La idea general es que hay dos elementos de control (las puertas AND) que permiten la interconexión entre los biestables, aunque debido al **principio de la AND transparente** una de estas ANDs se ha simplificado
+
+La **señal de reset**, modificada mediante la NOT que no se muestra en el esquema, es la que controla directamente a estos elementos. La genera el circuito de control
     
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/ruta-datos-control-1.svg)  
+
+La clave del reset es que esta señal de control es **la misma** para ambos elementos, a diferencia de los circuitos anteriores que se usaban 2 señales de control
 
 🚧 TODO 🚧
 
