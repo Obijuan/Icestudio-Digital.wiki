@@ -8,10 +8,10 @@
 
 # Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.ice)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.svg)  
 
 * **Circuito Icestudio**: Caso de estudio: [unary-ii-wait2-simp.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/unary-ii-wait2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/unary-ii-wait2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2/unary-ii-wait2.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-wait2-simp/unary-ii-wait2-simp.png?raw=true))  
 
 # Descripción
 
