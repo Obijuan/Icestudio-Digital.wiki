@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación](#ficha-contador-unario-de-2-marcas-con-espera-en-0-y-i-simplificaci%C3%B3n)  
+
 # Ficha: Contador unario de 2 marcas con espera en 0 y I. Simplificación
 
 🚧 TODO 🚧
