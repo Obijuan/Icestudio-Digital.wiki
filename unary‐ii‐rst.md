@@ -5,10 +5,14 @@
 # Contenido
 
 * [Ficha: Contador unario de 2 marcas con Reset](#ficha-contador-unario-de-2-marcas-con-reset)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Contador unario de 2 marcas con reset
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.svg)  
+
+# Descargas
 
 * **Circuito Icestudio**: Caso de estudio: [unary-ii-rst.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.png?raw=true))  
