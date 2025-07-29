@@ -31,7 +31,7 @@ Para adaptar este circuito al **reset con lógica positiva**, se añade una **pu
 
 # Ruta de datos y control
 
-En este figura se muestra el esquema del circuito, para entender **su esencia**. La idea general es que hay dos elementos de control (las puertas AND) que permiten la interconexión entre los biestables, aunque debido al **principio de la AND transparente** una de estas ANDs se ha simplificado
+En este figura se muestra el esquema del circuito, para entender **su esencia**. La idea general es que hay dos elementos de control (las puertas AND) que permiten la interconexión entre los biestables, aunque debido al **principio de la AND transparente** la ANDs de la izquierda se ha simplificado
 
 La **señal de reset**, modificada mediante la NOT que no se muestra en el esquema, es la que controla directamente a estos elementos. La genera el circuito de control
     
