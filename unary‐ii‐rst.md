@@ -10,6 +10,7 @@
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
@@ -64,6 +65,10 @@ En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) 
 # Cronograma
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
+
+# Medición con el analizador lógico
+
+🚧 TODO 🚧
 
 # Recursos
 
