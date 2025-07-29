@@ -65,14 +65,12 @@ En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
 
-🚧 TODO 🚧
-
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  5       |  256   | Bloques de E/S |
+|  IO      |  4       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
