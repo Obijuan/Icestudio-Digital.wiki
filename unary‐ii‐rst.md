@@ -78,9 +78,7 @@ En esta medición se muestra lo que ocurre cuando se aprieta el pulsador de rese
 
 En la última medición observamos lo que ocurre al soltar el botón de reset: la cuenta comienza
 
-
-
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-3.png)  
 
 # Recursos
 
