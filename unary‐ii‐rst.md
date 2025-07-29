@@ -49,10 +49,13 @@ En esta figura se muestra un circuito de control genérico, que incluye la **mic
 
 # Evolución del estado
 
+Partimos de un estado genérico cualquiera, que puede ser `00`, `01` ó `11`. Nos es indiferente. En el **ciclo i** se aprieta el pulsador `SW1`, lo que provoca que el estado pase a `00` en el siguiente ciclo (i+1). Estamos en el **estado inicial**. Mientras el pulsador esté apretado, el circuito permanece en este estado inicial
 
-🚧 TODO 🚧
+En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) la cuenta comienza (I) y en el siguiente alcanza el máximo (II). Permanecerá en su valor máximo hasta que se vuelva a apretar el **reset**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/estado-1.svg)  
+
+🚧 TODO 🚧
 
 # Conceptos nuevos
 
