@@ -72,7 +72,11 @@ En esta primera medición se muestra lo que ocurre en los primeros ciclos tras e
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-1.png)  
 
-En esta medición se muestra lo que ocurre cuando se aprieta el pulsador de reset `RST`
+En esta medición se muestra lo que ocurre cuando se aprieta el pulsador de reset `RST`. Comprobamos que se pasa al estado inicial `00`
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-2.png)  
+
+En la última medición observamos lo que ocurre al soltar el botón de reset: la cuenta comienza
 
 
 
