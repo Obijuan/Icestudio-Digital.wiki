@@ -63,13 +63,11 @@ En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) 
 
 # Cronograma
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
+
 🚧 TODO 🚧
 
-Mismo que el circuito [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
-
 # Recursos
-
-Mismos que el circuito [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
