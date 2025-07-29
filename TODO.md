@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] unary-ii-rst: Contador unario de 2 marcas con reset
 - [ ] unary-iii-rst: Contador unario de 3 marcas con reset
 - [ ] unary-n-rst: Contador unario de n marcas con reset
 - [ ] unary-mod3: Contador unario modulo 3 (2 marcas)
