@@ -19,4 +19,6 @@
 
 # Descripción
 
+Este circuito es un contador unario de 3 marcas, similar a [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii), con entrada de **reset**. Es una extensión a **3 bits** del contador unario de 2 marcas: [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst). Esto nos permite ver cómo generalizar para obtener un contador unario de n marcas con reset. Sólo hay que extender hacia la derecha el circuito, anadiendo un biestable y una puerta AND, que es el elemento de control que permite poner a 0 el biestable
+
 🚧 TODO 🚧
