@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
+* [Microorden Reset](#micro%C3%B3rden-reset)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
