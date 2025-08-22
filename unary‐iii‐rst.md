@@ -37,15 +37,11 @@ El esquema del circuito es similar al de [unary-ii-rst](https://github.com/Obiju
     
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/ruta-datos-control-1.svg)  
 
-# Microórden Reset
-
-Las señales de control, generadas en el circuito de control, reciben el nombre genérico de **microórdenes**. Decimos que este circuito de control genera la **microórden Reset**. En realidad viene del exterior, y es manual, pero el circuito de control realiza un procesamiento (puerta NOT) y a su salida se obtiene la señal que realiza la acción del reset
-
-En esta figura se muestra un circuito de control genérico, que incluye la **microórden de Reset**, además de muchas otras
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/control-microordenes.svg)  
+El circuito de control general la **microórden de reset** que llega como **ena** a las puertas AND, para permitir o no el paso de los bits desde el biestable anterior
 
 # Evolución del estado
+
+🚧 TODO 🚧
 
 Partimos de un estado genérico cualquiera, que puede ser `00`, `01` ó `11`. Nos es indiferente. En el **ciclo i** se aprieta el pulsador `SW1`, lo que provoca que el estado pase a `00` en el siguiente ciclo (i+1). Estamos en el **estado inicial**. Mientras el pulsador esté apretado, el circuito permanece en este estado inicial
 
@@ -101,4 +97,4 @@ Este es el **primer circuito** que incluye una señal **rst** que permite hacer 
 
 
 
-🚧 TODO 🚧
+
