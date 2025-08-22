@@ -10,4 +10,13 @@
 
 # Ficha: Contador unario de 3 marcas con reset
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.svg)  
+
+# Descargas
+
+* **Circuito Icestudio**: [unary-iii-rst.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/unary-iii-rst.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/unary-iii-rst.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/unary-iii-rst.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/unary-iii-rst.png?raw=true))  
+
+# Descripción
+
 🚧 TODO 🚧
