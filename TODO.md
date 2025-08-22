@@ -1,6 +1,4 @@
 🚧 TODO 🚧
-- [ ] unary-iii-rst: Contador unario de 3 marcas con reset
-- [ ] unary-n-rst: Contador unario de n marcas con reset
 - [ ] unary-mod3: Contador unario modulo 3 (2 marcas)
 - [ ] unary-mod4: Contador unario modulo 4 (3 marcas)
 - [ ] unary-modN: Contador unario módulo N (N+1 marcas)
