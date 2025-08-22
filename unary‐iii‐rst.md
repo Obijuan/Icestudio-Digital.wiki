@@ -35,7 +35,7 @@ Este circuito es un contador unario de 3 marcas, similar a [unary-iii](https://g
 
 El esquema del circuito es similar al de [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst) pero añadiendo un nuevo biestable y una nueva **AND** de control
     
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/ruta-datos-control-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/ruta-datos-control-1.svg)  
 
 El circuito de control general la **microórden de reset** que llega como **ena** a las puertas AND, para permitir o no el paso de los bits desde el biestable anterior
 
