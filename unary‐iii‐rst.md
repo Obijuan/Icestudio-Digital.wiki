@@ -7,6 +7,7 @@
 * [Ficha: Contador unario de 3 marcas con Reset](#ficha-contador-unario-de-3-marcas-con-reset)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
