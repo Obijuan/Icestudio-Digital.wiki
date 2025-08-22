@@ -4,4 +4,10 @@
 
 # Contenido
 
+* [Ficha: Contador unario de 3 marcas con Reset](#ficha-contador-unario-de-3-marcas-con-reset)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+
+# Ficha: Contador unario de 3 marcas con reset
+
 🚧 TODO 🚧
