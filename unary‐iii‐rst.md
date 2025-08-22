@@ -41,15 +41,13 @@ El circuito de control general la **microórden de reset** que llega como **ena*
 
 # Evolución del estado
 
-🚧 TODO 🚧
+La evolución del estado es similar a la del circuito [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst), pero con un biestable más, por lo que la cuenta que realiza es `000`, `100`, `110` y `111`. Al apretar el pulsador de reset se vuelve al estado `000`
 
-Partimos de un estado genérico cualquiera, que puede ser `00`, `01` ó `11`. Nos es indiferente. En el **ciclo i** se aprieta el pulsador `SW1`, lo que provoca que el estado pase a `00` en el siguiente ciclo (i+1). Estamos en el **estado inicial**. Mientras el pulsador esté apretado, el circuito permanece en este estado inicial
-
-En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) la cuenta comienza (I) y en el siguiente alcanza el máximo (II). Permanecerá en su valor máximo hasta que se vuelva a apretar el **reset**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/estado-1.svg)  
 
 # Cronograma
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
 
