@@ -49,35 +49,16 @@ La evolución del estado es similar a la del circuito [unary-ii-rst](https://git
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/cronograma.svg)  
 
-# Medición con el analizador lógico
-
-🚧 TODO 🚧
-
-En esta primera medición se muestra lo que ocurre en los primeros ciclos tras el **Bit-Bang**. El comportamiento es el mismo que el circuito [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii): un contador unario de 2 marcas, que pasa por los estados `00`, `10` y `11`, donde alcanza su valor máximo
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-1.png)  
-
-En esta medición se muestra lo que ocurre cuando se aprieta el pulsador de reset `RST`. Comprobamos que se pasa al estado inicial `00`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-2.png)  
-
-En la última medición observamos lo que ocurre al soltar el botón de reset: la cuenta comienza
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-3.png)  
-
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  5       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
-Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
-
-* **Microórden**: Señal de salida del **circuito de control**, que se usa para gobernar los elmementos de control de la ruta de datos
-* **Micrórden de Reset**: Señal, en lógica positiva, que lleva a todos los biestables de la ruta de datos a **su estado inicial**
+En este circuito NO hay conceptos nuevos. Es una aplicación de las mismas ideas del circuito [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst) pero con un bit adicional
 
 # Enlaces
 
@@ -92,7 +73,5 @@ Este es el **primer circuito** que incluye una señal **rst** que permite hacer 
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
 
