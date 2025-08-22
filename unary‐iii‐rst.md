@@ -33,13 +33,9 @@ Este circuito es un contador unario de 3 marcas, similar a [unary-iii](https://g
 
 # Ruta de datos y control
 
-En este figura se muestra el esquema del circuito, para entender **su esencia**. La idea general es que hay dos elementos de control (las puertas AND) que permiten la interconexión entre los biestables, aunque debido al **principio de la AND transparente** la ANDs de la izquierda se ha simplificado
-
-La **señal de reset**, modificada mediante la NOT que no se muestra en el esquema, es la que controla directamente a estos elementos. La genera el circuito de control
+El esquema del circuito es similar al de [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst) pero añadiendo un nuevo biestable y una nueva **AND** de control
     
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/ruta-datos-control-1.svg)  
-
-La clave del reset es que esta señal de control es **la misma** para ambos elementos, a diferencia de los circuitos anteriores que se usaban 2 señales de control
 
 # Microórden Reset
 
