@@ -10,7 +10,7 @@
 
 # Ficha: Contador unario de 3 marcas con reset
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/unary-ii-rst.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/unary-iii-rst.svg)  
 
 # Descargas
 
