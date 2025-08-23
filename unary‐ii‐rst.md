@@ -10,6 +10,7 @@
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Microorden Reset](#micro%C3%B3rden-reset)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
