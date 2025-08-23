@@ -63,6 +63,16 @@ En el **ciclo j** se suelta el pulsador, por lo que en el siguiente ciclo (j+1) 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/estado-1.svg)  
 
+# Diagrama de estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/diagrama-estado.svg)  
+
+En el diagrama se muestran los 3 estados de cuenta, que comienzan en el **estado inicial** `00`, luego `10` y finalmente `111`. La cuenta se produce con normalidad mientras el botón de **reset** NO esté apretado (rst=0). O lo que es lo mismo, mientras la señal de `ena` esté a `1`. En cualquier momento al apretar el botón de reset (rst=1) y con la llegada de un flanco de reloj, se evolucional al **estado inicial** `00`
+
+Nos fijamos que hay **2 estados estables**. Uno es el estado final MAX (`11`), en el que permanece ahí hasta que se haga un reset. El otro es el estado inicial, en el que permanece siempre que esté apretado el botón de reset. Sólo al soltarlo (rst=0) es cuando se evoluciona al estado siguiente
+
+En este diagrama se aprecia la posiblidad de **realizar repeticiones**, pasando varias veces por los estados. Por ejemplo, cada vez que se llega al estado final `11`, y se aprieta el pulsador de reset, el sistema comienza desde `00`, completando una vuelta completa. Es decir, que volverá a pasar de nuevo por todos los estados. Esta es la propiedad fundamental para realizar circuitos que puedan **repetir acciones**
+
 # Cronograma
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
