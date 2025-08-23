@@ -1,8 +1,14 @@
 🚧 TODO 🚧
 - [ ] unary-mod3: Contador unario modulo 3 (2 marcas)
 - [ ] unary-mod4: Contador unario modulo 4 (3 marcas)
-- [ ] unary-modN: Contador unario módulo N (N+1 marcas)
-- [ ] unary-mod2: Contador unario módulo 2 (1 marca). Divisor %2!
+- [ ] unary-mod2: Contador unario módulo 2 (1 marca). Divisor %2! sysdiv-2
+- [ ] ¿Corazon divisor %2? ¿ENCAPSULACION? Tal vez nos sirva para usar con el multiplexor... pensar...
+- [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
+- Introducción del multiplexor, para realizr el reset, en los siguientes circuitos
+- [ ] leds exclusivos: o uno u otro. ¿Cómo llamarlo? ¿Sirena? ¿Secuencia alternante manual de 2 leds?. Pulsador ->O1 -> not > O2
+- [ ] Habilitacion excluyente de dos canales. not + 2 ands. Preludio al mux
+- [ ] Implementación del mux: circuito anterior con una puerta or
+- [ ] PRINCIPIO DE ENCAPSULACION!! MUX!!!
 - [ ] Igual es buen momento para introducir los biestables del sistema con reset. Para ello hay que introducir primero el multiplexor de 1-bit
 - [ ] divfreq2: Divisor de frecuencia entre 2! (es el mismo circuito unary-mod2). Aplicación de los contadores módulo N
 - [ ] divfreq3
