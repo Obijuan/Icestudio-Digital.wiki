@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
@@ -43,6 +44,10 @@ El circuito de control general la **microórden de reset** que llega como **ena*
 La evolución del estado es similar a la del circuito [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst), pero con un biestable más, por lo que la cuenta que realiza es `000`, `100`, `110` y `111`. Al apretar el pulsador de reset se vuelve al estado `000`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/estado-1.svg)  
+
+# Diagrama de estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-rst/diagrama-estados.svg)  
 
 # Cronograma
 
