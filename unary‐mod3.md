@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Contador unario módulo 3
 
@@ -35,6 +36,10 @@ El contador unario de 2 marcas tiene la señal **MAX** que indica cuándo se ha 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/ruta-datos-control.svg)  
 
 Es gracias a esta **señal de feedback** por lo que el circuito vuelve a su estado inicial y se realizan las **repeticiones**
+
+# Evolución del estado
+
+
 
 🚧 TODO 🚧
 
