@@ -5,6 +5,9 @@
 # Contenido
 
 * [Ficha: Contador unario módulo 3](#ficha-contador-unario-m%C3%B3dulo-3)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 
 # Ficha: Contador unario módulo 3
 
@@ -25,11 +28,12 @@ De hecho, este circuito es muy parecido a [unary-ii-rst](https://github.com/Obij
 
 Debido a esto, este es el **primer circuito** que está **constantemente en funcionando**. Y NUNCA PARA, hasta que no se quite la alimentación
 
+# Ruta de datos y control
+
 
 
 🚧 TODO 🚧
 
-*  (2 marcas)
 
 
 
