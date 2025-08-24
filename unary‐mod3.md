@@ -17,6 +17,16 @@
 
 # Descripción
 
+Este circuito es un contador unario de **2 marcas**, que realiza la cuenta que ya conocemos: `00`, `10` y `11`. PERO tiene la particularidad de que vuelve automáticamente a la cuenta `00` tras llegar a su valor máximo `11`. Es decir, que es un contador que está **contando continuamente**, pero volviendo siempre al principio. Este tipo de contadores reciben el nombre de **contadores módulo N**, siendo N en número de estados por los que pasa el contador. En este circuito el circuito es **módulo 3**, ya que pasa por 3 cuentas diferentes: `00` (inicial), `10` y `11`(valor máximo)
+
+¿Qué es lo que hace que el contador vuelve al comienzo al alcanzar el valor máximo? Utilizamos la señal **MAX** del contador, que es la que sale del biestable de más a la derecha, para realizar el **RESET** del circuito
+
+De hecho, este circuito es muy parecido a [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst), pero la señal de reset se obtiene **del propio circuito** en vez de llegar el exterior. Ahora el reset se realiza automáticamente, cada vez que se alcanza el valor máximo, en vez de hacerse de manera manual
+
+Debido a esto, este es el **primer circuito** que está **constantemente en funcionando**. Y NUNCA PARA, hasta que no se quite la alimentación
+
+
+
 🚧 TODO 🚧
 
 *  (2 marcas)
