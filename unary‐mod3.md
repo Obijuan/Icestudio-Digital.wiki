@@ -39,7 +39,9 @@ Es gracias a esta **señal de feedback** por lo que el circuito vuelve a su esta
 
 # Evolución del estado
 
+La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada 3 ciclos de reloj: `00`, `10` y `11`
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/estado-1.svg)  
 
 🚧 TODO 🚧
 
