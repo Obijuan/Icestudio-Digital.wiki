@@ -9,6 +9,8 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
+
 
 # Ficha: Contador unario módulo 3
 
@@ -42,6 +44,14 @@ Es gracias a esta **señal de feedback** por lo que el circuito vuelve a su esta
 La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada 3 ciclos de reloj: `00`, `10` y `11`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/estado-1.svg)  
+
+# Diagrama de estado
+
+Las transiciones del estado se producen **en cada ciclo**, por eso no se pone la señal que genera esta transición. El diagrama de estados forma un **bucle espacial**, en el que se pasa de un estado al siguiente en cada ciclo, y del último se vuelve al primero
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/diagrama-estados.svg)  
+
+Viendo este diagrama comprendemos perfectamente que el estado del circuito nunca para, y que está dando vueltas constantemente, a la velocidad del reloj del sistema. Se trata de un **diagrama de estados cerrado**, que da vueltas sobre sí mismo
 
 🚧 TODO 🚧
 
