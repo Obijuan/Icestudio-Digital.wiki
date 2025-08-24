@@ -30,7 +30,11 @@ Debido a esto, este es el **primer circuito** que está **constantemente en func
 
 # Ruta de datos y control
 
+El contador unario de 2 marcas tiene la señal **MAX** que indica cuándo se ha alcanzado su valor máximo. Esta señal es la que se introduce en el **circuito de contol** para generar la microórden de **RESET** (en realidad la de enable, que es su negada) y esta es la que se **realimenta** en el propio circuito para provocar su vuelta al estado inicial
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/ruta-datos-control.svg)  
+
+Es gracias a esta **señal de feedback** por lo que el circuito vuelve a su estado inicial y se realizan las **repeticiones**
 
 🚧 TODO 🚧
 
