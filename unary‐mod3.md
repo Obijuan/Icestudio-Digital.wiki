@@ -109,7 +109,10 @@ Este es el **primer circuito** que incluye una señal **rst** que permite hacer 
 
 
 
-
+🚧 TODO 🚧
+* Contador modulo N --> N-1 marcas (biestables)
+* Generación de señales PERIÓDICAS!
+* Efecto visual en los LEDs!!
 
 
 
