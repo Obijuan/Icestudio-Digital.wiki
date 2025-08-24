@@ -19,7 +19,7 @@
 
 🚧 TODO 🚧
 
-* unary-mod3: Contador unario modulo 3 (2 marcas)
-* Recursos: 4 LC, 3 IO
+*  (2 marcas)
+
 
 
