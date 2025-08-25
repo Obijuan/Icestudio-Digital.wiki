@@ -117,11 +117,21 @@ Para el caso del **contador unario módulo 3** la señal `b1` está 2 ciclos a `
 
 # Ciclo de trabajo
 
+Todas las señales periódicas tiene un parámetro que ya conocemos: su **periodo**: Es el número de ciclos que tarda la señal en **repetirse**. Pero las señales periódicas tienen otro parámetro muy importante: **el ciclo de trabajo**. Este parámetro nos indica el porcentaje de tiempo que la señal está a `1`. Es decir, dentro de un periodo, cuánto tiempo está la señal a `1`
+
+El **ciclo de trabajo** nos indica la cantidad de **energía** que transmite la señal periódica. Hay dos casos extremos. Uno es cuando la señal NO está ningún ciclo a `0`. Esto sólo ocurre con la señal constante `0`, que por definición NO es periódica. El otro caso extremo es si la señal está todo el rato a `1`, que en este caso se trata de la señal constante `1`, y que tampoco es una señal periódica
+
+Pero sí pueden ocurrir el resto de casos. Para una señal de periodo N, puede ocurrir que la señal está N-1 ciclos a '1', y el restante a `0`, o la mitad de los ciclos a `1` (N/2) y la otra mitad a `0`, o cualquier otra posibilidad.
+
+En cualquiera de los casos, **cuanto mayor es el ciclo de trabajo**, mayor es la energía que porta esta señal digital
+
+El **ciclo de trabajo** de una **señal de periodo N ciclos**, se define como la división entre la cantidad de ciclos que está la señal a `1` dividido entre la cantidad todal de ciclos (N)
+
+$$(Ciclo trabajo)W=frac{Ciclos a 1}{N}$$  
 
 
 🚧 TODO 🚧
 
-* 
 
 # Recursos
 
