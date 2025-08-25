@@ -76,6 +76,25 @@ En la captura se comprueba que efectivamente las señales son periódicas, debid
 
 # Contadores módulo N
 
+Este circuito es un **contador unario** de **2 marcas**, que realiza la cuenta que ya conocemos: 
+
+* Ciclo 0: 
+* Ciclo 1: 🟢
+* Ciclo 2: 🟢🟢
+
+Vemos que para realizar esta cuenta el circuito pasa por 3 estados: `00`, `10` y `11`
+
+Definimos un **contador módulo N** como aquel que pasa por **N estados** y los repite indefinidamente
+
+Como este circuito es **módulo 3**, significa que pasa por 3 estados y los repite periódicamente: `00`, `10`, `11`, `00`, `10`, `11`... También nos fijamos que este contador módulo 3 está implementando como un contador unario de 2 marcas
+
+Esta es una **regla general**:
+
+> Un contador unario módulo N tiene N-1 marcas (N-1 biestables)
+> Un contador unario de M marcas nos permite implementar un contador unario módulo M+1
+
+El **número de estados** (N) siempre es **una unidad mayor que la cantidad de marcas**, debido al hecho de que en el sistema unario el número 0 (estado 0) se representa como la ausencia de marcas
+
 🚧 TODO 🚧
 
 # Recursos
