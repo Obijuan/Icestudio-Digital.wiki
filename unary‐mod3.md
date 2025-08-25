@@ -138,7 +138,15 @@ La señal `b1` tiene **más energía** que la señal `b0`
 
 # Visualización en los LEDs
 
+Cuando se prueba el circuito, y dado que las señales `b1` y `b0` son "muy rápidas", nuestro ojo lo que ve es que los dos LEDs están encendidos. PERO, la señal `b1` transmite más energía al LED que la `b0` dado que su ciclo de trabajo es mayor (66.6% frente al 33.3%)
 
+Debido a esto ambas señales no se ven iguales en los leds, sino que `b1` luce con un poco más de intensidad. Esta diferencia depende del LED utilizado. En los leds de la placa AP-LED8-THT, esta diferencia se aprecia muy poco porque se han usado leds de alta intensidad, que son muy eficientes, y con muy poca energía lucen mucho. Por ello no se aprecia bien la diferencia
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/resultado.svg)  
+
+Sin embargo, si se usan otros LEDs sí se aprecia mejor. Por ejemplo, si usamos los LEDs integrados en la placa Alhambra-II, por ejemplo LED0 y LED1, se aprecia un poco más esta diferencia de intensidad (aunque en la foto no se aprecia demasiado)
+
+(Foto)  
 
 🚧 TODO 🚧
 
