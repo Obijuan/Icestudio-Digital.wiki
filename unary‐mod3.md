@@ -90,6 +90,7 @@ Como este circuito es **módulo 3**, significa que pasa por 3 estados y los repi
 
 Esta es una **regla general**:
 
+> [!IMPORTANT]
 > Un contador unario módulo N tiene N-1 marcas (N-1 biestables)
 > Un contador unario de M marcas nos permite implementar un contador unario módulo M+1
 
