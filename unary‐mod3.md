@@ -61,11 +61,11 @@ Viendo este diagrama comprendemos perfectamente que el estado del circuito nunca
 
 # Cronograma
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/cronograma.svg)  
 
 # Medición con el analizador lógico
+
+🚧 TODO 🚧
 
 En esta primera medición se muestra lo que ocurre en los primeros ciclos tras el **Bit-Bang**. El comportamiento es el mismo que el circuito [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii): un contador unario de 2 marcas, que pasa por los estados `00`, `10` y `11`, donde alcanza su valor máximo
 
