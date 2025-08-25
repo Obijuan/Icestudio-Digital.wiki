@@ -13,6 +13,7 @@
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Contadores módulo N](#contadores-m%C3%B3dulo-n)  
+* [Señales periódicas](#se%C3%B1ales-peri%C3%B3dicas)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
