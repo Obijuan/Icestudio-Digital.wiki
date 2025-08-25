@@ -92,6 +92,8 @@ Esta es una **regla general**:
 
 > [!IMPORTANT]
 > Un contador unario módulo N tiene N-1 marcas (N-1 biestables)
+
+> [!IMPORTANT]
 > Un contador unario de M marcas nos permite implementar un contador unario módulo M+1
 
 El **número de estados** (N) siempre es **una unidad mayor que la cantidad de marcas**, debido al hecho de que en el sistema unario el número 0 (estado 0) se representa como la ausencia de marcas
@@ -131,7 +133,6 @@ Este es el **primer circuito** que incluye una señal **rst** que permite hacer 
 
 
 🚧 TODO 🚧
-* Contador modulo N --> N-1 marcas (biestables)
 * Generación de señales PERIÓDICAS!
 * Efecto visual en los LEDs!!
 
