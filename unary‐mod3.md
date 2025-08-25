@@ -135,6 +135,10 @@ En esta figura se muestran gráficamente los ciclos de trabajo de las dos señal
 
 La señal `b1` tiene **más energía** que la señal `b0`
 
+# Visualización en los LEDs
+
+
+
 🚧 TODO 🚧
 
 
