@@ -98,6 +98,8 @@ Esta es una **regla general**:
 
 El **número de estados** (N) siempre es **una unidad mayor que la cantidad de marcas**, debido al hecho de que en el sistema unario el número 0 (estado 0) se representa como la ausencia de marcas
 
+# Señales periódicas
+
 🚧 TODO 🚧
 
 # Recursos
