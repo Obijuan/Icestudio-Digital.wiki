@@ -101,7 +101,26 @@ El **número de estados** (N) siempre es **una unidad mayor que la cantidad de m
 
 # Señales periódicas
 
+Con este circuito ha resuelto el **problema de la cuenta única**, introducido en [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n#problemas-a-resolver). La cuenta ya no es única, es decir, NO SE REALIZA UNA ÚNICA VEZ, sino que se realiza REPETIDAMENTE
+
+Debido a esto, este es el **primer circuito** que **genera señales periódicas**. Basta con mirar la salida de sus biestables. Como el estado es periódico, cada una de estas señales sigue un patrón periódico. La señal `b1` (la del biestable de la izquierda) sigue este patrón: `0`, `1`, `1`... que se repite periódicamente. La señal `b0` (biestable de la derecha) tiene este otro patrón periódico: `0`, `0`, `1`
+
+Ambas señales son **periódicas**, con un periodo de **3 ciclos**, que es igual a su módulo. Esto nos permite describir esta otra regla general:
+
+> [!IMPORTANT]
+> Las señales generadas por el estado de un contador unario **módulo N** son periódicas, y tienen un periodo de **N ciclos**
+
+Todas las señales que salen del estado son periódicas, y tienen el mismo periodo N. En lo que se diferencian es en la cantidad de ciclos que está la señal a `1` y `0`
+
+Para el caso del **contador unario módulo 3** la señal `b1` está 2 ciclos a `1`, mientras que la señal `b0` sólo está 1 ciclo a uno
+
+# Ciclo de trabajo
+
+
+
 🚧 TODO 🚧
+
+* 
 
 # Recursos
 
