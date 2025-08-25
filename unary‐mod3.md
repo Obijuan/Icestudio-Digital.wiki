@@ -15,6 +15,7 @@
 * [Contadores módulo N](#contadores-m%C3%B3dulo-n)  
 * [Señales periódicas](#se%C3%B1ales-peri%C3%B3dicas)  
 * [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Visualización en los LEDs](#visualizaci%C3%B3n-en-los-leds)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
