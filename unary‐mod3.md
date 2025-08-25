@@ -66,29 +66,23 @@ En el cronograma se aprecia cómo las señales D7 y D6 son **periódicas**. Se m
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/cronograma.svg)  
 
 # Medición con el analizador lógico
+ 
+Debido a que este circuito genera señales periódicas, NO ES NECESARIO comenzar la captura en el **BIT-BANG**. Por tanto NO NECESITAMOS la señal `time0`. Basta con utilizar alguna de las dos señales de estado. En el pantallazo se ha utilizado el flanco de bajada de la señal `b1` para comenzar la captura
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/meassure-01.png)  
 
-En esta primera medición se muestra lo que ocurre en los primeros ciclos tras el **Bit-Bang**. El comportamiento es el mismo que el circuito [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii): un contador unario de 2 marcas, que pasa por los estados `00`, `10` y `11`, donde alcanza su valor máximo
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-1.png)  
-
-En esta medición se muestra lo que ocurre cuando se aprieta el pulsador de reset `RST`. Comprobamos que se pasa al estado inicial `00`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-2.png)  
-
-En la última medición observamos lo que ocurre al soltar el botón de reset: la cuenta comienza
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-rst/measure-3.png)  
+En la captura se comprueba que efectivamente las señales son periódicas, debido a que el estado se repite cíclicamente. Se ha añadido un contador de ciclos de reloj, que comienza en 0, pero NO significa que sea el ciclo 0, sino el primer ciclo a partir de la captura (y la captura se ha elegido para que sea similar a lo que ocurre en el ciclo 0 del Bit-Bang)
 
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  IO      |  3       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
+
+🚧 TODO 🚧
 
 Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
 
