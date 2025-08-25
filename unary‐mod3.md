@@ -127,7 +127,7 @@ En cualquiera de los casos, **cuanto mayor es el ciclo de trabajo**, mayor es la
 
 El **ciclo de trabajo** de una **señal de periodo N ciclos**, se define como la división entre la cantidad de ciclos que está la señal a `1` dividido entre la cantidad todal de ciclos (N)
 
-$$(Ciclo_trabajo)W=\frac{Ciclos_a_1}{N}$$  
+$$(Ciclo\,trabajo)W=\frac{Ciclos\,a\,1}{N}$$  
 
 
 🚧 TODO 🚧
