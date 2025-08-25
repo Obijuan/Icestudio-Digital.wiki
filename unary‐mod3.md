@@ -61,6 +61,8 @@ Viendo este diagrama comprendemos perfectamente que el estado del circuito nunca
 
 # Cronograma
 
+En el cronograma se aprecia cómo las señales D7 y D6 son **periódicas**. Se muestra su funcionamiento desde el ciclo 0, pero en realidad esto se propaga hasta el infinito, hasta que la alimentación se quite. El que las señales sean periódicas es debido a que su **estado** se repite, debido a la señal de **feedback**
+
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/cronograma.svg)  
 
 # Medición con el analizador lógico
