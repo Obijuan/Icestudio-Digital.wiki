@@ -73,6 +73,10 @@ Debido a que este circuito genera señales periódicas, NO ES NECESARIO comenzar
 
 En la captura se comprueba que efectivamente las señales son periódicas, debido a que el estado se repite cíclicamente. Se ha añadido un contador de ciclos de reloj, que comienza en 0, pero NO significa que sea el ciclo 0, sino el primer ciclo a partir de la captura (y la captura se ha elegido para que sea similar a lo que ocurre en el ciclo 0 del Bit-Bang)
 
+# Contadores módulo N
+
+🚧 TODO 🚧
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
