@@ -129,6 +129,11 @@ El **ciclo de trabajo** de una **señal de periodo N ciclos**, se define como la
 
 $$(Ciclo\ trabajo)W=\frac{Ciclos\ a\ 1}{N}=\frac{T_1}{N}$$  
 
+En esta figura se muestran gráficamente los ciclos de trabajo de las dos señales generadas en el circuito **unary-mod3**: `b1` y `b0`
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/ciclo-trabajo-01.svg)  
+
+La señal `b1` tiene **más energía** que la señal `b0`
 
 🚧 TODO 🚧
 
@@ -166,7 +171,6 @@ Este es el **primer circuito** que incluye una señal **rst** que permite hacer 
 
 
 🚧 TODO 🚧
-* Generación de señales PERIÓDICAS!
 * Efecto visual en los LEDs!!
 
 
