@@ -159,14 +159,15 @@ Sin embargo, si se usan otros LEDs sí se aprecia mejor. Por ejemplo, si usamos 
 
 * **Señal de Feedback** (Realimentación): Es una señal generada en la ruta de datos que se vuelve a inyectar en el propio circuito, bien directamente o bien modificándola. Permite usar señales del circuito para controlar su comportamiento
 * **Este es el primer circuito en usar una señal de feedback**
-* 
+* **Repeticiones**: Cuando el circuito vuelve a su estado inicial y comienza a funcionar como si acabase de arrancar
+* **Este es el primer circuito que realiza repeticiones automáticamente**. Estas repeticiones se realizan gracias a la señal de Feedback
+* **Señal periódica**: Es aquella que tiene un patrón que se repite transcurrido un tiempo fijo denominado **periodo** (que lo medimos en ciclos)
+* **Este es el primer circuito en generar una señal periódica**. Es debido a que su estado se repite
+* Este circuito resuelve el problema de la **cuenta única**. Ahora la cuenta de 0 a 2 (en unario) se repite todo el rato
+* **Periodo**: Son los ciclos que tarda una señal en repetirse
+* **Ciclo de trabajo**: Es la división entre el número de ciclos que la señal está a `1` (en un periodo) dividido entre el periodo. Nos da información sobre la cantidad de energía que tiene la señal periódica (en cada periodo)
+* **Contador módulo N**: Es un contador que tiene N estados que se repiten. Cuando la cuenta alcanza su valor máximo, vuelve de nuevo al estado inicial
 
-🚧 TODO 🚧
-
-Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
-
-* **Microórden**: Señal de salida del **circuito de control**, que se usa para gobernar los elmementos de control de la ruta de datos
-* **Micrórden de Reset**: Señal, en lógica positiva, que lleva a todos los biestables de la ruta de datos a **su estado inicial**
 
 # Enlaces
 
