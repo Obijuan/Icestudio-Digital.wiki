@@ -46,14 +46,14 @@ El diagrama de estados es cíclico, porque es un contador módulo 4. Al llegar a
 
 # Cronograma
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/cronograma.svg)  
 
-En el cronograma se aprecia cómo las señales D7 y D6 son **periódicas**. Se muestra su funcionamiento desde el ciclo 0, pero en realidad esto se propaga hasta el infinito, hasta que la alimentación se quite. El que las señales sean periódicas es debido a que su **estado** se repite, debido a la señal de **feedback**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/cronograma.svg)  
+Se observa cómo las 3 señales que salen del estado son **periódicas**
 
 # Medición con el analizador lógico
  
+🚧 TODO 🚧
+
 Debido a que este circuito genera señales periódicas, NO ES NECESARIO comenzar la captura en el **BIT-BANG**. Por tanto NO NECESITAMOS la señal `time0`. Basta con utilizar alguna de las dos señales de estado. En el pantallazo se ha utilizado el flanco de bajada de la señal `b1` para comenzar la captura
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/meassure-01.png)  
