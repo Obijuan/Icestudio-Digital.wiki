@@ -5,9 +5,19 @@
 # Contenido
 
 * [Ficha: Divisor del reloj del sistema entre 2](#ficha-divisor-del-reloj-del-sistema-entre-2)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Divisor del reloj del sistema entre 2
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.svg)  
+
+# Descargas
+
+* **Circuito Icestudio**: [sysdiv-2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.png?raw=true))  
+
+# Descripción
 
 🚧 TODO 🚧
 
