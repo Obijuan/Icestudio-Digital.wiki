@@ -146,10 +146,7 @@ Debido a esto ambas señales no se ven iguales en los leds, sino que `b1` luce c
 
 Sin embargo, si se usan otros LEDs sí se aprecia mejor. Por ejemplo, si usamos los LEDs integrados en la placa Alhambra-II, por ejemplo LED0 y LED1, se aprecia un poco más esta diferencia de intensidad (aunque en la foto no se aprecia demasiado)
 
-(Foto)  
-
-🚧 TODO 🚧
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/resultado-2.svg)  
 
 # Recursos
 
