@@ -39,6 +39,8 @@
 
 # Diagrama de estado
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/diagrama-estados.svg)  
+
 🚧 TODO 🚧
 
 🚧 TODO 🚧
