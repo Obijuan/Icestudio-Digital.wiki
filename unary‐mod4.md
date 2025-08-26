@@ -12,6 +12,8 @@
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
+
 
 # Ficha: Contador unario módulo 4
 
@@ -52,17 +54,12 @@ Se observa cómo las 3 señales que salen del estado son **periódicas**
 
 # Medición con el analizador lógico
  
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/meassure-01.png)  
 
-Debido a que este circuito genera señales periódicas, NO ES NECESARIO comenzar la captura en el **BIT-BANG**. Por tanto NO NECESITAMOS la señal `time0`. Basta con utilizar alguna de las dos señales de estado. En el pantallazo se ha utilizado el flanco de bajada de la señal `b1` para comenzar la captura
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/meassure-01.png)  
-
-En la captura se comprueba que efectivamente las señales son periódicas, debido a que el estado se repite cíclicamente. Se ha añadido un contador de ciclos de reloj, que comienza en 0, pero NO significa que sea el ciclo 0, sino el primer ciclo a partir de la captura (y la captura se ha elegido para que sea similar a lo que ocurre en el ciclo 0 del Bit-Bang)
+# Ciclo de trabajo
 
 🚧 TODO 🚧
 
-* Cuenta de 0 a 3 (iii). Tiene 4 estados
 
 
 
