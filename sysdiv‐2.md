@@ -33,6 +33,10 @@
 # Evolución del estado
 
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/estado-1.svg)  
+
+🚧 TODO 🚧
 * Dividor de frecuencia entre 2
 * Contador unario modulo 2 (1 marca)
 * Contador binario de 1 bit
