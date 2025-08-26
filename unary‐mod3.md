@@ -18,6 +18,7 @@
 * [Visualización en los LEDs](#visualizaci%C3%B3n-en-los-leds)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
+* [Importancia del circuito](#importancia-del-circuito)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
 * [Licencia](#licencia) 
