@@ -10,6 +10,15 @@
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
+
 
 # Ficha: Divisor del reloj del sistema entre 2
 
@@ -42,6 +51,60 @@
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/diagrama-estados.svg)  
 
 🚧 TODO 🚧
+
+# Cronograma
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/cronograma.svg)  
+
+Se observa cómo las 3 señales que salen del estado son **periódicas**
+
+# Medición con el analizador lógico
+ 
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/meassure-01.png)  
+
+# Ciclo de trabajo
+
+🚧 TODO 🚧
+
+Al ser un contador módulo 4, el periodo es 4. El ciclo de trabajo de las diferentes señales es de 3/4, 2/4 y 1/4. Que se corresponde con los porcentajes 75%, 50% y 25%
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/ciclo-trabajo-01.svg)  
+
+
+# Recursos
+
+🚧 TODO 🚧
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario módulo 3, de 2 marcas
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
 🚧 TODO 🚧
 * Dividor de frecuencia entre 2
