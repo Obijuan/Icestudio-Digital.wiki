@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Divisor del reloj del sistema entre 2](#ficha-divisor-del-reloj-del-sistema-entre-2)  
 
 # Ficha: Divisor del reloj del sistema entre 2
 
