@@ -168,6 +168,9 @@ Sin embargo, si se usan otros LEDs sí se aprecia mejor. Por ejemplo, si usamos 
 * **Ciclo de trabajo**: Es la división entre el número de ciclos que la señal está a `1` (en un periodo) dividido entre el periodo. Nos da información sobre la cantidad de energía que tiene la señal periódica (en cada periodo)
 * **Contador módulo N**: Es un contador que tiene N estados que se repiten. Cuando la cuenta alcanza su valor máximo, vuelve de nuevo al estado inicial
 
+# Importancia del circuito
+
+Este circuito ha resuelto el **problema de la cuenta única**, lo que nos permite generar un contador **que NO se detiene nunca**, y que repite su cuenta indefinidamente. Esta característica nos permite generar **señales periódicas**, que son la clave para la **temporización**
 
 # Enlaces
 
