@@ -1,5 +1,4 @@
 🚧 TODO 🚧
-- [ ] unary-mod3: Contador unario modulo 3 (2 marcas)
 - [ ] unary-mod4: Contador unario modulo 4 (3 marcas)
 - [ ] unary-mod2: Contador unario módulo 2 (1 marca). Divisor %2! sysdiv-2
 - [ ] ¿Corazon divisor %2? ¿ENCAPSULACION? Tal vez nos sirva para usar con el multiplexor... pensar...
