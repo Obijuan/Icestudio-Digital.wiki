@@ -23,6 +23,7 @@
 
 * Dividor de frecuencia entre 2
 * Contador unario modulo 2 (1 marca)
+* Contador binario de 1 bit
 * Contador "degenerado"
 * Realimentación: Estado siguiente, estado actual. Estructura muy habitual, que usaremos mucho...
 
