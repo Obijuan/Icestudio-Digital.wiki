@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Ruta de datos y control](#ruta-de-datos-y-control)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 # Ficha: Divisor del reloj del sistema entre 2
 
@@ -26,7 +27,10 @@
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/ruta-datos-control.svg)  
 
+
+# Evolución del estado
 
 🚧 TODO 🚧
 * Dividor de frecuencia entre 2
