@@ -6,3 +6,5 @@
 
 🚧 TODO 🚧
 
+* Recursos: 5, 4
+* Cuenta de 0 a 3 (iii). Tiene 4 estados
