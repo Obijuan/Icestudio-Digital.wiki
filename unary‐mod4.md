@@ -34,13 +34,13 @@ Es similar a la del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-D
 
 # Evolución del estado
 
-🚧 TODO 🚧
+La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada 4 ciclos de reloj: `000`, `100`, `110` y `111`
 
-La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada 3 ciclos de reloj: `00`, `10` y `11`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/estado-1.svg)  
 
 # Diagrama de estado
+
+🚧 TODO 🚧
 
 Las transiciones del estado se producen **en cada ciclo**, por eso no se pone la señal que genera esta transición. El diagrama de estados forma un **bucle espacial**, en el que se pasa de un estado al siguiente en cada ciclo, y del último se vuelve al primero
 
