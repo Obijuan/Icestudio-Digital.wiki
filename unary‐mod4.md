@@ -40,15 +40,13 @@ La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada 4 ciclos d
 
 # Diagrama de estado
 
-🚧 TODO 🚧
+El diagrama de estados es cíclico, porque es un contador módulo 4. Al llegar a la cuenta máxima se retorna al estado inicial (en el siguiente ciclo de reloj)
 
-Las transiciones del estado se producen **en cada ciclo**, por eso no se pone la señal que genera esta transición. El diagrama de estados forma un **bucle espacial**, en el que se pasa de un estado al siguiente en cada ciclo, y del último se vuelve al primero
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/diagrama-estados.svg)  
-
-Viendo este diagrama comprendemos perfectamente que el estado del circuito nunca para, y que está dando vueltas constantemente, a la velocidad del reloj del sistema. Se trata de un **diagrama de estados cerrado**, que da vueltas sobre sí mismo
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/diagrama-estados.svg)  
 
 # Cronograma
+
+🚧 TODO 🚧
 
 En el cronograma se aprecia cómo las señales D7 y D6 son **periódicas**. Se muestra su funcionamiento desde el ciclo 0, pero en realidad esto se propaga hasta el infinito, hasta que la alimentación se quite. El que las señales sean periódicas es debido a que su **estado** se repite, debido a la señal de **feedback**
 
