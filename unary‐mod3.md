@@ -157,6 +157,10 @@ Sin embargo, si se usan otros LEDs sí se aprecia mejor. Por ejemplo, si usamos 
 
 # Conceptos nuevos
 
+* **Señal de Feedback** (Realimentación): Es una señal generada en la ruta de datos que se vuelve a inyectar en el propio circuito, bien directamente o bien modificándola. Permite usar señales del circuito para controlar su comportamiento
+* **Este es el primer circuito en usar una señal de feedback**
+* 
+
 🚧 TODO 🚧
 
 Este es el **primer circuito** que incluye una señal **rst** que permite hacer un **Reset manual del circuito**. En circuitos previos se producía un reset, pero NO a partir de una única señal de reset
