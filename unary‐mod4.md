@@ -8,3 +8,6 @@
 
 * Recursos: 5, 4
 * Cuenta de 0 a 3 (iii). Tiene 4 estados
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/unary-mod4.svg)  
+
