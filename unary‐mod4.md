@@ -90,22 +90,7 @@ Si los LEDs que encendemos son los verdes (LED0, LED1 y LED2), sí que se apreci
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Señal de Feedback** (Realimentación): Es una señal generada en la ruta de datos que se vuelve a inyectar en el propio circuito, bien directamente o bien modificándola. Permite usar señales del circuito para controlar su comportamiento
-* **Este es el primer circuito en usar una señal de feedback**
-* **Repeticiones**: Cuando el circuito vuelve a su estado inicial y comienza a funcionar como si acabase de arrancar
-* **Este es el primer circuito que realiza repeticiones automáticamente**. Estas repeticiones se realizan gracias a la señal de Feedback
-* **Señal periódica**: Es aquella que tiene un patrón que se repite transcurrido un tiempo fijo denominado **periodo** (que lo medimos en ciclos)
-* **Este es el primer circuito en generar una señal periódica**. Es debido a que su estado se repite
-* Este circuito resuelve el problema de la **cuenta única**. Ahora la cuenta de 0 a 2 (en unario) se repite todo el rato
-* **Periodo**: Son los ciclos que tarda una señal en repetirse
-* **Ciclo de trabajo**: Es la división entre el número de ciclos que la señal está a `1` (en un periodo) dividido entre el periodo. Nos da información sobre la cantidad de energía que tiene la señal periódica (en cada periodo)
-* **Contador módulo N**: Es un contador que tiene N estados que se repiten. Cuando la cuenta alcanza su valor máximo, vuelve de nuevo al estado inicial
-
-# Importancia del circuito
-
-Este circuito ha resuelto el **problema de la cuenta única**, lo que nos permite generar un contador **que NO se detiene nunca**, y que repite su cuenta indefinidamente. Esta característica nos permite generar **señales periódicas**, que son la clave para la **temporización**
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario módulo 3, de 2 marcas
 
 # Enlaces
 
@@ -121,17 +106,6 @@ Este circuito ha resuelto el **problema de la cuenta única**, lo que nos permit
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
-🚧 TODO 🚧
-* Efecto visual en los LEDs!!
-
-
-
-
-
-
-🚧 TODO 🚧
 
 
 
