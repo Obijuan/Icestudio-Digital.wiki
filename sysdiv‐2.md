@@ -7,6 +7,7 @@
 * [Ficha: Divisor del reloj del sistema entre 2](#ficha-divisor-del-reloj-del-sistema-entre-2)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Ruta de datos y control](#ruta-de-datos-y-control)  
 
 # Ficha: Divisor del reloj del sistema entre 2
 
@@ -21,6 +22,13 @@
 
 🚧 TODO 🚧
 
+# Ruta de datos y control
+
+🚧 TODO 🚧
+
+
+
+🚧 TODO 🚧
 * Dividor de frecuencia entre 2
 * Contador unario modulo 2 (1 marca)
 * Contador binario de 1 bit
