@@ -4,8 +4,11 @@
 
 # Contenido
 
+
+# Ficha: Divisor del reloj del sistema entre 2
+
+
 🚧 TODO 🚧
 
-* Recursos 3, 2
 
 
