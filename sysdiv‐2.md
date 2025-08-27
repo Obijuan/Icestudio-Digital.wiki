@@ -59,9 +59,9 @@ Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a 
 
 # Diagrama de estado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/diagrama-estados.svg)  
+En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/diagrama-estados.svg)  
 
 # Cronograma
 
