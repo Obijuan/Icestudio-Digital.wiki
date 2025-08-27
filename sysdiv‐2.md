@@ -86,11 +86,15 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
+# Principio general de división
+
+* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
+
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-No hay conceptos nuevos en este circuito. Es una extensión del contador unario módulo 3, de 2 marcas
+* **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
+* **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
+* **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
 
 # Enlaces
 
@@ -105,15 +109,6 @@ No hay conceptos nuevos en este circuito. Es una extensión del contador unario 
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-🚧 TODO 🚧
-* Dividor de frecuencia entre 2
-* Contador unario modulo 2 (1 marca)
-* Contador binario de 1 bit
-* Contador "degenerado"
-* Realimentación: Estado siguiente, estado actual. Estructura muy habitual, que usaremos mucho...
 
 
 
