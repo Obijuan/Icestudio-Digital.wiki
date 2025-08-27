@@ -52,7 +52,8 @@
 046. [unary-iii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90rst)  
 047. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)  
 048. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
-049. [sysdiv-2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv%E2%80%902)🚧  
+049. [sysdiv-2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv%E2%80%902)  
+050. [sysdiv-3](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv%E2%80%903)🚧  
 
 🚧 TODO 🚧  
 
