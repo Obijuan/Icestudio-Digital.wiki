@@ -77,21 +77,14 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
-
-Al ser un contador módulo 2, el periodo es 2. El ciclo de trabajo es del 50%, ya que la mitad del tiempo está la señal a `0`  y la otra mitad a `1`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/ciclo-trabajo-01.svg)  
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/ciclo-trabajo-01.svg)  
 
 # Recursos
 
-🚧 TODO 🚧
-
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  5       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
