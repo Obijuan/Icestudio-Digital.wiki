@@ -71,15 +71,15 @@ El periodo de la señal de salida es el **doble** del periodo del reloj. Es deci
 
 # Medición con el analizador lógico
  
-🚧 TODO 🚧
+En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/meassure-01.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/meassure-01.png)  
 
 # Ciclo de trabajo
 
 🚧 TODO 🚧
 
-Al ser un contador módulo 4, el periodo es 4. El ciclo de trabajo de las diferentes señales es de 3/4, 2/4 y 1/4. Que se corresponde con los porcentajes 75%, 50% y 25%
+Al ser un contador módulo 2, el periodo es 2. El ciclo de trabajo es del 50%, ya que la mitad del tiempo está la señal a `0`  y la otra mitad a `1`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/ciclo-trabajo-01.svg)  
 
