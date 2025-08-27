@@ -7,3 +7,4 @@
 🚧 TODO 🚧
 
 * sysdiv-2-phini: Divisor entre 2 con fase inicial
+* Circuito paramétrico que representa a dos circuitos diferentes, uno que genera la señal 01010101... y el otro la contraria: 10101010...
