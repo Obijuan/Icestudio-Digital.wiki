@@ -1,4 +1,6 @@
 🚧 TODO 🚧
+- [ ] sysdiv-2-phini: Divisor entre 2 con fase inicial
+- [ ] heart-sysdiv-2: Divisor entre 2 con fase inicial, encapsulado en un bloque corazón
 - [ ] sysdiv-3: Divisor entre 3
 - [ ] ¿Corazon divisor %2? ¿ENCAPSULACION? Tal vez nos sirva para usar con el multiplexor... pensar...
 - [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
