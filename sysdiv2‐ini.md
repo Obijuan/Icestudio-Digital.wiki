@@ -4,6 +4,11 @@
 
 # Contenido
 
+# Ficha: Divisor del reloj del sistema entre 2, con valor inicial
+
+
+
+
 🚧 TODO 🚧
 
 * sysdiv2-ini: Divisor entre 2 con valor en la fase inicial
