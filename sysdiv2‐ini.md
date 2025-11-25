@@ -64,6 +64,7 @@ El oscilador va dando vueltas. Según en la región que se encuentre la fase, la
 
 Las transiciones de un estado a otro de la señal se producen en las fases 0 y 180
 
+# Fase inicial
 
 🚧 TODO 🚧
 
