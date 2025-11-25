@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Osciladores y fase](#osciladores-y-fase)  
+* [Señal periódica digital](#se%C3%B1al-peri%C3%B3dica-digital)  
 * [Fase inicial](#fase-inicial)  
 
 
