@@ -79,7 +79,7 @@ En las siguientes páginas de la wiki iremos mostrando diferentes circuitos, com
 
 Vamos a continuar nuestro viaje. Es el momento de hacer el circuito **Hola mundo**: ax-bit1  
 
-| [CONTINUA POR AQUÍ](https://github.com/Obijuan/Icestudio-Digital/wiki/001%E2%80%90ax%E2%80%90bit1)  |
+| [CONTINUA POR AQUÍ](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)  |
 |-----------------|  
 
 # Enlaces
