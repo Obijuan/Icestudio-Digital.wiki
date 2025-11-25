@@ -20,7 +20,6 @@
 
 # Descripción
 
-🚧 TODO 🚧
 
-* sysdiv2-ini: Divisor entre 2 con valor en la fase inicial
+🚧 TODO 🚧
 * Circuito paramétrico que representa a dos circuitos diferentes, uno que genera la señal 01010101... y el otro la contraria: 10101010...
