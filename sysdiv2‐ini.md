@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Divisor del reloj del sistema entre 2, con valor inicial](#ficha-divisor-del-reloj-del-sistema-entre-2-con-valor-inicial)  
+
 # Ficha: Divisor del reloj del sistema entre 2, con valor inicial
 
 
