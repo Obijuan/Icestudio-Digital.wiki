@@ -22,12 +22,12 @@
 
 # Ficha: Divisor del reloj del sistema entre 2
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.svg)  
 
 # Descargas
 
-* **Circuito Icestudio**: [sysdiv-2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/sysdiv-2.png?raw=true))  
+* **Circuito Icestudio**: [sysdiv2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.png?raw=true))  
 
 # Descripción
 
@@ -45,7 +45,7 @@ Aunque es un contador unario de 1 marca, también se puede ver como un **contado
 
 Aunque es un circuito extremadamente simplificado, su estructura sigue el esquema de división entre **ruta de datos** y **circuito de control**. La ruta de datos está compuesta por **un único biestable** que almacena el estado del contador (`0` ó `1`). El circuito de control es una **única PUERTA NOT**, que toma la salida del biestable, la niega, y la realimenta de nuevo hacia el propio biestable
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/ruta-datos-control.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ruta-datos-control.svg)  
 
 Este esquema se utiliza muchísimo, y lo veremos en multitud de circuitos. Hay un biestable que almacena el **estado actual**, y a su salida se conecta un **circuito combinacional** que calcula el **estado siguiente**. Es el estado que tendrá el circuito en el siguiente ciclo. Pero se calcula en el ciclo actual. Al llegar el flanco de reloj, se actualiza el estado y se calcula el nuevo estado siguiente, que tendrá efecto en el siguiente ciclo de reloj 
 
@@ -55,29 +55,29 @@ En el circuito se puede ver que hay un **bucle espacial**. La propia señal de s
 
 Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/estado-1.svg)  
 
 # Diagrama de estado
 
 En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/diagrama-estados.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/diagrama-estados.svg)  
 
 # Cronograma
 
 El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
 
 # Medición con el analizador lógico
  
 En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/meassure-01.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/meassure-01.png)  
 
 # Ciclo de trabajo
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv-2/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
 
 # Recursos
 
