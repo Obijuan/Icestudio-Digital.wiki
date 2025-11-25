@@ -34,15 +34,17 @@ Así, según el valor de **INI** tenemos los dos **circuitos reales** que genera
 
 Observamos que las secuencias son **complementarias**: una es la negada de la otra
 
-# Señales periódicas y fase
+# Osciladores y fase
 
 Las señales periódicas se **repiten** en el tiempo. Tienen la peculiaridad de que quedan todalmente definidas especificando sus valores para un único **periodo** [0,T]. El resto de la señal se forma mediante la concatenación de infinitos periodos
 
-El tiempo transcurrido en un periodo se expresa gráficamente mediante una **circunferencia** y un **radio** que gira. En todo momento conocemos la posición del radio mediante su ángulo φ que denominamos **fase**. La idea de **repetición** nace de que al ser una circunfercia, el radio vuelve al punto original transcurrido un tiempo igual al periodo
+Las modelamos mediante **un oscilador** que se representa mediante un **radio** que gira describiendo una **circunferencia**. Podemos pensar en este oscilador como un cronómetro que tiene una aguja que gira en sentido antihorario (sentido positivo de los ángulos). Esta aguja se mueve a una velocidad angular constante. El **ángulo φ** que determina la posición del radio lo denominamos **fase**
 
-Este elemento que rota lo llamamo **oscilador**. En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270. Al cabo de un tiempo t=T, se encuentra de nuevo en la fase 0, pero ya ha dado una vuelta
+Este este movimiento circular el que nos permite modelar la idea de **repetición**. Transcurrido un tiempo igual al periodo la aguja habrá completado una vuelta completa, volviendo a empezar
 
-(Dibujo)  
+En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270. Al cabo de un tiempo t=T, se encuentra de nuevo en la fase 0, pero ya ha dado una vuelta
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-1.svg)  
 
 🚧 TODO 🚧
 
