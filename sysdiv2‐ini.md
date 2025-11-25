@@ -33,7 +33,7 @@ Así, según el valor de **INI** tenemos los dos **circuitos reales** que genera
 
 Observamos que las secuencias son **complementarias**: una es la negada de la otra
 
-
+# Señales periódicas y fase
 
 🚧 TODO 🚧
-* Circuito paramétrico que representa a dos circuitos diferentes, uno que genera la señal 01010101... y el otro la contraria: 10101010...
+
