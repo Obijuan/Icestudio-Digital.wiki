@@ -7,7 +7,7 @@
 * [Ficha: Divisor del reloj del sistema entre 2, con valor inicial](#ficha-divisor-del-reloj-del-sistema-entre-2-con-valor-inicial)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Señales periódicas y fase](#se%C3%B1ales-peri%C3%B3dicas-y-fase)  
+* [Osciladores y fase](#osciladores-y-fase)  
 
 
 # Ficha: Divisor del reloj del sistema entre 2, con valor inicial
