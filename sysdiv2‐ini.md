@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Osciladores y fase](#osciladores-y-fase)  
+* [Fase inicial](#fase-inicial)  
 
 
 # Ficha: Divisor del reloj del sistema entre 2, con valor inicial
