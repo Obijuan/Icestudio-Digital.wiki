@@ -10,6 +10,16 @@
 * [Osciladores y fase](#osciladores-y-fase)  
 * [Señal periódica digital](#se%C3%B1al-peri%C3%B3dica-digital)  
 * [Fase inicial](#fase-inicial)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
 
 
 # Ficha: Divisor del reloj del sistema entre 2, con valor inicial
@@ -69,4 +79,76 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 # Fase inicial
 
 🚧 TODO 🚧
+
+# Evolución del estado
+
+🚧 TODO 🚧
+
+Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/estado-1.svg)  
+
+# Diagrama de estado
+
+🚧 TODO 🚧
+
+En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/diagrama-estados.svg)  
+
+# Cronograma
+
+🚧 TODO 🚧
+
+El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
+
+# Medición con el analizador lógico
+ 
+🚧 TODO 🚧
+
+En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/meassure-01.png)  
+
+# Ciclo de trabajo
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
+
+# Recursos
+
+🚧 TODO 🚧
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
+* **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
+* **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
 
