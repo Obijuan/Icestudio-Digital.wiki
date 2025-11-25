@@ -20,6 +20,20 @@
 
 # Descripción
 
+Generalización del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2), que permite especificar el valor de arranque de la señal generada: `0` ó `1`, mediante el parámetro **INI**, que denominamos **valor inicial** o **estado inicial**
+
+La frecuencia de salida de la señal es la misma con independencia de este valor inicial: Fsys/2 (La mitad de la frecuencia del reloj del sistema)
+
+Como el circuito es en realidad un **contador unario de una marca**, que se resetea para empezar desde 0, el parámetro **INI** es el **valor inicial** de este contador
+
+Así, según el valor de **INI** tenemos los dos **circuitos reales** que generan las siguientes secuencias:
+
+* **INI=0**: Secuencia 0-1-0-1-0-1-0-...
+* **INI=1**: Secuencia 1-0-1-0-1-0-1-...
+
+Observamos que las secuencias son **complementarias**: una es la negada de la otra
+
+
 
 🚧 TODO 🚧
 * Circuito paramétrico que representa a dos circuitos diferentes, uno que genera la señal 01010101... y el otro la contraria: 10101010...
