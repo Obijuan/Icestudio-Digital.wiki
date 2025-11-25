@@ -51,10 +51,10 @@ En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270.
 La señales periódicas digitales las modelamos a partir de un oscilador y una **función de fase**, que nos indica el valor se la señal en función de la **fase**. Matemáticamente las definimos así:
 
 $$
-f(a) = 
+f(φ) = 
 \begin{cases}
-0 & \text{si } a \in [0, 1] \\
-1 & \text{si } a \in (1, 2]
+0 & \text{si } φ \in [0, 180] \\
+1 & \text{si } a \in (-180, 0]
 \end{cases}
 $$
 
