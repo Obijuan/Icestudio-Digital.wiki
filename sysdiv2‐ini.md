@@ -40,7 +40,7 @@ Las señales periódicas se **repiten** en el tiempo. Tienen la peculiaridad de 
 
 Las modelamos mediante **un oscilador** que se representa mediante un **radio** que gira describiendo una **circunferencia**. Podemos pensar en este oscilador como un cronómetro que tiene una aguja que gira en sentido antihorario (sentido positivo de los ángulos). Esta aguja se mueve a una velocidad angular constante. El **ángulo φ** que determina la posición del radio lo denominamos **fase**
 
-Este este movimiento circular el que nos permite modelar la idea de **repetición**. Transcurrido un tiempo igual al periodo la aguja habrá completado una vuelta completa, volviendo a empezar
+Es este **movimiento circular** el que nos permite modelar la idea de **repetición**. Transcurrido un tiempo igual al periodo la aguja habrá completado una vuelta completa, volviendo a empezar
 
 En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270. Al cabo de un tiempo t=T, se encuentra de nuevo en la fase 0, pero ya ha dado una vuelta
 
