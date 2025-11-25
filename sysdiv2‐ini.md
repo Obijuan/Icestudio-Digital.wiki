@@ -36,5 +36,13 @@ Observamos que las secuencias son **complementarias**: una es la negada de la ot
 
 # Señales periódicas y fase
 
+Las señales periódicas se **repiten** en el tiempo. Tienen la peculiaridad de que quedan todalmente definidas especificando sus valores para un único **periodo** [0,T]. El resto de la señal se forma mediante la concatenación de infinitos periodos
+
+El tiempo transcurrido en un periodo se expresa gráficamente mediante una **circunferencia** y un **radio** que gira. En todo momento conocemos la posición del radio mediante su ángulo φ que denominamos **fase**. La idea de **repetición** nace de que al ser una circunfercia, el radio vuelve al punto original transcurrido un tiempo igual al periodo
+
+Este elemento que rota lo llamamo **oscilador**. En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270. Al cabo de un tiempo t=T, se encuentra de nuevo en la fase 0, pero ya ha dado una vuelta
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
