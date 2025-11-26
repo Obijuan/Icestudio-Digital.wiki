@@ -1,5 +1,5 @@
 # Circuito 050-sysdiv2-ini
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) |
 |----|----|---| 
 
 # Contenido
