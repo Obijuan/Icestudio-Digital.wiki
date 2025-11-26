@@ -1,5 +1,5 @@
 🚧 TODO 🚧
-- [ ] heart-sysdiv2: Divisor entre 2 con fase inicial, encapsulado en un bloque corazón
+- [ ] heart-sysdiv2: Encapsulacion de sysdiv2-ini en bloque corazón
 - [ ] sysdiv3: Divisor entre 3
 - [ ] sysdivN: Divisor entre N: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N. Calcular la señal periódica más lenta que se podría obtener con la Alhambra-II, con los que sabemos hasta ahora...
 - [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
