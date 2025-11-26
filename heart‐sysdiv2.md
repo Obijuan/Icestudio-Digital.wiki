@@ -4,7 +4,7 @@
 
 # Contenido
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
 
 # Ficha: 🚧 TODO 🚧: Divisor del reloj del sistema entre 2, con valor inicial
 
@@ -12,4 +12,4 @@
 
 # Descargas
 
-🚧 TODO 🚧
+🚧 TODO 🚧  
