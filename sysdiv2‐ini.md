@@ -79,6 +79,7 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 # Fase inicial
 
 🚧 TODO 🚧
+Probando...
 
 # Evolución del estado
 
