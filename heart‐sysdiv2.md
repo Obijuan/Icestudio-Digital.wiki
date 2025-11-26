@@ -6,7 +6,7 @@
 
 🚧 TODO 🚧  
 
-# Ficha: 🚧 TODO 🚧: Divisor del reloj del sistema entre 2, con valor inicial
+# Ficha: Encapsulación de sysdiv2-ini en bloque corazón
 
 ![]()  
 
