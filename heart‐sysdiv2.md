@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Encapsulación de sysdiv2-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-sysdiv2-ini-en-bloque-coraz%C3%B3n)  
+
 🚧 TODO 🚧  
 
 # Ficha: Encapsulación de sysdiv2-ini en bloque corazón
