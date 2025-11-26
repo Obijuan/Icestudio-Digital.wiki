@@ -1,7 +1,7 @@
 🚧 TODO 🚧
-- [ ] sysdiv2-phini: Divisor entre 2 con fase inicial
 - [ ] heart-sysdiv2: Divisor entre 2 con fase inicial, encapsulado en un bloque corazón
 - [ ] sysdiv3: Divisor entre 3
+- [ ] sysdivN: Divisor entre N: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N. Calcular la señal periódica más lenta que se podría obtener con la Alhambra-II, con los que sabemos hasta ahora...
 - [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
 - Introducción del multiplexor, para realizr el reset, en los siguientes circuitos
 - [ ] leds exclusivos: o uno u otro. ¿Cómo llamarlo? ¿Sirena? ¿Secuencia alternante manual de 2 leds?. Pulsador ->O1 -> not > O2
@@ -9,9 +9,6 @@
 - [ ] Implementación del mux: circuito anterior con una puerta or
 - [ ] PRINCIPIO DE ENCAPSULACION!! MUX!!!
 - [ ] Igual es buen momento para introducir los biestables del sistema con reset. Para ello hay que introducir primero el multiplexor de 1-bit
-- [ ] divfreq2: Divisor de frecuencia entre 2! (es el mismo circuito unary-mod2). Aplicación de los contadores módulo N
-- [ ] divfreq3
-- [ ] divfreqN: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N
 - [ ] Aquí se puede empezar la rama de los contadores one-hot... Contar las limitaciones de los unarios tal vez
 - [ ] Contadores one-hot: la señal max es siempre un pulso. ¡¡Es nuestro primer evento!! Contador terminado...
 - [ ] Contadores one-hot con estados de espera
