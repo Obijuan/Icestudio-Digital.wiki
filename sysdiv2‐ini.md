@@ -80,10 +80,7 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 
 La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se denota como $φ_0$. Cuando el **valor inicial** es INI=0, la secuencia arranca con el valor `0`, que se corresponde con la fase inicial de 0: $φ_0=0$. Por el contrario, cuando el valor inicial es INI=1, la secuencia arranca con el valor `1`, que se corresponde con una fase inicial de 180:  $φ_0=180$
 
-
-
-🚧 TODO 🚧
-Probando...
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-3.svg)  
 
 # Evolución del estado
 
