@@ -96,11 +96,9 @@ Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos d
 
 # Cronograma
 
-🚧 TODO 🚧
+Hay dos cronogramas, uno para cada circuito real
 
-El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/cronograma.svg)  
 
 # Medición con el analizador lógico
  
