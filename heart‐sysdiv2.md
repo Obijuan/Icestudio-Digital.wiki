@@ -4,3 +4,12 @@
 
 # Contenido
 
+🚧 TODO 🚧
+
+# Ficha: 🚧 TODO 🚧: Divisor del reloj del sistema entre 2, con valor inicial
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.svg)  
+
+# Descargas
+
+🚧 TODO 🚧
