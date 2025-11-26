@@ -5,6 +5,8 @@
 # Contenido
 
 * [Ficha: Encapsulación de sysdiv2-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-sysdiv2-ini-en-bloque-coraz%C3%B3n)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 🚧 TODO 🚧  
 
@@ -16,5 +18,7 @@
 
 * **Circuito Icestudio**: [heart-sysdiv2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.png?raw=true))  
+
+# Descripción
 
 🚧 TODO 🚧  
