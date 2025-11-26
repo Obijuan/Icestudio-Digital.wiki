@@ -108,14 +108,14 @@ Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-1.png)  
 
-Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La frecuencia de salida **es la misma**: 6Mhz. Lo único que cambia es el valor inicial
+Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La frecuencia de salida **es la misma**: 6Mhz. Lo único que cambia es el valor inicial 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-2.png)  
 
 
 # Ciclo de trabajo
 
-Ambas señales, cuando INI=0 y INI=1, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo
+Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/ciclo-trabajo-01.svg)  
 
@@ -138,11 +138,9 @@ Ambas señales, cuando INI=0 y INI=1, tienen el **mismo ciclo de trabajo** del 5
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
-* **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
-* **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
+* **Oscilador**: Objeto matemático que vuelve al comienzo cuando transcurre un tiempo igual al periodo (t=T). Se representa mediante una circunferencia y un radio (aguja) que gira en sentido antihorario, a velocidad angular constante
+* **Fase**: Ángulo que forma la aguja del oscilador con el eje x. Se denota por la letra φ. Nos indica la posición del oscilador en un instante de tiempo dado
+* **Fase inicial**: Fase del oscilador en el instante inicial (t=0). Para el caso de una señal digital con ciclo de trabajo del 50%, las fases iniciales son 0 y 180 grados, que se corresponden con los valores iniciales 0 y 1 respectivamente
 
 # Enlaces
 
@@ -157,7 +155,4 @@ Ambas señales, cuando INI=0 y INI=1, tienen el **mismo ciclo de trabajo** del 5
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
 
