@@ -121,12 +121,20 @@ Ambas señales, cuando INI=0 y INI=1, tienen el **mismo ciclo de trabajo** del 5
 
 # Recursos
 
-🚧 TODO 🚧
+* Recursos consumidos cuando INI=0:
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
+
+* Recursos consumidos cuando INI=1
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
 
 # Conceptos nuevos
 
