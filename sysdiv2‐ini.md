@@ -84,11 +84,9 @@ La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se
 
 # Evolución del estado
 
-🚧 TODO 🚧
+Este circuito es en realidad un **meta-circuito** que representa a dos circuitos reales, que se diferencian en el valor inicial. La evolución del estado depende de este valor inicial
 
-Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/estado-1.svg)  
 
 # Diagrama de estado
 
