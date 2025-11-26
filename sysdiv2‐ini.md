@@ -115,9 +115,9 @@ Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
+Ambas señales, cuando INI=0 y INI=1, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/ciclo-trabajo-01.svg)  
 
 # Recursos
 
