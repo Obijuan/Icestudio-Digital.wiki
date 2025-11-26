@@ -108,9 +108,10 @@ Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-1.png)  
 
-Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1)
+Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La frecuencia de salida **es la misma**: 6Mhz. Lo único que cambia es el valor inicial
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-2.png)  
+
 
 # Ciclo de trabajo
 
