@@ -122,8 +122,8 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 # Conceptos nuevos
 
 * **iceheart.sysdiv2**: Nuevo bloque para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
-
 * **Principio de encapsulación**: Ocultamiento de la implementación de un circuito dentro un bloque, al que sólo se puede acceder mediante sus pines entrada y salida. Este nuevo bloque se puede usar como un ladrillo para construir circuitos más complejos
+* **Árbol de relojes**: diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
 
 # Enlaces
 
