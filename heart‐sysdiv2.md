@@ -54,7 +54,9 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 * **Salida de tics**: Significa que los instantes en los que la señal se pone a `1`, sólo duran 1 ciclo. Los instantes a `0` podrían durar más, aunque en este caso también duran 1 ciclo. El componente se puede ver como un **bombeo de tics**
 
-(dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-3.svg)
+
+  
 
 🚧 TODO 🚧  
 * Es el generador de tics de mayor frecuencia posible: un tic cada dos ciclos
