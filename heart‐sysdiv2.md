@@ -79,9 +79,11 @@ Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podem
 
 Esta es su implementación:
 
-(dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/implementacion-1.png)  
 
-🚧 TODO 🚧  
+Los pines del bloque se muestran en la izquierda y la derecha como etiquetas oscuras sin nombre (porque no se han asignado nombres a los pines). Estos pines se conectan a los componentes de la implementación mediante etiquetas (pero se podrían conectar directamente)
+
+En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
 
 # Árbol de relojes
 
@@ -151,6 +153,5 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 🚧 TODO 🚧  
-* Implementación de bloques en Icestudio
 * Recopilación de componentes
 
