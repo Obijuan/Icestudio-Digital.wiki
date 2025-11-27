@@ -40,7 +40,7 @@ Así, al usar el **bloque corazón** sabemos qué es lo que hace: Generar una se
 
 # Componente sysdiv2
 
-El **componente sysdiv2** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1
+El **componente sysdiv2** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.sysdiv2**
 
 (Dibujo)  
 
