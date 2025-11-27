@@ -1,6 +1,8 @@
-- [ ] heart-sysdiv2: Encapsulacion de sysdiv2-ini en bloque corazón
 - [ ] sysdiv3: Divisor entre 3
 - [ ] sysdiv4: Divisor entre 4
+- [ ] sysdiv6?
+- [ ] sysdiv12?
+- [ ] Encapsulamos sysdiv3, sysdiv4, sysdiv6 y sysdiv12?. Podría tener sentido porque son las únicas señales que podemos obtener directamente a partir del reloj del sistema en la Alhambra-II
 - [ ] sysdivN: Divisor entre N: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N. Calcular la señal periódica más lenta que se podría obtener con la Alhambra-II, con los que sabemos hasta ahora...
 - [ ] Aquí se puede empezar la rama de los contadores one-hot... Contar las limitaciones de los unarios tal vez
 - [ ] Contadores one-hot: la señal max es siempre un pulso. ¡¡Es nuestro primer evento!! Contador terminado...
