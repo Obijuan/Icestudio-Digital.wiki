@@ -44,7 +44,8 @@ El **componente sysdiv2** es el primero que hemos construido mediante **encapsul
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
 
-
 🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-2.svg)  
 
 * https://github.com/FPGAwars/iceHeart
