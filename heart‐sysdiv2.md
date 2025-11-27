@@ -89,20 +89,14 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 # Medición con el analizador lógico
  
-🚧 TODO 🚧  
-
-Medimos ambos circuitos reales, con `INI=0` y `INI=1`, por separado. Como lo que nos interesa es su estado en el **ciclo inicial**, tenemos que visualizar el **Bit-bang**. Por ello hay que incluir en el circuito la señal **time0**
-
-Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es igual a la del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2). La frecuencia de la señal de salida es de **6Mhz**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-1.png)  
-
-Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La frecuencia de salida **es la misma**: 6Mhz. Lo único que cambia es el valor inicial 
+Medimos la salida del componente **sysdiv2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-2.png)  
 
 
 # Ciclo de trabajo
+
+🚧 TODO 🚧  
 
 Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
 
