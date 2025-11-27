@@ -134,6 +134,10 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
+# Recopilación de componentes
+
+🚧 TODO 🚧  
+
 # Conceptos nuevos
 
 * **iceheart.sysdiv2**: Nuevo bloque para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
@@ -152,6 +156,4 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-🚧 TODO 🚧  
-* Recopilación de componentes
 
