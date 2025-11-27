@@ -2,8 +2,6 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3) |
 |----|----|---| 
 
-https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3
-
 # Contenido
 
 * [Ficha: Encapsulación de sysdiv2-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-sysdiv2-ini-en-bloque-coraz%C3%B3n)  
