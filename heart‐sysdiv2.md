@@ -57,7 +57,7 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 (dibujo)  
 
 🚧 TODO 🚧  
-
+* Es el generador de tics de mayor frecuencia posible: un tic cada dos ciclos
 
 
 * https://github.com/FPGAwars/iceHeart
