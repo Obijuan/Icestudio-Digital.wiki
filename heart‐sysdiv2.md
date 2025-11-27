@@ -44,8 +44,15 @@ El **componente sysdiv2** es el primero que hemos construido mediante **encapsul
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
 
-🚧 TODO 🚧  
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque sysdiv2
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-2.svg)  
+
+* **Icono corazón**: El corazón ❤️ se usa para indicar un **bombeo de bits**. Es decir, que el componente es un generador que expulsa bits a un ritmo constante. En el caso de sysdiv2 el bombeo es: 0-1-0-1-0-1-0-..., generándose un bit en cada ciclo de reloj del sistema
+
+
+🚧 TODO 🚧  
+
+
 
 * https://github.com/FPGAwars/iceHeart
