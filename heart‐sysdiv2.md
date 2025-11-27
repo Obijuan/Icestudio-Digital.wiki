@@ -77,11 +77,11 @@ Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestu
 
 # Diagrama de estado
 
+Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/diagrama-estados.svg)  
+
 🚧 TODO 🚧  
-
-Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos diagramas son similares. Sólo se diferencian en el estado inicial. Cuando INI=0, el estado inicial es el 0, y cuando INI=1, el estado inicial es el 1
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/diagrama-estados.svg)  
 
 # Cronograma
 
