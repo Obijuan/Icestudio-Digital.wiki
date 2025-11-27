@@ -27,6 +27,10 @@ La manera de construirlo es mediante el circuito [sysdiv2-ini](https://github.co
 
 En esta lámina se aplica **el principio de encapsulación**. Creamos un componente nuevo y nos centramos sólo en su **funcionalidad**: un generador de señal cuadrada con frecuencia la mitad de la del sistema. Lo metemos en un **nuevo bloque**, que tiene como entrada la señal de reloj del sistema (sysclk), y como salida la señal generada. Intermamente está construir con el circuito  [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), pero esto es indiferente. Lo importante es que tenemos un nuevo componente que hace una función muy específica. Nos da igual cómo está implementado. De hecho, se puede implementar de muchas maneras. El circuito sysdiv2-ini es sólo una de ellas (la primera)
 
+Este principio es una de las **grandes herramientas intelectuales** que tenemos en la Ingeniería y las Ciencias: **la abstracción**
+
+# Principio de encapsulación
+
 
 
 🚧 TODO 🚧  
