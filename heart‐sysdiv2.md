@@ -8,6 +8,8 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
+* [Componente sysdiv2](#componente-sysdiv2)  
+
 
 🚧 TODO 🚧  
 
