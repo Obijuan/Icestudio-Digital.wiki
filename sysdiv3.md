@@ -9,7 +9,9 @@
 
 # Ficha: Divisor del reloj del sistema entre 3
 
+🚧 TODO 🚧  
 ![]()  
+
 # Descargas
 
 🚧 TODO 🚧  
