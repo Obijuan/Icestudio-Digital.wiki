@@ -32,6 +32,8 @@ Este principio es una de las **grandes herramientas intelectuales** que tenemos 
 
 # Principio de encapsulación
 
+Dado un circuito con una **funcionalidad específica**, crado a partir de **N elementos**, podemos construir un **bloque nuevo**, que contenga en su interior el circuito anterior. La funcionalidad de este nuevo bloque es la misma, pero su complejidad está "encapsulada". Esto nos permite usar el nuevo bloque para construir nuevos circuitos más complejos, sin necesidad de conocer los detalles internos. Hemos hecho **abstracción** de ellos y nos quedamos con lo esencial
 
+Así, al usar el **bloque corazón** sabemos qué es lo que hace: Generar una señal de frecuencia $\frac{Fsys}{2}/2$. Pero nos da igual qué hay en su interior. Hacemos abstracción de ello. Podemos considerar este nuevo bloque como un componente primitivo, con el que poder construir otros circuitos. A partir de ahora, además de las puertas lógicas y el biestable DFF del sistema, contamos con un bloque generador
 
 🚧 TODO 🚧  
