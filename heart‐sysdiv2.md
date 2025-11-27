@@ -62,11 +62,11 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
 
-🚧 TODO 🚧  
-
 # Evolución del estado
 
-Este circuito es en realidad un **meta-circuito** que representa a dos circuitos reales, que se diferencian en el valor inicial. La evolución del estado depende de este valor inicial
+Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
+
+🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/estado-1.svg)  
 
