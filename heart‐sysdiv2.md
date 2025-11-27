@@ -58,7 +58,7 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 * **Arranque de la señal**: La señal se genera desde el **ciclo 0**. Es decir, en cuanto se alimenta el circuito empiza a generarse esta señal. El valor inicial de arranque es el indicado por su **parámetro**, que por defecto es 0. En el momento de **Bit Bang** arranca la señal con el valor 0
 
-(Dibujo)    
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-4.svg)  
 
 🚧 TODO 🚧  
 * Es el generador de tics de mayor frecuencia posible: un tic cada dos ciclos
