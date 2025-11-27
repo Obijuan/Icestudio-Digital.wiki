@@ -146,3 +146,6 @@ Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** d
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
+🚧 TODO 🚧  
+* Implementación de bloques en Icestudio
+* Recopilación de componentes
