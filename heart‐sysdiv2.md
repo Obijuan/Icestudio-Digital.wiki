@@ -137,7 +137,11 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 # Recopilación de componentes
 
-🚧 TODO 🚧  
+Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
+
+Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **sysdiv2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
