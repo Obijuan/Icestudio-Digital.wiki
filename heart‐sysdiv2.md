@@ -140,4 +140,4 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 🚧 TODO 🚧  
 * Implementación de bloques en Icestudio
 * Recopilación de componentes
-* Arbol de relojes
+
