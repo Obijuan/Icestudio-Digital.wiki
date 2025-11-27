@@ -81,16 +81,16 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/diagrama-estados.svg)  
 
-🚧 TODO 🚧  
-
 # Cronograma
 
-Hay dos cronogramas, uno para cada circuito real
+Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/cronograma.svg)  
 
 # Medición con el analizador lógico
  
+🚧 TODO 🚧  
+
 Medimos ambos circuitos reales, con `INI=0` y `INI=1`, por separado. Como lo que nos interesa es su estado en el **ciclo inicial**, tenemos que visualizar el **Bit-bang**. Por ello hay que incluir en el circuito la señal **time0**
 
 Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es igual a la del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2). La frecuencia de la señal de salida es de **6Mhz**
