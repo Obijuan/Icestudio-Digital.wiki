@@ -70,6 +70,8 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
 
+# Implementación de sysdiv2
+
 # Árbol de relojes
 
 El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. A partir de este reloj podemos generar señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
