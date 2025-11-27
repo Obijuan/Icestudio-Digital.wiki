@@ -21,4 +21,6 @@
 
 # Descripción
 
+Circuito oscilador que produce una señal periódica con frecuencia $\frac{Fsys}{2}$ 
+
 🚧 TODO 🚧  
