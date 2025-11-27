@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 * [Componente sysdiv2](#componente-sysdiv2)  
+* [Implementación de sysdiv2](#implementaci%C3%B3n-de-sysdiv2)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
