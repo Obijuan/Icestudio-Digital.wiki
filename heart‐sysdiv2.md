@@ -110,18 +110,13 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 # Conceptos nuevos
 
-🚧 TODO 🚧  
+* **iceheart.sysdiv2**: Nuevo bloque para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
 
-* **Oscilador**: Objeto matemático que vuelve al comienzo cuando transcurre un tiempo igual al periodo (t=T). Se representa mediante una circunferencia y un radio (aguja) que gira en sentido antihorario, a velocidad angular constante
-* **Fase**: Ángulo que forma la aguja del oscilador con el eje x. Se denota por la letra φ. Nos indica la posición del oscilador en un instante de tiempo dado
-* **Fase inicial**: Fase del oscilador en el instante inicial (t=0). Para el caso de una señal digital con ciclo de trabajo del 50%, las fases iniciales son 0 y 180 grados, que se corresponden con los valores iniciales 0 y 1 respectivamente
+🚧 TODO 🚧  
 
 # Enlaces
 
-* [iceHeart](https://github.com/FPGAwars/iceHeart)  
-* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
-* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
-* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+* [iceHeart](https://github.com/FPGAwars/iceHeart): Colección de Icestudio con generadores de señales para temporización (corazones)  
 
 # Autor
 
