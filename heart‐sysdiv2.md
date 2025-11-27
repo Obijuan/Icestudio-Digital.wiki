@@ -139,7 +139,7 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
 
-Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **sysdiv2**
+Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos**, que denominamos **componentes derivados** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **sysdiv2**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/recopilacion-componentes.svg)  
 
@@ -148,6 +148,7 @@ Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuev
 * **iceheart.sysdiv2**: Nuevo bloque para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
 * **Principio de encapsulación**: Ocultamiento de la implementación de un circuito dentro un bloque, al que sólo se puede acceder mediante sus pines entrada y salida. Este nuevo bloque se puede usar como un ladrillo para construir circuitos más complejos
 * **Árbol de relojes**: diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
+* **Elementos derivados** / **Componentes derivados**: Son los nuevos bloques que constuirmos a partir de otros bloques, utilizando el principio de encapsulación
 
 # Enlaces
 
