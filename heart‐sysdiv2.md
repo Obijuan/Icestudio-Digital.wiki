@@ -76,7 +76,7 @@ El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj d
 
 Mediante el circuito **sysdiv2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
 
-En árbol de relojes es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
+En **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/arbol-relojes.svg)  
 
