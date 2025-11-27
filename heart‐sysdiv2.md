@@ -101,24 +101,16 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
 
 # Recursos
 
-🚧 TODO 🚧  
-
-* Recursos consumidos cuando INI=0:
+* Recursos consumidos cuando el valor inicial es 0:
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
-* Recursos consumidos cuando INI=1
-
-| Recurso  | Cantidad | Máximo | Descripcioin |
-|----------|----------|--------|--------------|
-|  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
-
-
 # Conceptos nuevos
+
+🚧 TODO 🚧  
 
 * **Oscilador**: Objeto matemático que vuelve al comienzo cuando transcurre un tiempo igual al periodo (t=T). Se representa mediante una circunferencia y un radio (aguja) que gira en sentido antihorario, a velocidad angular constante
 * **Fase**: Ángulo que forma la aguja del oscilador con el eje x. Se denota por la letra φ. Nos indica la posición del oscilador en un instante de tiempo dado
