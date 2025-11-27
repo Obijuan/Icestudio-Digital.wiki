@@ -69,6 +69,8 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
 
+# Árbol de relojes
+
 # Evolución del estado
 
 Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
