@@ -95,13 +95,13 @@ Medimos la salida del componente **sysdiv2**, con su valor inicial por defecto (
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧  
+Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
 
-Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/ciclo-trabajo-01.svg)  
 
 # Recursos
+
+🚧 TODO 🚧  
 
 * Recursos consumidos cuando INI=0:
 
@@ -142,3 +142,4 @@ Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** d
 🚧 TODO 🚧  
 * Implementación de bloques en Icestudio
 * Recopilación de componentes
+* Arbol de relojes
