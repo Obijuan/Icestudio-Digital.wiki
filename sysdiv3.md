@@ -9,8 +9,10 @@
 
 # Ficha: Divisor del reloj del sistema entre 3
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/sysdiv3.svg)  
+
 🚧 TODO 🚧  
-![]()  
+
 
 # Descargas
 
