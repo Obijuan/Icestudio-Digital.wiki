@@ -73,11 +73,11 @@ Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de m
 
 Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
 
-🚧 TODO 🚧  
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/estado-1.svg)  
 
 # Diagrama de estado
+
+🚧 TODO 🚧  
 
 Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos diagramas son similares. Sólo se diferencian en el estado inicial. Cuando INI=0, el estado inicial es el 0, y cuando INI=1, el estado inicial es el 1
 
