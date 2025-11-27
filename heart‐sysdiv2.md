@@ -72,6 +72,14 @@ Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de m
 
 # Árbol de relojes
 
+El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. A partir de este reloj podemos generar señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
+
+Mediante el circuito **sysdiv2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
+
+En árbol de relojes es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/arbol-relojes.svg)  
+
 # Evolución del estado
 
 Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
