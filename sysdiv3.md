@@ -5,6 +5,7 @@
 # Contenido
 
 🚧 TODO 🚧  
+* [Ficha: Divisor del reloj del sistema entre 3](#ficha-divisor-del-reloj-del-sistema-entre-3)  
 * [Descargas](#descargas)  
 
 # Ficha: Divisor del reloj del sistema entre 3
