@@ -60,8 +60,8 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-4.svg)  
 
-🚧 TODO 🚧  
-* Es el generador de tics de mayor frecuencia posible: un tic cada dos ciclos
+Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
 
+🚧 TODO 🚧  
 
 * https://github.com/FPGAwars/iceHeart
