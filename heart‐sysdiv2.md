@@ -17,6 +17,7 @@
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Ciclo de trabajo](#ciclo-de-trabajo)  
 * [Recursos](#recursos)  
+* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
 * [Conceptos nuevos](#conceptos-nuevos)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
