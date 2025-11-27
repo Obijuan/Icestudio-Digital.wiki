@@ -1,6 +1,8 @@
 # Circuito 051-heart-sysdiv2
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3) |
 |----|----|---| 
+
+https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3
 
 # Contenido
 
