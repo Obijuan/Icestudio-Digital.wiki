@@ -91,8 +91,7 @@ Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio
  
 Medimos la salida del componente **sysdiv2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-2.png)  
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/meassure-1.png)  
 
 # Ciclo de trabajo
 
