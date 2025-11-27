@@ -36,4 +36,7 @@ Dado un circuito con una **funcionalidad específica**, creado a partir de **N e
 
 Así, al usar el **bloque corazón** sabemos qué es lo que hace: Generar una señal de frecuencia $\frac{Fsys}{2}$. Pero nos da igual qué hay en su interior. Hacemos abstracción de ello. Podemos considerar este nuevo bloque como un componente primitivo, con el que poder construir otros circuitos. A partir de ahora, además de las puertas lógicas y el biestable DFF del sistema, contamos con un bloque generador
 
+# Componente sysdiv2
+
 🚧 TODO 🚧  
+
