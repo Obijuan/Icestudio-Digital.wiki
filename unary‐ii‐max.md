@@ -6,6 +6,8 @@
 
 * [Ficha: Señal MAX. 2 Ciclos transcurridos](#ficha-se%C3%B1al-max-2-ciclos-transcurridos)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+
 
 🚧 TODO 🚧  
 
@@ -18,4 +20,7 @@
 * **Circuito Icestudio**: [unary-ii-max.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.png?raw=true))  
 
+# Descripción
+
 🚧 TODO 🚧  
+
