@@ -31,13 +31,11 @@ Es en realidad un circuito que empieza a contar ciclos en el **ciclo 0**, y acti
 
 # Diagrama de estados
 
-🚧 TODO 🚧  
+Este es el **diagrama de estado** del circuito **unary-ii-max**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
 
-Este es el **diagrama de estado** del circuito **unary-ii**. El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/diagrama-estado.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/diagrama-estado.svg)  
-
-En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). A partir del ciclo 2, el estado siempre es `11`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). En este estado es cuando se activa la señal MAX para indicar que han transcurrido los 2 ciclos
 
 # Cronograma
 
