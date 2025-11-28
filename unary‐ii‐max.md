@@ -4,9 +4,11 @@
 
 # Contenido
 
+* [Ficha: Señal MAX. 2 Ciclos transcurridos](#ficha-se%C3%B1al-max-m%C3%A1ximo-alcanzado-2-ciclos-transcurridos)  
+
 🚧 TODO 🚧  
 
-# Ficha: Señal MAX. Máximo alcanzado. 2 Ciclos transcurridos
+# Ficha: Señal MAX. 2 Ciclos transcurridos
 
 🚧 TODO 🚧  
 
