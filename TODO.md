@@ -1,4 +1,3 @@
-- [ ] 39: Unary-ii-max: Contador unario sin acceso a los bits de salida. Solo al valor máximo (cuenta finalizada)  
 - [ ] unary-modn
 - [ ] sysdiv3: Divisor entre 3
 - [ ] sysdiv4: Divisor entre 4
