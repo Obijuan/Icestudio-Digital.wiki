@@ -22,5 +22,11 @@
 
 # Descripción
 
+Este circuito es prácticamente igual a [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii), pero la cuenta es **interna**. NO se muestra en los LEDs. El circuito informa a través de su **señal MAX**, que la cuenta ha alcanzado su **valor máximo**. O lo que es lo mismo, que **han transcurrido 2 ciclos**
+
+Es en realidad un circuito que empieza a contar ciclos en el **ciclo 0**, y activa su señal MAX cuando se ha alcanzado el **ciclo 2**. Es decir, que **se dispara** en el ciclo 2. El valor de la cuenta no nos interesa, sólo si han transcurrido los 2 ciclos
+
+
+
 🚧 TODO 🚧  
 
