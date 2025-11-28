@@ -1,3 +1,4 @@
+- [ ] 38: Unary-ii: Eliminar señal max de este contador
 - [ ] 39: Unary-ii-max: Contador unario sin acceso a los bits de salida. Solo al valor máximo (cuenta finalizada)  
 - [ ] unary-modn
 - [ ] sysdiv3: Divisor entre 3
