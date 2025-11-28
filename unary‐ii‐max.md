@@ -10,6 +10,6 @@
 
 # Ficha: Señal MAX. 2 Ciclos transcurridos
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.svg)  
 
-![]()  
+🚧 TODO 🚧  
