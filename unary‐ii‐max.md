@@ -6,7 +6,7 @@
 
 🚧 TODO 🚧  
 
-# Ficha: Contador unario de ciclos, de 2 marcas
+# Ficha: Señal MAX. Máximo alcanzado. 2 Ciclos transcurridos
 
 🚧 TODO 🚧  
 
