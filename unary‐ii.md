@@ -25,6 +25,7 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/unary-ii.svg)  
 
+# Descargas
 * **Circuito Icestudio**: [unary-ii.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/unary-ii.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/unary-ii.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/unary-ii.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/unary-ii.png?raw=true))  
 
