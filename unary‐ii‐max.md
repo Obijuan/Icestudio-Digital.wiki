@@ -51,13 +51,11 @@ Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. N
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧  
-
-Realizamos la **medición** de las señales de los **dos biestables**. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/measure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/meassure-1.png)  
 
 # Recursos
 
@@ -68,11 +66,7 @@ Este es el resultado:
 
 # Conceptos nuevos
 
-🚧 TODO 🚧  
-
-* **Contador**. Este es el primer circuito que realiza una cuenta, aunque de manera rudimentaria
-* **Contador unario**. Este es el primer circuito que cuenta en unario, con dos marcas
-* **Contador de tiempo**. Este es el primer circuito que cuenta tiempo. Es decir, que tiene noción de en qué ciclo estamos, y así poder reaccionar a eso
+* **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
 
 # Enlaces
 
@@ -87,6 +81,3 @@ Este es el resultado:
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-🚧 TODO 🚧  
-
