@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* 
 
 
 
@@ -39,15 +40,11 @@ En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al esta
 
 # Cronograma
 
-🚧 TODO 🚧  
+La salida del circuito **unary-ii-max** es la **señal MAX** que se toma del biestable de más a la derecha
 
-La salida del circuito **unary-ii** la podemos tomar de cualquiera de los biestables **B1** ó **B0**. La señal correspondiente a **B1** es la que ya conocemos del circuito [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn): un escalón en el ciclo 1. Esta señal se puede utilizar como **señal de arranque** para señalizar a otro circuito que puede comenzar
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/cronograma.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii/cronograma.svg)  
-
-La señal nueva es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
-
-Pero esta señal, además, tiene otro significado muy importante cuando estamos utilizando este circuito como **contador de ciclos**: La señal **MAX**
+La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
 
 Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
 
