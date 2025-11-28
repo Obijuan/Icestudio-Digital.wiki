@@ -1,3 +1,5 @@
+- [ ] Principio de ENCAPSULACION. Registro de desplazamiento de 2 bits!!!
+- [ ] unary-ii-bmax
 - [ ] unary-modn
 - [ ] sysdiv3: Divisor entre 3
 - [ ] sysdiv4: Divisor entre 4
