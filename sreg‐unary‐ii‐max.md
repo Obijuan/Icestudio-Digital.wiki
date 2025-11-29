@@ -39,9 +39,9 @@ Así, al usar el bloque **02-Sys-SR-basic** sabemos qué es lo que hace: Es un r
 
 # Componente 02-Sys-SR-basic: Registro de desplazamiento del sistema de 2 bits
 
-🚧 TODO 🚧
+El **componente 02-Sys-SR-basic** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), a partir de la versión 0.1.1. Por eso lo denominamos como **iceSRegs.02-Sys-SR-basic**
 
-El **componente sysdiv2** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.sysdiv2**
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
 
@@ -80,3 +80,5 @@ Los pines del bloque se muestran en la izquierda y la derecha como etiquetas osc
 En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
 
 🚧 TODO 🚧
+
+*  [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
