@@ -45,18 +45,18 @@
 039. [unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90max)  
 040. [sreg-unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90max)🚧        
 039. [unary-ii-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax)🚧      
-040. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)     
-041. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)  
-042. [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait)  
-043. [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)
-044. [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2%E2%80%90simp)
-045. [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst)
-046. [unary-iii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90rst)  
-047. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)  
-048. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
-049. [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2)  
-050. [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
-051. [heart-sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2)  
+040. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)🚧         
+041. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)🚧      
+042. [unary-ii-wait](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait)🚧      
+043. [unary-ii-wait2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2)🚧    
+044. [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2%E2%80%90simp)🚧    
+045. [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst)🚧    
+046. [unary-iii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90rst)🚧      
+047. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)🚧      
+048. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)🚧      
+049. [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2)🚧      
+050. [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)🚧    
+051. [heart-sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2)🚧      
 052. [sysdiv3](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3)🚧    
 
 🚧 TODO 🚧  
