@@ -1,4 +1,4 @@
-- [ ] sreg-unary-ii. Principio de ENCAPSULACION. Registro de desplazamiento de 2 bits!!!
+- [ ] sreg-unary-ii-max. Principio de ENCAPSULACION. Registro de desplazamiento de 2 bits!!!
 - [ ] unary-ii-bmax
 - [ ] unary-modn
 - [ ] sysdiv3: Divisor entre 3
