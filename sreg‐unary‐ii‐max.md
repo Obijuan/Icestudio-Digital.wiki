@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
-* [Componente 02-sys-SR-basic: Registro-de-desplazamiento-del-sistema-de-2-bits](#componente-02-sys-sr-basic-registro-de-desplazamiento-del-sistema-de-2-bits)  
+* [Componente 02-sys-SR-basic](#componente-02-sys-sr-basic)  
 
 
 🚧 TODO 🚧
