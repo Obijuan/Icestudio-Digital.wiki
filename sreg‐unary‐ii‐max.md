@@ -46,9 +46,9 @@ Se trata de un **registro de desplazamiento del sistema de 2 bits**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic.svg)  
 
-🚧 TODO 🚧
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque 02-Sys-SR-basic
 
-En esta figura se muestra el significado de todos los iconos situados dentro del bloque sysdiv2
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-2.svg)  
 
