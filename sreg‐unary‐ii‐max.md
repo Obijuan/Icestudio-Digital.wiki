@@ -38,9 +38,11 @@ Dado un circuito con una **funcionalidad específica**, creado a partir de **N e
 
 Así, al usar el bloque **02-Sys-SR-basic** sabemos qué es lo que hace: Es un registro de desplazamiento de 2 bits hacia la derecha. Es decir, que es la conexión serie de 2 biestables del sistema. Podemos considerar este nuevo bloque como un componente primitivo, con el que poder construir otros circuitos. A partir de ahora, además de las puertas lógicas y el biestable DFF del sistema, contamos con **los registros de desplazamiento del sistema**
 
-# Componente 02-Sys-SR-basic: Registro de desplazamiento del sistema de 2 bits
+# Componente 02-Sys-SR-basic
 
 El **componente 02-Sys-SR-basic** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), a partir de la versión 0.1.1. Por eso lo denominamos como **iceSRegs.02-Sys-SR-basic**
+
+Se trata de un registro de desplazamiento del sistema de 2 bits
 
 🚧 TODO 🚧
 
@@ -63,6 +65,9 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-4.svg)  
 
 Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
+
+🚧 TODO 🚧
+* Se considera básico porque no se tiene acceso a los biestables internos, sólo al de la derecha (su salida). Y tambpoco se pueden establecer sus valores iniciales: Se supone que valen 0
 
 # Implementación de sysdiv2
 
