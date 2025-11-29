@@ -42,11 +42,11 @@ Así, al usar el bloque **02-Sys-SR-basic** sabemos qué es lo que hace: Es un r
 
 El **componente 02-Sys-SR-basic** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), a partir de la versión 0.1.1. Por eso lo denominamos como **iceSRegs.02-Sys-SR-basic**
 
-Se trata de un registro de desplazamiento del sistema de 2 bits
+Se trata de un **registro de desplazamiento del sistema de 2 bits**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic.svg)  
 
 🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
 
 En esta figura se muestra el significado de todos los iconos situados dentro del bloque sysdiv2
 
