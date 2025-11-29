@@ -6,3 +6,6 @@
 
 🚧 TODO 🚧
 
+# Ficha: Registro de desplazamiento de 2 bits
+
+🚧 TODO 🚧
