@@ -21,5 +21,12 @@
 
 # Descripción
 
+En este **fragmento** de circuito se muestran **dos biestables** conectados en **serie**. Por el biestable de la izquierda entran los bits, y por el de la derecha salen. Esta configuración la denominamos un **registro de desplazamiento** de 2 bits. La parte izquierda se denomina la **entrada serie** y la parte derecha la **salida serie**
+
+Dado que hay 2 biestables conectados en serie, el efecto de este fragmento es **retrasar 2 ciclos** la señal de entrada
+
+# Registro de desplazamiento de 2 bits
+
+
 🚧 TODO 🚧  
-* Definición de registro de desplazamiento
+
