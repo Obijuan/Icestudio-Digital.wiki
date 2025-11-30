@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 * [Componente 02-sys-SR-basic](#componente-02-sys-sr-basic)  
+* [Implementación de 02-sys-SR-basic](#implementaci%C3%B3n-de-02-sys-sr-basic)  
 
 
 🚧 TODO 🚧
