@@ -7,6 +7,7 @@
 * [Ficha: Registro de desplazamiento de 2 bits](#ficha-registro-de-desplazamiento-de-2-bits)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Registro de desplazamiento de 2 bits](#registro-de-desplazamiento-de-2-bits)  
 
 
 🚧 TODO 🚧  
