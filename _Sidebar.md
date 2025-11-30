@@ -41,8 +41,9 @@
 035. [1sysdff0-not](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not)  
 036. [delay1](https://github.com/Obijuan/Icestudio-Digital/wiki/delay1)  
 037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
-038. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)  
-039. [unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90max)  
+038. [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)🚧       
+038. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)🚧       
+039. [unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90max)🚧       
 040. [sreg-unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90max)🚧        
 039. [unary-ii-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax)🚧      
 040. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)🚧         
