@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Registro de desplazamiento de 2 bits](#registro-de-desplazamiento-de-2-bits)  
+* [Evolución de estado](#evoluci%C3%B3n-del-estado)  
 
 
 🚧 TODO 🚧  
@@ -29,6 +30,8 @@ Dado que hay 2 biestables conectados en serie, el efecto de este fragmento es **
 # Registro de desplazamiento de 2 bits
 
 Los registros de desplazamiento **transportan** los bits de izquierda a derecha, uno por cada ciclo del reloj. Se comportan por tanto como **cintas transportadoras** de bits. Como el desplazamiento se realiza hacia la derecha, estos registros también reciben el nombre de **registros de desplazamiento a la derecha**
+
+# Evolución del estado
 
 🚧 TODO 🚧  
 
