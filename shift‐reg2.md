@@ -17,8 +17,6 @@
 
 # Descargas
 
-🚧 TODO 🚧  
-
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.png?raw=true))  
 
 # Descripción
