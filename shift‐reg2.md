@@ -6,6 +6,8 @@
 
 * [Ficha: Registro de desplazamiento de 2 bits](#ficha-registro-de-desplazamiento-de-2-bits)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+
 
 🚧 TODO 🚧  
 
@@ -19,6 +21,6 @@
 
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.png?raw=true))  
 
-* [Descripción](#descripci%C3%B3n)  
+# Descripción
 
 🚧 TODO 🚧  
