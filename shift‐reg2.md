@@ -22,3 +22,4 @@
 # Descripción
 
 🚧 TODO 🚧  
+* Definición de registro de desplazamiento
