@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Registro de desplazamiento de 2 bits](#ficha-registro-de-desplazamiento-de-2-bits)  
 🚧 TODO 🚧  
 
 # Ficha: Registro de desplazamiento de 2 bits
