@@ -35,5 +35,7 @@ Los registros de desplazamiento **transportan** los bits de izquierda a derecha,
 
 🚧 TODO 🚧  
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/estado-1.svg)  
+
 (Dibujo de la recepción de los bits genéricos a, b, partiendo del estado ini 00, y terminado recibiendo infinitos 0 para que el estado final sea también 00)
 
