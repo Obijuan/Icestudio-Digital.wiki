@@ -10,6 +10,11 @@
 * [Registro de desplazamiento de 2 bits](#registro-de-desplazamiento-de-2-bits)  
 * [Evolución de estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 
 🚧 TODO 🚧  
@@ -50,8 +55,23 @@ Este es el **diagrama de estados** de la evolución del estado anterior: un regi
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/diagrama-estados-1.svg)  
 
+# Cronograma
+
 🚧 TODO 🚧  
 
+# Conceptos nuevos
+🚧 TODO 🚧  
 
+# Enlaces
 
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
