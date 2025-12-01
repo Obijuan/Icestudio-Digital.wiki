@@ -33,9 +33,12 @@ Los registros de desplazamiento **transportan** los bits de izquierda a derecha,
 
 # Evolución del estado
 
+El registro de desplazamiento es un **tablero de 2 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que inicialmente llega el bit genérico `a` y en el ciclo 1 el bit `b`, y tras ellos todo ceros. Esta es la evaluación:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/estado-1.svg)   
+
+Al cabo de **2 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **ba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 3) sale el bit `b` y en el ciclo 4 el registro llega al **estado final** (que es el mismo que el inicial)
+
 🚧 TODO 🚧  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/estado-1.svg)  
-
-(Dibujo de la recepción de los bits genéricos a, b, partiendo del estado ini 00, y terminado recibiendo infinitos 0 para que el estado final sea también 00)
 
