@@ -5,3 +5,8 @@
 # Contenido
 
 🚧 TODO 🚧  
+
+# Ficha: Encapsulación del registro de desplazamiento de 2 bits
+
+🚧 TODO 🚧  
+
