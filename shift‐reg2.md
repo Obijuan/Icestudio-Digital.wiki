@@ -16,9 +16,6 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-
-🚧 TODO 🚧  
-
 # Ficha: Registro de desplazamiento de 2 bits
 
 ![shift-reg2](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/shift-reg2.svg)  
