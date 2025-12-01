@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Registro de desplazamiento de 2 bits](#registro-de-desplazamiento-de-2-bits)  
 * [Evolución de estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
 
 
 🚧 TODO 🚧  
@@ -43,6 +44,14 @@ En esta **animación** lo vemos en funcionamiento. Al verla se comprende mejor e
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/estado-3.gif)  
 
+# Diagrama de estados
+
+Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 2 bitss al que le llega por la entrada los bits `a` y `b`, en ese orden, y tras ello todos ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/diagrama-estados-1.svg)  
+
 🚧 TODO 🚧  
+
+
 
 
