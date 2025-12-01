@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Encapsulación del registro de desplazamiento de 2 bits](#ficha-encapsulaci%C3%B3n-del-registro-de-desplazamiento-de-2-bits)  
 🚧 TODO 🚧  
 
 # Ficha: Encapsulación del registro de desplazamiento de 2 bits
