@@ -39,7 +39,7 @@ El registro de desplazamiento es un **tablero de 2 casillas**. Por la entrada se
 
 Al cabo de **2 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **ba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 3) sale el bit `b` y en el ciclo 4 el registro llega al **estado final** (que es el mismo que el inicial)
 
-En esta **animación** lo vemos en funcionamiento
+En esta **animación** lo vemos en funcionamiento. Al verla se comprende mejor el concepto **desplazamiento**, y cómo, efectivamente, este registro se comporta como una **cinta transportadora**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/shift-reg2/estado-3.gif)  
 
