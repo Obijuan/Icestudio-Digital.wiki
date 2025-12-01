@@ -1,5 +1,5 @@
 # Circuito 038-shift-reg2
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/shift) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/shift) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic) |
 |----|----|---| 
 
 # Contenido
