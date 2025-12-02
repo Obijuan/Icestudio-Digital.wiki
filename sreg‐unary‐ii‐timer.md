@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Registro de desplazamiento de 2 bits](#ficha-registro-de-desplazamiento-de-2-bits)  
+* [Ficha: Temporizador unario-ii implementado con registro de desplazamiento](#ficha-temporizador-unario-ii-implementado-con-registro-de-desplazamiento)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
