@@ -35,7 +35,7 @@ A este tipo de circuitos los llamamos **temporizadores**. Primero arrancan y lue
 
 # Diagrama de estados
 
-Este es el **diagrama de estado** del circuito **unary-ii-max**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+Este es el **diagrama de estado** del circuito **unary-ii-timer**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/diagrama-estado.svg)  
 
