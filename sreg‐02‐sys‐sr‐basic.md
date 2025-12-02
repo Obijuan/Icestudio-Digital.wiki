@@ -68,22 +68,6 @@ Desde **Icestudio** basta con hacer doble click para entrar en el bloque y compr
 
 El pin de salida superior está no conectado (nc). Se añade para que los pines `si`  y `so` estén a la misma altura y resulte sencillo la conexión en serie entre registros de desplazamiento y biestables
 
-🚧 TODO 🚧  
-
-
-
-El componente **sysdiv2** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
-
-Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podemos ver la implementación, que en este caso es el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)  
-
-Esta es su implementación:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/implementacion-1.png)  
-
-Los pines del bloque se muestran en la izquierda y la derecha como etiquetas oscuras sin nombre (porque no se han asignado nombres a los pines). Estos pines se conectan a los componentes de la implementación mediante etiquetas (pero se podrían conectar directamente)
-
-En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
-
 🚧 TODO 🚧
 
 *  [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
