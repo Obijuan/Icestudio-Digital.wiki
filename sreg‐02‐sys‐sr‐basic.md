@@ -9,5 +9,7 @@
 
 # Ficha: Encapsulación del registro de desplazamiento de 2 bits
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic.svg)  
+
 🚧 TODO 🚧  
 
