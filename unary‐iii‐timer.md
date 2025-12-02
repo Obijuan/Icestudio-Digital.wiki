@@ -31,5 +31,11 @@
 
 Es un **temporizador** unario de 3 marcas, que cuenta hasta el ciclo 3, y activa la señal **MAX**. Se construye a partir del contador unario de 3 marcas, [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii), quedándose sólo con la salida del biestable derecho. El resto de biestables no están conectados hacia el exterior
 
+# Diagrama de estados
+
+Este es el **diagrama de estado** del circuito **unary-iii-timer**, que es similar al de [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
+
+https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/diagrama-estados.svg
+
 🚧 TODO 🚧
 
