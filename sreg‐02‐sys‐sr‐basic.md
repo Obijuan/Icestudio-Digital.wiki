@@ -13,6 +13,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
