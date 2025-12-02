@@ -42,11 +42,9 @@ Se trata de un **registro de desplazamiento del sistema de 2 bits**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic.svg)  
 
-🚧 TODO 🚧  
-
 En esta figura se muestra el significado de todos los iconos situados dentro del bloque **02-Sys-SR-basic**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic-2.svg)  
 
 * **Icono chincheta** 📌: Se utiliza como símbolo en el biestable del sistema para indicar que **retiene** información. Es capaz de recordar 1 bit, durante 1 ciclo del reloj del sistema
 * **Icono chinchetas** 📌📌: En el registro de desplazamiento se utilizan 2 chinchetas para indicar que el componente tiene más de 1 biestables (2 ó más biestables)
@@ -56,6 +54,8 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus dos biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `00`
 
 # Implementación de 02-Sys-SR-basic
+
+🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic-3.svg)  
 
