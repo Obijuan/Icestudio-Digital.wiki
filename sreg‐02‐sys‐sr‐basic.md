@@ -14,6 +14,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Recursos](#recursos)  
+* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
@@ -98,6 +99,16 @@ El cronograma es el mismo que para el circuito [shift-reg2](https://github.com/O
 # Recursos
 
 Los recursos son los mismos que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2). No se incrementan por aplicar el principio de encapsulación
+
+# Recopilación de componentes
+
+🚧 TODO 🚧
+
+Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
+
+Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos**, que denominamos **componentes derivados** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **sysdiv2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
