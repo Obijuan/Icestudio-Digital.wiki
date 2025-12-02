@@ -47,16 +47,14 @@ Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. N
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/measure-1.png)  
 
 # Recursos
-
-🚧 TODO 🚧
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
