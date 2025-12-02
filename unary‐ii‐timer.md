@@ -35,7 +35,7 @@ Es en realidad un circuito que empieza a contar ciclos en el **ciclo 0**, y acti
 
 Este es el **diagrama de estado** del circuito **unary-ii-max**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/diagrama-estado.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/diagrama-estado.svg)  
 
 En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). En este estado es cuando se activa la señal MAX para indicar que han transcurrido los 2 ciclos
 
@@ -43,7 +43,7 @@ En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al esta
 
 La salida del circuito **unary-ii-max** es la **señal MAX** que se toma del biestable de más a la derecha
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/cronograma.svg)  
 
 La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
 
@@ -55,7 +55,7 @@ Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **t
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/meassure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/meassure-1.png)  
 
 # Recursos
 
