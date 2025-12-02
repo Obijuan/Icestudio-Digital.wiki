@@ -17,6 +17,6 @@
 
 🚧 TODO 🚧
 
-* **Circuito Icestudio**: [unary-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/unary-ii-timer/unary-ii-timer.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.png?raw=true))  
+* **Circuito Icestudio**: [unary-iii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.png?raw=true))  
 
