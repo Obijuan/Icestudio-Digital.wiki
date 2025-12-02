@@ -47,8 +47,6 @@ La salida del circuito **unary-ii-timer** es la **señal MAX** que se toma del b
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-timer/cronograma.svg)  
 
-🚧 TODO 🚧
-
 La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
 
 Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
