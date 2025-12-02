@@ -14,7 +14,7 @@
 
 🚧 TODO 🚧
 
-# Ficha: Registro de desplazamiento de 2 bits
+# Ficha: Temporizador unario-ii implementado con registro de desplazamiento
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/sreg-unary-ii-max.svg)  
 
