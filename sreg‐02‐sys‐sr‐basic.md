@@ -10,6 +10,7 @@
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 * [Componente 02-sys-SR-basic](#componente-02-sys-sr-basic)  
 * [Implementación de 02-sys-SR-basic](#implementaci%C3%B3n-de-02-sys-sr-basic) 
+* [Evolución del estado](#evoluci%C3%B3n-del-estado) 
 
 🚧 TODO 🚧  
 
@@ -67,6 +68,14 @@ Desde **Icestudio** basta con hacer doble click para entrar en el bloque y compr
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic-4.png)  
 
 El pin de salida superior está no conectado (nc). Se añade para que los pines `si`  y `so` estén a la misma altura y resulte sencillo la conexión en serie entre registros de desplazamiento y biestables
+
+
+# Evolución del estado
+
+Es la misma que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/estado-1.svg)  
+
 
 🚧 TODO 🚧
 
