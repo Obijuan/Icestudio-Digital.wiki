@@ -61,7 +61,7 @@ En este figura se muestra la implementación del bloque **02-sys-SR-basic**. La 
 
 Cuando se implementa un bloque en Icestudio, las señales de relo **NO SE CONECTAN** automáticamente al reloj del sistema, sino que hay que hacerlo explícitamente, bien usando cables o etiquetas
 
-Los pines de entrada y salida del componente que se implementa son unas etiquetas especiales que tienen el color de fondo oscuro  
+Los pines de entrada y salida del componente que se implementa son unas etiquetas especiales que tienen el color de fondo oscuro. 
 Desde **Icestudio** basta con hacer doble click para entrar en el bloque y comprobar su implementación:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic-4.png)  
