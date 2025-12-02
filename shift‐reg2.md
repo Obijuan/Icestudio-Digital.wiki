@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Registro de desplazamiento de 2 bits](#registro-de-desplazamiento-de-2-bits)  
-* [Evolución de estado](#evoluci%C3%B3n-del-estado)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Conceptos nuevos](#conceptos-nuevos) 
