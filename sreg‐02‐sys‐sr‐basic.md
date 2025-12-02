@@ -90,7 +90,7 @@ Es el mismo que para el circuito [shift-reg2](https://github.com/Obijuan/Icestud
 
 # Cronograma
 
-El cronograma ss el mismo que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
+El cronograma es el mismo que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/cronograma-1.svg)  
 
