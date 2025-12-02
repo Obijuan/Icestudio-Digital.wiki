@@ -37,5 +37,7 @@ El **diagrama de estado** es el mismo que el de [unary-iii](https://github.com/O
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/diagrama-estados.svg)  
 
+# Cronograma
+
 🚧 TODO 🚧
 
