@@ -27,7 +27,7 @@
 
 # Descripción
 
-El circuito es un **temporizador unario de 2 marcas** similar a [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii), pero añadiendo una señal nueva: **bmax**. El significado del nombre es: **below max**. Esta señal es la **inversa** de **MAX**. Su comportamiento se describe así:
+El circuito es un **temporizador unario de 2 marcas** similar a [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer), pero añadiendo una señal nueva: **bmax**. El significado del nombre es: **below max**. Esta señal es la **inversa** de **MAX**. Su comportamiento se describe así:
 
 * **bmax=1**: El contador unario NO ha alcanzado el valor máximo, está por debajo
 * **bmax=0**: El contador NO está por debajo del máximo, está en el máximo
