@@ -110,17 +110,13 @@ Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuev
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Registro de desplazamiento**: Conexión serie de biestables, que hace que los bits se desplacen
-* **Registro de desplazamiento hacia la derecha**: Los bits se mueven de izquierda a derecha
-* **Entrada serie**: Entrada del biestable que está a la izquierda del registro de desplazamiento
-* **Salida serie**: Salida dle biestable que está a la derecha del registro de desplazamiento
+* **iceheart.02-sys-SR-basic**: Nuevo bloque que encapsula a un **registro de desplazamiento de 2 bits**, del sistema. Este bloque se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
+* **Principio de encapsulación**: Ocultamiento de la implementación de un circuito dentro un bloque, al que sólo se puede acceder mediante sus pines entrada y salida. Este nuevo bloque se puede usar como un ladrillo para construir circuitos más complejos
+* **Elementos derivados** / **Componentes derivados**: Son los nuevos bloques que constuirmos a partir de otros bloques, utilizando el principio de encapsulación
 
 # Enlaces
 
-* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
-* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+* [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
 
 # Autor
 
@@ -129,11 +125,5 @@ Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuev
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-🚧 TODO 🚧
-
-*  [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
 
 
