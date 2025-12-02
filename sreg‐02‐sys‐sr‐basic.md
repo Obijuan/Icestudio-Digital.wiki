@@ -7,6 +7,7 @@
 * [Ficha: Encapsulación del registro de desplazamiento de 2 bits](#ficha-encapsulaci%C3%B3n-del-registro-de-desplazamiento-de-2-bits)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 
 🚧 TODO 🚧  
 
