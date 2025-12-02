@@ -40,9 +40,9 @@ El **componente 02-Sys-SR-basic** es el primero que hemos construido mediante **
 
 Se trata de un **registro de desplazamiento del sistema de 2 bits**
 
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic.svg)  
+🚧 TODO 🚧  
 
 En esta figura se muestra el significado de todos los iconos situados dentro del bloque **02-Sys-SR-basic**
 
