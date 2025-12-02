@@ -35,11 +35,11 @@ Este es el primer circuito construido con un **componente derivado**
 
 # Diagrama de estados
 
+Este es el **diagrama de estado** del circuito **sreg-unary-ii-timer**, que es similar al de [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-timer/diagrama-estado.svg)  
+
 🚧 TODO 🚧
-
-Este es el **diagrama de estado** del circuito **unary-ii-timer**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/diagrama-estado.svg)  
 
 En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). En este estado es cuando se activa la señal MAX para indicar que han transcurrido los 2 ciclos
 
