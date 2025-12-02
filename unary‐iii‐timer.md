@@ -6,6 +6,15 @@
 
 * [Ficha: Temporizador unario de 3 ciclos](#ficha-temporizador-unario-de-3-ciclos)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 🚧 TODO 🚧
 
@@ -15,8 +24,9 @@
 
 # Descargas
 
-🚧 TODO 🚧
-
 * **Circuito Icestudio**: [unary-iii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.png?raw=true))  
 
+# Descripción
+
+🚧 TODO 🚧
