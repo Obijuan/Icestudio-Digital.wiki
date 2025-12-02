@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Señal MAX. 2 Ciclos transcurridos](#ficha-se%C3%B1al-max-2-ciclos-transcurridos)  
+* [Ficha: Temporizador unario de 2 ciclos](#ficha-temporizador-unario-de-2-ciclos)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Diagrama de estados](#diagrama-de-estados)  
