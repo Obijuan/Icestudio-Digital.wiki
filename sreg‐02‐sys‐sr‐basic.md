@@ -26,3 +26,4 @@ Para su creación se aplica el **principio de encapsulación**, que es una de la
 
 🚧 TODO 🚧  
 
+* Mismos recursos que shift-reg2 (no se incrementa el consumo por aplicar la encapsulación)  
