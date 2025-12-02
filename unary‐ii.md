@@ -72,6 +72,8 @@ Si nos fijamos en la salida del biestable **B0**, vemos que se pone a `1` **cuan
 
 Por eso, esta señal la denominamos **MAX**. Hemos alcanzado el valor máximo. Estamos en saturación
 
+Este contador está implementando mediante un **registro de desplazamiento de 2 bits**, al que sus salidas se han conectado a los LEDs
+
 # Contando hasta el ciclo 2
 
 Como sólo tenemos **2 biestables**, sólo podemos representar **2 marcas** y por tanto sólo podemos **contar hasta 2**. En esta figura se representa la evolución del estado a medida que transcurren los ciclos. En vez de los valores `1` y `0` se utiliza la marca 🟢️ y su ausencia
