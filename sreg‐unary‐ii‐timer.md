@@ -39,15 +39,15 @@ Este es el **diagrama de estado** del circuito **sreg-unary-ii-timer**, que es s
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-timer/diagrama-estado.svg)  
 
-🚧 TODO 🚧
-
 En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). En este estado es cuando se activa la señal MAX para indicar que han transcurrido los 2 ciclos
 
 # Cronograma
 
 La salida del circuito **unary-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-timer/cronograma.svg)  
+
+🚧 TODO 🚧
 
 La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
 
