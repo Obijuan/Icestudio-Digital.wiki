@@ -69,6 +69,7 @@ Este es el resultado:
 # Conceptos nuevos
 
 * **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
+* **Temporizador de ciclos**: Circuito que cuenta ciclos y nos informa cuando ha alcanzado el valor máximo
 
 # Enlaces
 
