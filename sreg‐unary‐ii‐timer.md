@@ -25,7 +25,7 @@
 
 # Descripción
 
-Se implementa el mismo circuito que [unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90max): es un **contador unario de 2 marcas** que activa la **señal MAX** (y enciende el LED) cuándo se alcanza el valor máximo de la cuenta: 🟢🟢
+Se implementa el mismo circuito que [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer): es un **temporizador unario de 2 marcas** que activa la **señal MAX** (y enciende el LED) cuándo se alcanza el valor máximo de la cuenta: 🟢🟢
 
 En este circuito se aplica el **principio de encapsulación** para crear un **bloque nuevo** denominado **02-Sys-SR-basic**, que se encuentra en la colección [iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki). Se trata de un **registro de desplazamiento del sistema de 2 bits**, que se construye mediante la conexión serie de dos biestables del sistema. Por su **entrada serie** se introduce el valor constante `1` y por su **salida serie** se recibe ese mismo `1` dos ciclos después
 
