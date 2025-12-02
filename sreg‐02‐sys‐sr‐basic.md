@@ -10,7 +10,13 @@
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 * [Componente 02-sys-SR-basic](#componente-02-sys-sr-basic)  
 * [Implementación de 02-sys-SR-basic](#implementaci%C3%B3n-de-02-sys-sr-basic) 
-* [Evolución del estado](#evoluci%C3%B3n-del-estado) 
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 🚧 TODO 🚧  
 
@@ -75,6 +81,41 @@ El pin de salida superior está no conectado (nc). Se añade para que los pines 
 Es la misma que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/estado-1.svg)  
+
+# Diagrama de estados
+
+Es el mismo que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/diagrama-estados-1.svg)  
+
+# Cronograma
+
+El cronograma ss el mismo que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/cronograma-1.svg)  
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Registro de desplazamiento**: Conexión serie de biestables, que hace que los bits se desplacen
+* **Registro de desplazamiento hacia la derecha**: Los bits se mueven de izquierda a derecha
+* **Entrada serie**: Entrada del biestable que está a la izquierda del registro de desplazamiento
+* **Salida serie**: Salida dle biestable que está a la derecha del registro de desplazamiento
+
+# Enlaces
+
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
 🚧 TODO 🚧
