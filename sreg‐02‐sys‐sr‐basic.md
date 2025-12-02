@@ -8,6 +8,8 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
+* [Componente 02-sys-SR-basic](#componente-02-sys-sr-basic)  
+* [Implementación de 02-sys-SR-basic](#implementaci%C3%B3n-de-02-sys-sr-basic) 
 
 🚧 TODO 🚧  
 
@@ -30,6 +32,30 @@ Para su creación se aplica el **principio de encapsulación**, que es una de la
 Dado un circuito con una **funcionalidad específica**, creado a partir de la conexión de **N elementos**, podemos construir un **bloque nuevo**, que contenga en su interior el circuito anterior. La funcionalidad de este nuevo bloque es la misma, pero su complejidad está "encapsulada". Esto nos permite usar el nuevo bloque para construir nuevos circuitos más complejos, sin necesidad de conocer los detalles internos. Hemos hecho **abstracción** de ellos y nos quedamos con lo esencial
 
 Así, al usar el bloque **02-Sys-SR-basic** sabemos qué es lo que hace: Es un registro de desplazamiento de 2 bits hacia la derecha. Es decir, que es la conexión serie de 2 biestables del sistema. Podemos considerar este nuevo bloque como un **componente primitivo**, con el que poder construir otros circuitos. A partir de ahora, además de las puertas lógicas y el biestable DFF del sistema, contamos con **los registros de desplazamiento del sistema**
+
+
+# Componente 02-Sys-SR-basic
+
+El **componente 02-Sys-SR-basic** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), a partir de la versión 0.1.1. Por eso lo denominamos como **iceSRegs.02-Sys-SR-basic**
+
+Se trata de un **registro de desplazamiento del sistema de 2 bits**
+
+🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic.svg)  
+
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque **02-Sys-SR-basic**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/icesreg-02-sys-sr-basic-2.svg)  
+
+* **Icono chincheta** 📌: Se utiliza como símbolo en el biestable del sistema para indicar que **retiene** información. Es capaz de recordar 1 bit, durante 1 ciclo del reloj del sistema
+* **Icono chinchetas** 📌📌: En el registro de desplazamiento se utilizan 2 chinchetas para indicar que el componente tiene más de 1 biestables (2 ó más biestables)
+* **Número 2**: El número en la parte inferior izquierda indica que este componente tiene **2 biestables** conectados en serie
+* **Flecha hacia la derecha** ➡️: Indica que los bits se desplazan desde la izquierda hacia la derecha. Es decir, desde la entrada hacia la salida
+
+Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus dos biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `00`
+
+# Implementación de 02-Sys-SR-basic
 
 🚧 TODO 🚧  
 
