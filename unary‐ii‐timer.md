@@ -16,9 +16,9 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-# Ficha: Señal MAX. 2 Ciclos transcurridos
+# Ficha: Temporizador unario de 2 ciclos
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-max/unary-ii-max.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.svg)  
 
 # Descargas
 
