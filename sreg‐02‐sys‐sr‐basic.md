@@ -55,9 +55,20 @@ Este componente se considera **Básico** porque NO se tiene acceso a los biestab
 
 # Implementación de 02-Sys-SR-basic
 
-🚧 TODO 🚧  
+En este figura se muestra la implementación del bloque **02-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Ambos biestables están conectados en serie: la salida del primero se conecta a la entrada del segundo. La entrada del primero es la **entrada serie** y la salida del segundo es la **salida serie**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic-3.svg)  
+
+Cuando se implementa un bloque en Icestudio, las señales de relo **NO SE CONECTAN** automáticamente al reloj del sistema, sino que hay que hacerlo explícitamente, bien usando cables o etiquetas
+
+Los pines de entrada y salida del componente que se implementa son unas etiquetas especiales que tienen el color de fondo oscuro  
+Desde **Icestudio** basta con hacer doble click para entrar en el bloque y comprobar su implementación:
+
+(Pantallazo)  
+
+🚧 TODO 🚧  
+
+
 
 El componente **sysdiv2** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
 
