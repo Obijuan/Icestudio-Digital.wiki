@@ -113,6 +113,8 @@ Realizamos la **medición** de las señales de los **tres biestables**. Necesita
 Este es el resultado:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii/measure-1.png)  
+
+
 # Recursos
 
 
