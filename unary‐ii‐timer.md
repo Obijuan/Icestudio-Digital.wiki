@@ -31,6 +31,8 @@ Este circuito es prácticamente igual a [unary-ii](https://github.com/Obijuan/Ic
 
 Es en realidad un circuito que empieza a contar ciclos en el **ciclo 0**, y activa su señal MAX cuando se ha alcanzado el **ciclo 2**. Es decir, que **se dispara** en el ciclo 2. El valor de la cuenta no nos interesa, sólo si han transcurrido los 2 ciclos
 
+A este tipo de circuitos los llamamos **temporizadores**. Primero arrancan y luego nos informar cuándo se ha alcanzado su valor máximo (el valor de la temporización). No nos interesa el estado de la cuenta, sólo cuándo han transcurrido los ciclos máximos
+
 # Diagrama de estados
 
 Este es el **diagrama de estado** del circuito **unary-ii-max**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
