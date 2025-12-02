@@ -43,7 +43,7 @@ En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al esta
 
 # Cronograma
 
-La salida del circuito **unary-ii-max** es la **señal MAX** que se toma del biestable de más a la derecha
+La salida del circuito **unary-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/cronograma.svg)  
 
