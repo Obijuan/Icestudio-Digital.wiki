@@ -5,11 +5,21 @@
 # Contenido
 
 * [Ficha: Encapsulación del registro de desplazamiento de 2 bits](#ficha-encapsulaci%C3%B3n-del-registro-de-desplazamiento-de-2-bits)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
+
 🚧 TODO 🚧  
 
 # Ficha: Encapsulación del registro de desplazamiento de 2 bits
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic.svg)  
+
+# Descargas
+
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg‐02‐sys‐sr‐basic/sreg‐02‐sys‐sr‐basic.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg‐02‐sys‐sr‐basic/sreg‐02‐sys‐sr‐basic.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg‐02‐sys‐sr‐basic/sreg‐02‐sys‐sr‐basic.png?raw=true))  
+
+# Descripción
+
 
 🚧 TODO 🚧  
 
