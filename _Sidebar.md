@@ -43,7 +43,7 @@
 037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
 038. [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 039. [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic)   
-038. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)🚧       
+040. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)  
 039. [unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90max)🚧       
 040. [sreg-unary-ii-max](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90max)🚧        
 039. [unary-ii-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax)🚧      
