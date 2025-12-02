@@ -6,3 +6,6 @@
 
 🚧 TODO 🚧
 
+# Ficha: Temporizador unario de 3 ciclos
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/unary-iii-timer.svg)  
