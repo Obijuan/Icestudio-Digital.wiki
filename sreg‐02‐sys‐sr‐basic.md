@@ -94,6 +94,10 @@ El cronograma es el mismo que para el circuito [shift-reg2](https://github.com/O
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/cronograma-1.svg)  
 
+# Recursos
+
+Los recursos son los mismos que para el circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2). No se incrementan por aplicar el principio de encapsulación
+
 # Conceptos nuevos
 
 🚧 TODO 🚧
@@ -122,6 +126,4 @@ El cronograma es el mismo que para el circuito [shift-reg2](https://github.com/O
 
 *  [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki)
 
-🚧 TODO 🚧  
 
-* Mismos recursos que shift-reg2 (no se incrementa el consumo por aplicar la encapsulación)  
