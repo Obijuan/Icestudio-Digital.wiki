@@ -16,7 +16,7 @@
 
 # Ficha: Temporizador unario-ii implementado con registro de desplazamiento
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-max/sreg-unary-ii-max.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-ii-timer/sreg-unary-ii-timer.svg)  
 
 # Descargas
 
