@@ -47,9 +47,9 @@ Este componente se considera **Básico** porque NO se tiene acceso a los biestab
 
 # Implementación de 03-Sys-SR-basic
 
-🚧 TODO 🚧
+En este figura se muestra la implementación del bloque **03-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Todos los biestables están conectados en serie: la salida de los biestables a la izquierda se conectan a las entradas de los biestables de la derecha. La entrada del primero es la **entrada serie** y la salida del tercero es la **salida serie**
 
-En este figura se muestra la implementación del bloque **02-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Ambos biestables están conectados en serie: la salida del primero se conecta a la entrada del segundo. La entrada del primero es la **entrada serie** y la salida del segundo es la **salida serie**
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic-3.svg)  
 
