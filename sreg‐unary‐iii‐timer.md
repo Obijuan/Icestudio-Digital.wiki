@@ -10,6 +10,7 @@
 * [Componente 03-sys-SR-basic](#componente-03-sys-sr-basic)  
 * [Implementación de 03-sys-SR-basic](#implementaci%C3%B3n-de-03-sys-sr-basic)  
 * [Diagrama de estados](#diagrama-de-estados)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
@@ -60,6 +61,10 @@ Esta es la implementación en Icestudio:
 El **diagrama de estado** es el mismo que el de [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer)  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/diagrama-estados.svg)  
+
+# Evolución del estado
+
+🚧 TODO 🚧
 
 # Cronograma
 
