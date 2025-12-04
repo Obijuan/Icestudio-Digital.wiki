@@ -27,6 +27,8 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg)  
 
+# Descargas
+
 * **Circuito Icestudio**: Caso de estudio: [unary-12.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-n.png?raw=true))  
 
