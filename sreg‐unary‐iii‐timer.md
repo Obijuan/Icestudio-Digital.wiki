@@ -29,7 +29,7 @@
 
 Se implementa el mismo circuito que [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer): es un **temporizador unario de 3 marcas** que activa la **señal MAX** (y enciende el LED) cuándo se alcanza el valor máximo de la cuenta: 🟢🟢🟢
 
-Pero se implementa utilizando un **Registro de desplazamiento del sistema de 3 bits** encapsulado. Este **nuevo bloque** es similar al definido en [sreg‐02‐sys‐sr‐basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic) que con un biestable addicional, conectado en serie con los 2 anteriors 
+Pero se implementa utilizando un **Registro de desplazamiento del sistema de 3 bits** encapsulado. Este **nuevo bloque** es similar al definido en [sreg‐02‐sys‐sr‐basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic) que con un biestable addicional, conectado en serie con los 2 anteriors. Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), y se llama **03-sys-SR-basic**
 
 La entrada serie se conecta a la constante `1`, y así queda construido el temporizador. Por la salida serie se recibe un `1` al cabo de 3 ciclos
 
@@ -71,6 +71,7 @@ No hay conceptos nuevos en este circuito
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registro de desplazamiento
 * [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
 # Autor
