@@ -7,16 +7,20 @@
 * [Ficha: Temporizador unario-iii implementado con registro de desplazamiento](#ficha-temporizador-unario-iii-implementado-con-registro-de-desplazamiento)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-
-🚧 TODO 🚧
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Temporizador unario-iii implementado con registro de desplazamiento
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.svg)  
 
 # Descargas
-
-🚧 TODO 🚧
 
 * **Circuito Icestudio**: [sreg-unary-iii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.png?raw=true))  
