@@ -14,6 +14,7 @@
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
+* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
@@ -90,6 +91,16 @@ El resultado de la medición es el mismo que el del circuito [unary-iii-timer](h
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
+
+# Recopilación de componentes
+
+🚧 TODO 🚧
+
+Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
+
+Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos**, que denominamos **componentes derivados** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **02-sys-SR-basic**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
