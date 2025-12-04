@@ -101,8 +101,6 @@ Este circuito empieza a contar en el ciclo 0 y enciendo los leds en los siguient
 
 Este es el primer circuito con el que podemos medir este tiempo de 1µs. Esta es la pinta que tiene en **Icestudio**:
 
-🚧 TODO 🚧
-
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
 
 Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
