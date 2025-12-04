@@ -64,7 +64,9 @@ El **diagrama de estado** es el mismo que el de [unary-iii-timer](https://github
 
 # Evolución del estado
 
-🚧 TODO 🚧
+La evolución del estado es la misma que la del contador unario de 3 marcas: [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/cuenta-1.svg)  
 
 # Cronograma
 
