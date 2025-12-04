@@ -97,9 +97,11 @@ Sustituyendo en la fórmula tenemos que:
 
 $$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
-Este circuito activa la señal (o enciende el LED) transcurridos exactamente **1µs** (un micro-segundo)
+Este circuito empieza a contar en el ciclo 0 y enciendo los leds en los siguientes ciclos. El último LED (D0) se activa con la señal MAX, cuando han transcurrido exactamente **1µs** (un micro-segundo)
 
 Este es el primer circuito con el que podemos medir este tiempo de 1µs. Esta es la pinta que tiene en **Icestudio**:
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
 
