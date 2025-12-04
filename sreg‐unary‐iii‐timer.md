@@ -53,11 +53,7 @@ En este figura se muestra la implementación del bloque **03-sys-SR-basic**. La 
 
 Esta es la implementación en Icestudio:
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic-4.png)  
-
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/icesreg-03-sys-sr-basic3.png)  
 
 # Diagrama de estados
 
