@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Temporizador unario de N ciclos](#ficha-temporizador-unario-de-n-ciclos)  
+
 🚧 TODO 🚧
 
 # Ficha: Temporizador unario de N ciclos
