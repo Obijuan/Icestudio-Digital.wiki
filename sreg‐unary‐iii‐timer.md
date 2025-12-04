@@ -51,9 +51,9 @@ Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. N
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
+El resultado de la medición es el mismo que el del circuito [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer).
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/measure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/measure-01.png)  
 
 # Recursos
 
@@ -64,6 +64,7 @@ Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. N
 
 # Conceptos nuevos
 
+🚧 TODO 🚧
 No hay conceptos nuevos en este circuito
 
 # Enlaces
