@@ -94,11 +94,9 @@ El resultado de la medición es el mismo que el del circuito [unary-iii-timer](h
 
 # Recopilación de componentes
 
+En esta figura se resumen todos los **componentes primitivos** y **componentes derivados** utilizados hasta el momento
+
 🚧 TODO 🚧
-
-Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
-
-Utilizando el **Principio de encapsulación** iremos construyendo **bloques nuevos**, que denominamos **componentes derivados** que luego utilizaremos para construir a su vez otros circuitos más complejos. En esta figura se recopilan todos los componentes primitivos que ya conocemos, junto al nuevo bloque **02-sys-SR-basic**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/recopilacion-componentes.svg)  
 
