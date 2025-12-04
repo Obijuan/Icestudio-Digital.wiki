@@ -126,7 +126,7 @@ Si esto lo pasamos a tiempo (calculando $$D_{max}$$), tenemos que **el tiempo m�
 
 $$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640x10^{-6} = 640µs$$
 
-¡¡Sólo podmeos medir un tiempo igual a **640µs** (aprox.)!!
+¡¡Sólo podemos medir un tiempo igual a **640µs** (aprox.)!!
 
 # Problemas a resolver
 
