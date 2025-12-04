@@ -33,5 +33,13 @@ Pero se implementa utilizando un **Registro de desplazamiento del sistema de 3 b
 
 La entrada serie se conecta a la constante `1`, y así queda construido el temporizador. Por la salida serie se recibe un `1` al cabo de 3 ciclos
 
+# Diagrama de estados
+
+El **diagrama de estado** es el mismo que el de [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer)  
+
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/diagrama-estados.svg)  
+
+
 
