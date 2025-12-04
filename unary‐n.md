@@ -65,8 +65,6 @@ A partir del ciclo N, el estado siempre es `111...1`, y no se producen más camb
 
 # Cronograma
 
-🚧 TODO 🚧
-
 Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **unary-n**, lo que se obtiene es la función **step-N**: Un escalón en el **ciclo N**. Esta es la señal que se utiliza como **arranque** o inicialización de otros circuitos
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cronograma.svg)  
