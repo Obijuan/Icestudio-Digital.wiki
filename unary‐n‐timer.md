@@ -10,5 +10,7 @@
 
 # Ficha: Temporizador unario de N ciclos
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.svg)   
+
 🚧 TODO 🚧
 
