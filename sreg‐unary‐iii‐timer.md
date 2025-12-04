@@ -96,9 +96,7 @@ El resultado de la medición es el mismo que el del circuito [unary-iii-timer](h
 
 En esta figura se resumen todos los **componentes primitivos** y **componentes derivados** utilizados hasta el momento
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/recopilacion-componentes.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
