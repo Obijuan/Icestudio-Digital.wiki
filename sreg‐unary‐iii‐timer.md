@@ -37,9 +37,19 @@ La entrada serie se conecta a la constante `1`, y así queda construido el tempo
 
 El **diagrama de estado** es el mismo que el de [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer)  
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/diagrama-estados.svg)  
+
+# Cronograma
+
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/diagrama-estados.svg)  
+La salida del circuito **unary-iii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-iii-timer/cronograma.svg)  
+
+La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 3
+
+Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
 
 
 
