@@ -49,19 +49,13 @@ Este componente se considera **Básico** porque NO se tiene acceso a los biestab
 
 En este figura se muestra la implementación del bloque **03-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Todos los biestables están conectados en serie: la salida de los biestables a la izquierda se conectan a las entradas de los biestables de la derecha. La entrada del primero es la **entrada serie** y la salida del tercero es la **salida serie**
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/icesreg-03-sys-sr-basic2.svg)  
+
+Esta es la implementación en Icestudio:
+
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/icesreg-02-sys-sr-basic-3.svg)  
-
-Cuando se implementa un bloque en Icestudio, las señales de relo **NO SE CONECTAN** automáticamente al reloj del sistema, sino que hay que hacerlo explícitamente, bien usando cables o etiquetas
-
-Los pines de entrada y salida del componente que se implementa son unas etiquetas especiales que tienen el color de fondo oscuro. 
-Desde **Icestudio** basta con hacer doble click para entrar en el bloque y comprobar su implementación:
-
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-02-sys-sr-basic/sreg-02-sys-sr-basic-4.png)  
-
-El pin de salida superior está no conectado (nc). Se añade para que los pines `si`  y `so` estén a la misma altura y resulte sencillo la conexión en serie entre registros de desplazamiento y biestables
-
 
 
 
