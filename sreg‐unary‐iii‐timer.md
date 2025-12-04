@@ -4,11 +4,11 @@
 
 # Contenido
 
+* [Ficha: Temporizador unario-iii implementado con registro de desplazamiento](#ficha-temporizador-unario-iii-implementado-con-registro-de-desplazamiento)  
 
 🚧 TODO 🚧
 
 # Ficha: Temporizador unario-iii implementado con registro de desplazamiento
-
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/sreg-unary-iii-timer.svg)  
 
