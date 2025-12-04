@@ -100,8 +100,7 @@ En esta figura se resumen todos los **componentes primitivos** y **componentes d
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-No hay conceptos nuevos en este circuito
+* **iceheart.03-sys-SR-basic**: Nuevo bloque que encapsula a un **registro de desplazamiento de 3 bits**, del sistema. Este bloque se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
 
 # Enlaces
 
