@@ -6,3 +6,7 @@
 
 🚧 TODO 🚧
 
+# Ficha: Temporizador unario de N ciclos
+
+🚧 TODO 🚧
+
