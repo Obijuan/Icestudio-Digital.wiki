@@ -48,8 +48,6 @@ Las salidas de los biestable están conectados a LEDs. Si pudiésemos ver el fun
 
 En esta **animación** veríamos esta cuenta:
 
-🚧 TODO 🚧
-
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cuenta-2.gif)  
 
 Observamos cómo se produce la cuenta unaria. En cada ciclo aparece una marca nueva, hasta que en el ciclo N se genera la marca N, y se enciende el LED. En los ciclos sucesivos el LED permanece encendido
@@ -66,6 +64,8 @@ Es una generalización de los diagramas que hemos visto en los circuitos [unary-
 A partir del ciclo N, el estado siempre es `111...1`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
 
 # Cronograma
+
+🚧 TODO 🚧
 
 Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **unary-n**, lo que se obtiene es la función **step-N**: Un escalón en el **ciclo N**. Esta es la señal que se utiliza como **arranque** o inicialización de otros circuitos
 
