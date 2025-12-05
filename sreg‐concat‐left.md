@@ -58,6 +58,28 @@ Este es el **diagrama de estados** de la evolución del estado anterior: un regi
 
 🚧 TODO 🚧
 
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Registro de desplazamiento**: Conexión serie de biestables, que hace que los bits se desplacen
+* **Registro de desplazamiento hacia la derecha**: Los bits se mueven de izquierda a derecha
+* **Entrada serie**: Entrada del biestable que está a la izquierda del registro de desplazamiento
+* **Salida serie**: Salida dle biestable que está a la derecha del registro de desplazamiento
+
+# Enlaces
+
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 
 
