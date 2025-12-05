@@ -47,9 +47,9 @@
 041. sreg-concat-right
 042. concat-sysdff-sreg2
 043. concat-sreg2-sysdff
-044. 03-sys-sr-basic
+044. sreg-03-sys-sr-basic
 045. concat-sreg2-sreg2
-046. 04-sys-sr-basic
+046. sreg-04-sys-sr-basic
 047. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)🚧      
 048. [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer)🚧      
 049. [sreg-unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90timer)🚧      
