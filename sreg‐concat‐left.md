@@ -6,4 +6,10 @@
 
 🚧 TODO 🚧
 
-* Construcción de registros de desplazamiento por la izquierda
+# Ficha: Construcción de registros de desplazamiento por la izquierda
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.svg)  
+
+
+🚧 TODO 🚧
+
