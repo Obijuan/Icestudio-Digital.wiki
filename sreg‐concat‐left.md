@@ -10,6 +10,7 @@
 * [Principio de construcción de registros de desplazamiento por la izquierda](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
 * [Registro de desplazamiento de 3 bits](#registro-de-desplazamiento-de-3-bits)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
 
 
 🚧 TODO 🚧
