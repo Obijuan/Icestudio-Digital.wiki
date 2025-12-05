@@ -40,5 +40,16 @@ Como ejemplo, en esta ficha se construye un **registros de desplzamiento de 3 bi
 
 # Evolución del estado
 
+El registro de desplazamiento de 3 bits es un **tablero de 3 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b` y `c` a partir del ciclo 0. Tras ellos sólo se reciben ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/estado-1.svg)  
+
+Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **cba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 4) sale el bit `b`, en el quinto ciclo sale el bit `c` y en el ciclo64 el registro llega al **estado final** (que es el mismo que el inicial)
+
+# Diagrama de estados
+
+
 🚧 TODO 🚧
+
+
 
