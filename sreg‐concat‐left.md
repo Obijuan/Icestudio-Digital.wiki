@@ -18,5 +18,14 @@
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.png?raw=true))  
 
 # Descripción
-🚧 TODO 🚧
 
+En esta ficha se describe cómo construir un **registro de desplazamiento de 3 bits** a partir de uno de 2 bits mediante la **regla** de añadir un biestable por la **izquierda**
+
+Aunque esta regla se está aplicando a un ejemplo concreto, nos sirve para generalizarla y enunciar el **Principio de construcción de registros de desplazamiento por la izquierda**
+
+# Principio de construcción de registros de desplazamiento por la izquierda
+
+
+
+🚧 TODO 🚧
+* Si tenemos un registro de desplazamiento de n bits, y le añadimos un biestable del sistema en serie por la izquierda, entonces construirmos un registro de desplazamiento de n+1 bits
