@@ -65,10 +65,7 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 🚧 TODO 🚧
 
-* **Registro de desplazamiento**: Conexión serie de biestables, que hace que los bits se desplacen
-* **Registro de desplazamiento hacia la derecha**: Los bits se mueven de izquierda a derecha
-* **Entrada serie**: Entrada del biestable que está a la izquierda del registro de desplazamiento
-* **Salida serie**: Salida dle biestable que está a la derecha del registro de desplazamiento
+* **Principio de construcción de registros de desplazamiento por la izquierda**: Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la izquierda, entonces construirmos un **registro de desplazamiento de n+1 bits**
 
 # Enlaces
 
