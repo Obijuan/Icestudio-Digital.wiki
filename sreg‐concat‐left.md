@@ -1,0 +1,8 @@
+# Circuito 040-sreg-concat-left
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) |
+|----|----|---| 
+
+# Contenido
+
+🚧 TODO 🚧
+
