@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Construcción de registros de desplazamiento por la izquierda](#ficha-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
+
 🚧 TODO 🚧
 
 # Ficha: Construcción de registros de desplazamiento por la izquierda
