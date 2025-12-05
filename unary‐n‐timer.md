@@ -21,6 +21,10 @@
 
 # Descripción
 
+Este circuito es un **esquema de circuito** que describe **cómo construir** un temporizador unario capa de medir un tiempo de **N ciclos**. Transcurrido ese tiempo, el temporizador activa su señal **MAX**. Esto nos permite saber con total precisión cuándo han transcurrido los N ciclos tras el arranque del sistema en el ciclo 0 (el Bit-bang)
+
+
+
 🚧 TODO 🚧
 
 
