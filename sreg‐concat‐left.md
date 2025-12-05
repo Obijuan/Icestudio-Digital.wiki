@@ -63,9 +63,8 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
 * **Principio de construcción de registros de desplazamiento por la izquierda**: Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la izquierda, entonces construirmos un **registro de desplazamiento de n+1 bits**
+* **Registro de desplazamiento de 3 bits**. Como ejemplo del principio de construcción de registros de desplazamiento por la izquierda se crea un registro de desplazamiento de 3 bits
 
 # Enlaces
 
