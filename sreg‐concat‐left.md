@@ -7,6 +7,7 @@
 * [Ficha: Construcción de registros de desplazamiento por la izquierda](#ficha-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Principio de construcción de registros de desplazamiento por la izquierda](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
 
 🚧 TODO 🚧
 
