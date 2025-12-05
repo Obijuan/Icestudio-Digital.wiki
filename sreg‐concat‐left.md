@@ -8,6 +8,9 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de construcción de registros de desplazamiento por la izquierda](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
+* [Registro de desplazamiento de 3 bits](#registro-de-desplazamiento-de-3-bits)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+
 
 🚧 TODO 🚧
 
@@ -33,5 +36,9 @@ Este es el principio que utilizamos para construir registros de desplazamiento d
 
 # Registro de desplazamiento de 3 bits
 
+Como ejemplo, en esta ficha se construye un **registros de desplzamiento de 3 bits**. Los bits entran por su entrada serie y se desplazan hacia la derecha hasta que llegan a su salida serie. Como tiene 3 biestables, introduce un **retraso de 3 ciclos**
+
+# Evolución del estado
+
 🚧 TODO 🚧
-*
+
