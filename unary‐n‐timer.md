@@ -6,6 +6,7 @@
 
 * [Ficha: Temporizador unario de N ciclos](#ficha-temporizador-unario-de-n-ciclos)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 🚧 TODO 🚧
 
@@ -17,6 +18,8 @@
 
 * **Circuito Icestudio**: Caso de estudio: [unary-12-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-timer.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.png?raw=true))  
+
+# Descripción
 
 🚧 TODO 🚧
 
