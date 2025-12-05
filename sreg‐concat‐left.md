@@ -6,3 +6,4 @@
 
 🚧 TODO 🚧
 
+* Construcción de registros de desplazamiento por la izquierda
