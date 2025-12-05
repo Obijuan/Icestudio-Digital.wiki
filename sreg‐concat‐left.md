@@ -5,6 +5,7 @@
 # Contenido
 
 * [Ficha: Construcción de registros de desplazamiento por la izquierda](#ficha-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
+* [Descargas](#descargas)  
 
 🚧 TODO 🚧
 
@@ -12,6 +13,10 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.svg)  
 
+# Descargas
 
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/sreg-concat-left.png?raw=true))  
+
+# Descripción
 🚧 TODO 🚧
 
