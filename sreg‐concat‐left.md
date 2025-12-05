@@ -26,7 +26,10 @@ Aunque esta regla se está aplicando a un ejemplo concreto, nos sirve para gener
 
 # Principio de construcción de registros de desplazamiento por la izquierda
 
+Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la izquierda, entonces construirmos un **registro de desplazamiento de n+1 bits**
+
+Este es el principio que utilizamos para construir registros de desplazamiento de cualquier número de biestables. Partimos del Circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2), le aplicamos este principio y obtenemos el registro de desplazamiento de 3 bits. Repiendo el proceso, obtenemos registros de desplazamiento de 4, 5, 6 ... y n bits
 
 
 🚧 TODO 🚧
-* Si tenemos un registro de desplazamiento de n bits, y le añadimos un biestable del sistema en serie por la izquierda, entonces construirmos un registro de desplazamiento de n+1 bits
+*
