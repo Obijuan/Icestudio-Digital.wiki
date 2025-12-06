@@ -41,8 +41,8 @@ Este es el principio que utilizamos para construir registros de desplazamiento d
 
 Un registro de desplazamiento de n bits (con n >= 3), lo podemos construir aplicando cualquiera de los dos principios:
 
-* Añadiendo un biestable por la izquierda o
-* Añadiendo un biestable por la derecha
+* Añadiendo un biestable por la izquierda: Construcción por la izquierda
+* Añadiendo un biestable por la derecha: Construcción por la derecha
 
 El registros contruido es exactamente el mismo
 
