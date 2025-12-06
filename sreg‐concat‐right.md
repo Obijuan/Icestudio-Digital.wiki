@@ -48,36 +48,27 @@ El registros contruido es exactamente el mismo
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 El registro de desplazamiento de 3 bits es un **tablero de 3 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b` y `c` a partir del ciclo 0. Tras ellos sólo se reciben ceros
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/estado-1.svg)  
 
 Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **cba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 4) sale el bit `b`, en el quinto ciclo sale el bit `c` y en el ciclo64 el registro llega al **estado final** (que es el mismo que el inicial)
 
 # Diagrama de estados
 
-🚧 TODO 🚧
-
 Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 3 bits al que le llega por la entrada los bits `a`, `b` y `c`, en ese orden, y tras ello todos ceros
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/diagrama-estados-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/diagrama-estados-1.svg)  
 
 # Cronograma
 
-🚧 TODO 🚧
-
 En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-left/cronograma-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/cronograma-1.svg)  
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Principio de construcción de registros de desplazamiento por la izquierda**: Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la izquierda, entonces construirmos un **registro de desplazamiento de n+1 bits**
-* **Registro de desplazamiento de 3 bits**. Como ejemplo del principio de construcción de registros de desplazamiento por la izquierda se crea un registro de desplazamiento de 3 bits
+* **Principio de construcción de registros de desplazamiento por la derecha**: Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la derecha, entonces construirmos un **registro de desplazamiento de n+1 bits**
 
 # Enlaces
 
