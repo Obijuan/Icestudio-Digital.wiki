@@ -10,7 +10,7 @@
 
 # Ficha: Concatenación de un registro de desplazamiento encapsulado de 2 bits con un biestable  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/concat-sreg2-sysdff.svg)  
 
 
 
