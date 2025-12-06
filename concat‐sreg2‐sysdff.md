@@ -5,3 +5,7 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.svg)  
