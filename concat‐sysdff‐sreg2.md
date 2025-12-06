@@ -5,3 +5,8 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha: Concatenación de un biestable con un registro de 2 bits
+
+🚧 TODO 🚧
+
