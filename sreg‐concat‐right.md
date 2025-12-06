@@ -21,8 +21,6 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.svg)  
 
-🚧 TODO 🚧
-
 # Descargas
 
 🚧 TODO 🚧
