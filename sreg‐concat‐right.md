@@ -8,7 +8,6 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de construcción de registros de desplazamiento por la derecha](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-derecha)  
-* [Registro de desplazamiento de 3 bits](#registro-de-desplazamiento-de-3-bits)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
@@ -33,17 +32,18 @@ Aunque esta regla se está aplicando a un ejemplo concreto, nos sirve para gener
 
 # Principio de construcción de registros de desplazamiento por la derecha
 
-🚧 TODO 🚧
-
-Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la izquierda, entonces construirmos un **registro de desplazamiento de n+1 bits**
+Si tenemos un **registro de desplazamiento de n bits**, y le añadimos un **biestable del sistema** en serie por la derecha, entonces construirmos un **registro de desplazamiento de n+1 bits**
 
 Este es el principio que utilizamos para construir registros de desplazamiento de cualquier número de biestables. Partimos del Circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2), le aplicamos este principio y obtenemos el registro de desplazamiento de 3 bits. Repiendo el proceso, obtenemos registros de desplazamiento de 4, 5, 6 ... y n bits
 
-# Registro de desplazamiento de 3 bits
+# Construcción de registros de desplazamiento
 
-🚧 TODO 🚧
+Un registro de desplazamiento de n bits (con n >= 3), lo podemos construir aplicando cualquiera de los dos principios:
 
-Como ejemplo, en esta ficha se construye un **registros de desplzamiento de 3 bits**. Los bits entran por su entrada serie y se desplazan hacia la derecha hasta que llegan a su salida serie. Como tiene 3 biestables, introduce un **retraso de 3 ciclos**
+* Añadiendo un biestable por la izquierda o
+* Añadiendo un biestable por la derecha
+
+El registros contruido es exactamente el mismo
 
 # Evolución del estado
 
