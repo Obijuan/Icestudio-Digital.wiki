@@ -6,3 +6,7 @@
 
 🚧 TODO 🚧
 
+# Ficha: Construcción de registros de desplazamiento por la derecha
+
+🚧 TODO 🚧
+
