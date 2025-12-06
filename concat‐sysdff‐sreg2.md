@@ -20,6 +20,12 @@
 
 # Descripción
 
+En esta ficha se describe una variación del **principio de construcción de registros por la izquierda**. Si a un **registro de desplazamiento de 2 bits**, que está **encapsulado**, le añadimos un **biestable del sistema**, obtenemos un registro de desplazamiento de 3 bits
+
+A partir de ahora, para construir un registro de desplazamiento, lo podemos hacer bien añadiendo un biestable por la izquierda a otros biestables ya encadenados, o bien añadiéndoselo a un registro encapsulado. El resultado no varía
+
+Gracias a esta nueva forma de construcción podemos ampliar registros previamente creados, aunque estos sean de muchos biestables (de hecho, la cantidad de biestables nos es indiferente). Por ello podemos construir registros mucho más grandes
+
 🚧 TODO 🚧
 
 
