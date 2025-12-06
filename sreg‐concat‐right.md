@@ -7,7 +7,7 @@
 * [Ficha: Construcción de registros de desplazamiento por la derecha](#ficha-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-derecha)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Principio de construcción de registros de desplazamiento por la izquierda](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-izquierda)  
+* [Principio de construcción de registros de desplazamiento por la derecha](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-derecha)  
 * [Registro de desplazamiento de 3 bits](#registro-de-desplazamiento-de-3-bits)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
@@ -27,13 +27,11 @@
 
 # Descripción
 
-🚧 TODO 🚧
+En esta ficha se describe cómo construir un **registro de desplazamiento de 3 bits** a partir de uno de 2 bits mediante la **regla** de añadir un biestable por la **derecha**
 
-En esta ficha se describe cómo construir un **registro de desplazamiento de 3 bits** a partir de uno de 2 bits mediante la **regla** de añadir un biestable por la **izquierda**
+Aunque esta regla se está aplicando a un ejemplo concreto, nos sirve para generalizarla y enunciar el **Principio de construcción de registros de desplazamiento por la derecha**
 
-Aunque esta regla se está aplicando a un ejemplo concreto, nos sirve para generalizarla y enunciar el **Principio de construcción de registros de desplazamiento por la izquierda**
-
-# Principio de construcción de registros de desplazamiento por la izquierda
+# Principio de construcción de registros de desplazamiento por la derecha
 
 🚧 TODO 🚧
 
