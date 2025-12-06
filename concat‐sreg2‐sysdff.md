@@ -6,8 +6,13 @@
 
 * [Ficha: Concatenación de un registro de desplazamiento encapsulado de 2 bits con un biestable ](#ficha-concatenaci%C3%B3n-de-un-registro-de-desplazamiento-encapsulado-de-2-bits-con-un-biestable)   
 * [Descargas](#descargas)  
-
-🚧 TODO 🚧
+* [Descripción](#descripci%C3%B3n)  
+* [Construcción de registros de desplazamiento](#construcci%C3%B3n-de-registros-de-desplazamiento)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces) 
 
 # Ficha: Concatenación de un registro de desplazamiento encapsulado de 2 bits con un biestable  
 
@@ -16,6 +21,54 @@
 # Descargas
 
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/concat-sreg2-sysdff.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/concat-sreg2-sysdff.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/concat-sreg2-sysdff.png?raw=true))  
+
+# Descripción
+
+En esta ficha se describe una variación del **principio de construcción de registros por la derecha**. Si a un **registro de desplazamiento de 2 bits**, que está **encapsulado**, le añadimos un **biestable del sistema** por la derecha, obtenemos un registro de desplazamiento de 3 bits
+
+# Construcción de registros de desplazamiento
+
+A partir de ahora, para **construir** un registro de desplazamiento, lo podemos hacer bien añadiendo un biestable por la derecha a otros biestables ya encadenados, o bien añadiéndoselo a un registro encapsulado. El resultado no varía
+
+Gracias a esta nueva forma de construcción podemos ampliar registros previamente creados, aunque estos sean de muchos biestables (de hecho, la cantidad de biestables nos es indiferente). Por ello podemos construir registros mucho más grandes
+
+# Evolución del estado
+
+El registro de desplazamiento de 3 bits es un **tablero de 3 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b` y `c` a partir del ciclo 0. Tras ellos sólo se reciben ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/estado-1.svg)  
+
+Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **cba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 4) sale el bit `b`, en el quinto ciclo sale el bit `c` y en el ciclo64 el registro llega al **estado final** (que es el mismo que el inicial)
+
+# Diagrama de estados
+
+Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 3 bits al que le llega por la entrada los bits `a`, `b` y `c`, en ese orden, y tras ello todos ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/diagrama-estados-1.svg)  
+
+# Cronograma
+
+En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/cronograma-1.svg)  
+
+# Conceptos nuevos
+
+* **Concatenación de un registro de desplazamiento encapsulado de 2 bits con un biestable**: Es una nueva forma de construir registros de desplazamiento
+
+# Enlaces
+
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
 
