@@ -5,6 +5,7 @@
 # Contenido
 
 * [Ficha: Concatenación de un biestable con un registro de desplazamiento encapsulado de 2 bits](#ficha-concatenaci%C3%B3n-de-un-biestable-con-un-registro-de-desplazamiento-encapsulado-de-2-bits)  
+* [Descargas](#descargas)  
 
 🚧 TODO 🚧
 
@@ -12,5 +13,11 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.svg)  
 
+# Descargas
+
 🚧 TODO 🚧
+
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.png?raw=true))  
+
+
 
