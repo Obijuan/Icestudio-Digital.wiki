@@ -1,0 +1,7 @@
+# Circuito 046-sreg-04-sys-sr-basic
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/concat%E2%80%90sreg2%E2%80%90sreg2) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) |
+|----|----|---| 
+
+# Contenido
+
+🚧 TODO 🚧
