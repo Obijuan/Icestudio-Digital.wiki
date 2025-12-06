@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de construcción de registros de desplazamiento por la derecha](#principio-de-construcci%C3%B3n-de-registros-de-desplazamiento-por-la-derecha)  
+* [Construcción de registros de desplazamiento](#construcci%C3%B3n-de-registros-de-desplazamiento)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
