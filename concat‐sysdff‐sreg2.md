@@ -15,9 +15,9 @@
 
 # Descargas
 
-🚧 TODO 🚧
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/concat-sysdff-sreg2.png?raw=true))  
 
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-concat-right/sreg-concat-right.png?raw=true))  
+🚧 TODO 🚧
 
 
 
