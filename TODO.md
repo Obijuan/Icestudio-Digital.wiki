@@ -1,4 +1,3 @@
-- [ ] sreg-concat-right (construcción por la derecha)
 - [ ] concat-sysdff-sreg2 (Construcción por la izquierda)
 - [ ] concat-sreg2-sysdff (Construcción por la derecha)
 - [ ] 03-sys-sr-basic (¡Muchas implementaciones!)
