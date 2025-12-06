@@ -6,7 +6,7 @@
 
 🚧 TODO 🚧
 
-# Ficha: Concatenación de un biestable con un registro de 2 bits
+# Ficha: Concatenación de un biestable con un registro de desplazamiento encapsulado de 2 bits  
 
 🚧 TODO 🚧
 
