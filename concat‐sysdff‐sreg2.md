@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Concatenación de un biestable con un registro de desplazamiento encapsulado de 2 bits](#ficha-concatenaci%C3%B3n-de-un-biestable-con-un-registro-de-desplazamiento-encapsulado-de-2-bits)  
+
 🚧 TODO 🚧
 
 # Ficha: Concatenación de un biestable con un registro de desplazamiento encapsulado de 2 bits  
