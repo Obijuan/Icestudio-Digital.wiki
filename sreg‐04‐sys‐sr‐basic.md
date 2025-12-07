@@ -37,11 +37,9 @@ El **componente 04-Sys-SR-basic** se construido mediante **encapsulación** (abs
 
 Se trata de un **registro de desplazamiento del sistema de 4 bits**
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/icesreg-04-sys-sr-basic.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/icesreg-03-sys-sr-basic.svg)  
-
-Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus tres biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `000`
+Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus tres biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `0000`
 
 🚧 TODO 🚧
 
