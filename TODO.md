@@ -1,4 +1,3 @@
-- [ ] 04-sys-sr-basic
 - [ ] unary-n-timer
 - [ ] unary-modn
 - [ ] Idea de prescaler!!!
