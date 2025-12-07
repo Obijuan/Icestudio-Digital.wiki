@@ -4,11 +4,13 @@
 
 # Contenido
 
+* [Ficha: Registro de desplazamiento encapsulado de 4 bits](#ficha-registro-de-desplazamiento-encapsulado-de-4-bits)  
+
 🚧 TODO 🚧
 
 # Ficha: Registro de desplazamiento encapsulado de 4 bits
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/sreg-04-sys-sr-basic.svg)  
 
 # Descargas
 
