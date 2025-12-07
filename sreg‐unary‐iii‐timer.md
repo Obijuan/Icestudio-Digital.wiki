@@ -12,7 +12,6 @@
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 * [Recursos](#recursos)  
-* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
@@ -70,12 +69,6 @@ El resultado de la medición es el mismo que el del circuito [unary-iii-timer](h
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
-
-# Recopilación de componentes
-
-En esta figura se resumen todos los **componentes primitivos** y **componentes derivados** utilizados hasta el momento
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
