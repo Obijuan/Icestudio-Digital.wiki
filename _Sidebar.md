@@ -52,7 +52,7 @@
 046. [sreg-04-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9004%E2%80%90sys%E2%80%90sr%E2%80%90basic)  
 047. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)  
 048. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
-049. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)🚧     
+049. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)  
 050. [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer)🚧      
 051. [sreg-unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90timer)🚧      
 052. [unary-ii-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90bmax)🚧      
