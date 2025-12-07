@@ -5,3 +5,11 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha: Registro de desplazamiento encapsulado de 4 bits
+
+![]()  
+
+# Descargas
+
+🚧 TODO 🚧
