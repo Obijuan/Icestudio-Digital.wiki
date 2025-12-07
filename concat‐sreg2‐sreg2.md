@@ -63,9 +63,8 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **iceheart.03-sys-SR-basic**: Nuevo bloque que encapsula a un **registro de desplazamiento de 3 bits**, del sistema. Este bloque se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
+* **Regla de concatenación de registros de desplazamiento**: Dados dos registros de desplazamiento encapsulas de ´n´ y ´m´ bits respectivamente, los podemos concatenar para obtener un nuevo registro de desplazamiento de `n+m` bits
+* **Registro de desplazamiento de 4 bits**
 
 # Enlaces
 
