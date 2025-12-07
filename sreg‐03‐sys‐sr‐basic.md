@@ -57,10 +57,8 @@ En este figura se muestra una de las 4 posibles implementación del bloque **03-
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/icesreg-03-sys-sr-basic2.svg)  
 
-🚧 TODO 🚧
-
 Esta es la implementación en Icestudio:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/icesreg-03-sys-sr-basic3.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/icesreg-03-sys-sr-basic3.png)  
 
 🚧 TODO 🚧
