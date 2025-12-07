@@ -43,13 +43,11 @@ Con esta regla de concatenación construimos un registro de desplazamiento de 4 
 
 # Evolución del estado
 
-🚧 TODO 🚧
+El registro de desplazamiento de 4 bits es un **tablero de 4 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b`,`c` y `d` a partir del ciclo 0. Tras ellos sólo se reciben ceros
 
-El registro de desplazamiento de 3 bits es un **tablero de 3 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b` y `c` a partir del ciclo 0. Tras ellos sólo se reciben ceros
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sreg2/estado-1.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/estado-1.svg)  
-
-Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **cba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 4) sale el bit `b`, en el quinto ciclo sale el bit `c` y en el ciclo64 el registro llega al **estado final** (que es el mismo que el inicial)
+Al cabo de **4 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **dcba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 5) sale el bit `b`, en el sexto ciclo sale el bit `c`, en el ciclo 7 el bit `d` y en el ciclo 8 el registro llega al **estado final** (que es el mismo que el inicial). El valor almacenado es `0000`
 
 # Diagrama de estados
 
