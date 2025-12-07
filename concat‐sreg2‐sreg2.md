@@ -7,6 +7,7 @@
 * [Ficha: Concatenación de registros de desplazamiento encapsulados](#ficha-concatenaci%C3%B3n-de-registros-de-desplazamiento-encapsulados)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Regla de concatenación de registros de desplazamiento](#regla-de-concatenaci%C3%B3n-de-registros-de-desplazamiento)  
 
 🚧 TODO 🚧
 
