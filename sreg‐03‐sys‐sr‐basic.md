@@ -51,11 +51,13 @@ Un registro de desplazamiento de 3 bits se puede implementar de 4 maneras difere
 
 Una vez construido el registro se aplica el principio de encapsulación
 
-🚧 TODO 🚧
-
 # Implementación de 03-Sys-SR-basic
 
-En este figura se muestra la implementación del bloque **03-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Todos los biestables están conectados en serie: la salida de los biestables a la izquierda se conectan a las entradas de los biestables de la derecha. La entrada del primero es la **entrada serie** y la salida del tercero es la **salida serie**
+En este figura se muestra una de las 4 posibles implementación del bloque **03-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Todos los biestables están conectados en serie: la salida de los biestables a la izquierda se conectan a las entradas de los biestables de la derecha. La entrada del primero es la **entrada serie** y la salida del tercero es la **salida serie**
+
+🚧 TODO 🚧
+
+
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/icesreg-03-sys-sr-basic2.svg)  
 
