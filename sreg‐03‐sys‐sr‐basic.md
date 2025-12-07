@@ -79,11 +79,9 @@ Este es el **diagrama de estados** de la evolución del estado anterior: un regi
 
 # Cronograma
 
-🚧 TODO 🚧
-
 En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/cronograma-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/cronograma-1.svg)  
 
 # Conceptos nuevos
 
