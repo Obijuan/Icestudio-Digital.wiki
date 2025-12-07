@@ -20,8 +20,8 @@
 
 # Descripción
 
-🚧 TODO 🚧
+Presentación de un nuevo componente: **03-sys-sr-basic**. Es un registro de desplazamiento de 3 bits que se encuentra **encapsulado** en su propio bloque  
 
-Presentación de un nuevo componente: **02-sys-sr-basic**. Es el mismo **registro de desplazamiento de 2 bits** del circuito [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2), pero se encuentra **encapsulado** en su propio bloque  
+🚧 TODO 🚧
 
 Para su creación se aplica el **principio de encapsulación**, que es una de las **grandes herramientas intelectuales** que tenemos en la Ingeniería y las Ciencias: **la abstracción** 
