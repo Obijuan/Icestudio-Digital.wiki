@@ -51,5 +51,53 @@ Esta es la implementación en Icestudio:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/icesreg-04-sr-basic3.png)  
 
+# Evolución del estado
+
 🚧 TODO 🚧
+
+El registro de desplazamiento de 4 bits es un **tablero de 4 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b`,`c` y `d` a partir del ciclo 0. Tras ellos sólo se reciben ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sreg2/estado-1.svg)  
+
+Al cabo de **4 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **dcba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 5) sale el bit `b`, en el sexto ciclo sale el bit `c`, en el ciclo 7 el bit `d` y en el ciclo 8 el registro llega al **estado final** (que es el mismo que el inicial). El valor almacenado es `0000`
+
+# Diagrama de estados
+
+🚧 TODO 🚧
+
+Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 4 bits al que le llega por la entrada los bits `a`, `b`, `c` y `d`, en ese orden, y tras ello todos ceros
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sreg2/diagrama-estados-1.svg)  
+
+# Cronograma
+
+🚧 TODO 🚧
+
+En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sreg2/cronograma-1.svg)  
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Regla de concatenación de registros de desplazamiento**: Dados dos registros de desplazamiento encapsulas de ´n´ y ´m´ bits respectivamente, los podemos concatenar para obtener un nuevo registro de desplazamiento de `n+m` bits
+* **Registro de desplazamiento de 4 bits**
+
+# Enlaces
+
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
+* [Tablero de juego y bucles espaciales](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#tablero-de-juego-y-bucles-espaciales). En el Cuaderno técnico CT18 de FPGAs Libres: Fundamentos. Sistema unario
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
 
