@@ -25,7 +25,7 @@ Presentación de un nuevo componente: **03-sys-sr-basic**. Es un registro de des
 
 Debido al **principio de encapsulamiento**, sabemos que este componente es un registro de desplazamiento de 3 bits, PERO nos es indiferente cómo está implementado. Se puede construir de múltiples maneras
 
-# Componente 02-Sys-SR-basic
+# Componente 03-Sys-SR-basic
 
 🚧 TODO 🚧
 
