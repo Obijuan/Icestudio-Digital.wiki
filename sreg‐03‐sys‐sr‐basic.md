@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Registro de desplazamiento encapulado de 3 bits](#ficha-registro-de-desplazamiento-encapsulado-de-3-bits)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Componente 03-sys-SR-basic](#componente-03-sys-sr-basic)  
