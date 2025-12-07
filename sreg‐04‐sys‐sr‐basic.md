@@ -49,9 +49,7 @@ En este figura se muestra una de las múltiples posibles implementación del blo
 
 Esta es la implementación en Icestudio:
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/icesreg-03-sys-sr-basic3.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/icesreg-04-sr-basic3.png)  
 
 🚧 TODO 🚧
 
