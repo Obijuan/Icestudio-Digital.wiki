@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Concatenación de registros de desplazamiento encapsulados](#ficha-concatenaci%C3%B3n-de-registros-de-desplazamiento-encapsulados)  
+
 🚧 TODO 🚧
 
 # Ficha: Concatenación de registros de desplazamiento encapsulados
