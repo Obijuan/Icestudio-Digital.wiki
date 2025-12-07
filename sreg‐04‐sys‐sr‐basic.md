@@ -7,7 +7,7 @@
 * [Ficha: Registro de desplazamiento encapsulado de 4 bits](#ficha-registro-de-desplazamiento-encapsulado-de-4-bits)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Componente 03-sys-SR-basic](#componente-03-sys-sr-basic)  
+* [Componente 04-sys-SR-basic](#componente-04-sys-sr-basic)  
 * [Implementación de 03-sys-SR-basic](#implementaci%C3%B3n-de-03-sys-sr-basic)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
