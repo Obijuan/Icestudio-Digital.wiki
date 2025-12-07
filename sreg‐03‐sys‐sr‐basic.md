@@ -12,6 +12,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces) 
 
@@ -82,6 +83,14 @@ Este es el **diagrama de estados** de la evolución del estado anterior: un regi
 En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/cronograma-1.svg)  
+
+# Recopilación de componentes
+
+En esta figura se resumen todos los **componentes primitivos** y **componentes derivados** utilizados hasta el momento
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
