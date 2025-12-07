@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Componente 03-sys-SR-basic](#componente-03-sys-sr-basic)  
-* [Construcción de un registro de desplazamiento de 3 bits](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9003%E2%80%90sys%E2%80%90sr%E2%80%90basic#construcci%C3%B3n-de-un-registro-de-desplazamiento-de-3-bits)  
+* [Construcción de un registro de desplazamiento de 3 bits](#construcci%C3%B3n-de-un-registro-de-desplazamiento-de-3-bits)  
 * [Implementación de 03-sys-SR-basic](#implementaci%C3%B3n-de-03-sys-sr-basic)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
