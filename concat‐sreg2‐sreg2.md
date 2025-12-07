@@ -5,3 +5,10 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha: Concatenación de registros de desplazamiento encapsulados
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sreg2/concat-sreg2-sreg2.svg)  
+
+🚧 TODO 🚧
+
