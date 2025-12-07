@@ -1,5 +1,5 @@
 # Circuito 047-unary-ii
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9004%E2%80%90sys%E2%80%90sr%E2%80%90basic) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9004%E2%80%90sys%E2%80%90sr%E2%80%90basic) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii) |
 |----|----|---| 
 
 # Contenido
