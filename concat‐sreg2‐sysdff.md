@@ -36,7 +36,7 @@ Gracias a esta nueva forma de construcción podemos ampliar registros previament
 
 El registro de desplazamiento de 3 bits es un **tablero de 3 casillas**. Por la entrada serie puede entrar cualquier bit. En este ejemplo supondremos que llegan los bits genéricos `a`, `b` y `c` a partir del ciclo 0. Tras ellos sólo se reciben ceros
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/estado-1.svg)  
 
 Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento almacena el valor **cba**, y por su salida serie sale el bit `a`. En el siguiente ciclo (ciclo 4) sale el bit `b`, en el quinto ciclo sale el bit `c` y en el ciclo64 el registro llega al **estado final** (que es el mismo que el inicial)
 
@@ -44,13 +44,13 @@ Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento alm
 
 Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 3 bits al que le llega por la entrada los bits `a`, `b` y `c`, en ese orden, y tras ello todos ceros
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/diagrama-estados-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/diagrama-estados-1.svg)  
 
 # Cronograma
 
 En esta figura se mustra el cronograma cuando la señal de entrada es la misma que la del diagrama de estado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sysdff-sreg2/cronograma-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/cronograma-1.svg)  
 
 # Conceptos nuevos
 
