@@ -20,5 +20,13 @@
 
 # Descripción
 
+En esta ficha se construye un **registro de desplazamiento de 4 bits** mediante la **concatenación** de 2 registros de desplazamiento de 2 bits encapsulados
+
+Aunque en este circuito se construye un registro de desplazamiento de 4 bits, la **regla de concatenación** se puede **generalizar** para registros de desplazamiento encapsulados de cualquier tamaño
+
+# Regla de concatenación de registros de desplazamiento
+
+
+
 🚧 TODO 🚧
 
