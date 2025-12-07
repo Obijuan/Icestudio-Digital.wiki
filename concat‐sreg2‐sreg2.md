@@ -27,7 +27,13 @@ Aunque en este circuito se construye un registro de desplazamiento de 4 bits, la
 
 # Regla de concatenación de registros de desplazamiento
 
+Dados dos registros de desplazamiento encapsulas de ´n´ y ´m´ bits respectivamente, los podemos concatenar para obtener un nuevo registro de desplazamiento de `n+m` bits
 
+Esta regla es la última necesaria para la construcción de registros de desplazamiento
+
+# Registro de desplazamiento de 4 bits
+
+Con esta regla de concatenación construimos un registro de desplazamiento de 4 bits, que en última instanacia se trata de 4 biestables conectados en serie, lo que introduce un **retardo de 4 ciclos**
 
 🚧 TODO 🚧
 
