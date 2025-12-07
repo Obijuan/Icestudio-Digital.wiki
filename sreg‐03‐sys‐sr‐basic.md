@@ -85,9 +85,7 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Concatenación de un registro de desplazamiento encapsulado de 2 bits con un biestable**: Es una nueva forma de construir registros de desplazamiento
+* **iceheart.03-sys-SR-basic**: Nuevo bloque que encapsula a un **registro de desplazamiento de 3 bits**, del sistema. Este bloque se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
 
 # Enlaces
 
@@ -102,6 +100,4 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
