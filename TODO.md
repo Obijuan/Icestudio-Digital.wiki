@@ -1,5 +1,3 @@
-- [ ] 03-sys-sr-basic (¡Muchas implementaciones!)
-- [ ] concat-sreg2-sreg2 (Concatenación de registros de desplazamiento!)
 - [ ] 04-sys-sr-basic
 - [ ] unary-n-timer
 - [ ] unary-modn
