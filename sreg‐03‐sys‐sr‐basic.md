@@ -5,3 +5,8 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha: Registro de desplazamiento encapsulado de 3 bits
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/sreg-03-sys-sr-basic.svg)  
+
