@@ -88,9 +88,7 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 En esta figura se resumen todos los **componentes primitivos** y **componentes derivados** utilizados hasta el momento
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-iii-timer/recopilacion-componentes.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
