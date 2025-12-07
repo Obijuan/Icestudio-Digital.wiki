@@ -73,11 +73,9 @@ Al cabo de **3 ciclos** desde el **Bit Bang**, el registro de desplazamiento alm
 
 # Diagrama de estados
 
-🚧 TODO 🚧
-
 Este es el **diagrama de estados** de la evolución del estado anterior: un registro de desplazamiento de 3 bits al que le llega por la entrada los bits `a`, `b` y `c`, en ese orden, y tras ello todos ceros
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/concat-sreg2-sysdff/diagrama-estados-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/diagrama-estados-1.svg)  
 
 # Cronograma
 
