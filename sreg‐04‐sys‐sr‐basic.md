@@ -27,4 +27,21 @@
 
 # Descripción
 
+Presentación de un nuevo componente: **04-sys-sr-basic**. Es un registro de desplazamiento de 4 bits que se encuentra **encapsulado** en su propio bloque  
+
+Debido al **principio de encapsulamiento**, sabemos que este componente es un registro de desplazamiento de 4 bits, PERO nos es indiferente cómo está implementado. Se puede construir de múltiples maneras
+
+# Componente 04-Sys-SR-basic
+
+El **componente 04-Sys-SR-basic** se construido mediante **encapsulación** (abstracción). Se encuentra en la [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki), a partir de la versión 0.1.1. Por eso lo denominamos como **iceSRegs.04-Sys-SR-basic**
+
+Se trata de un **registro de desplazamiento del sistema de 4 bits**
+
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-03-sys-sr-basic/icesreg-03-sys-sr-basic.svg)  
+
+Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus tres biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `000`
+
+🚧 TODO 🚧
+
