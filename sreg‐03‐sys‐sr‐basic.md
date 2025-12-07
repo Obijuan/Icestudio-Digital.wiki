@@ -36,9 +36,23 @@ Se trata de un **registro de desplazamiento del sistema de 3 bits**
 
 Este componente se considera **Básico** porque NO se tiene acceso a los biestables internos, sino que sólo al de la derecha (su salida). Y tampoco se pueden establecer su valores iniciales. Sus tres biestables tiene un valor inicial de `0`. El estado de este componente al arrancar es `000`
 
-# Implementación de 03-Sys-SR-basic
+# Construcción de un registro de desplazamiento de 3 bits
+
+Un registro de desplazamiento de 3 bits se puede implementar de 4 maneras diferente aplicando las reglas de construcción que se han definido en circuitos previos:
+
+1. Partir del registro de desplazamiento de 2 bits definido en [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2) y añadir un biestable por la izquierda usando la regla definida en [sreg-concat-left](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90concat%E2%80%90left)  
+
+2. Partir de [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2) y añadir un biestable por la derecha usando la regla definida en [sreg-concat-right](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90concat%E2%80%90right)  
+
+3. Partir del registro de desplazamiento encapsulado de 2 bits definido en [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic)  y añadir un biestable por la izquierda usando la regla definida en [concat-sysdff-sreg2](https://github.com/Obijuan/Icestudio-Digital/wiki/concat%E2%80%90sysdff%E2%80%90sreg2)  
+
+4. Partir de [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic) y añadir un biestable por la derecha [concat-sreg2-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/concat%E2%80%90sreg2%E2%80%90sysdff)  
+
+Una vez construido el registro se aplica el principio de encapsulación
 
 🚧 TODO 🚧
+
+# Implementación de 03-Sys-SR-basic
 
 En este figura se muestra la implementación del bloque **03-sys-SR-basic**. La entrada de reloj del sistema se conecta directamente a las entrada de reloj de los biestables del sistema. Todos los biestables están conectados en serie: la salida de los biestables a la izquierda se conectan a las entradas de los biestables de la derecha. La entrada del primero es la **entrada serie** y la salida del tercero es la **salida serie**
 
