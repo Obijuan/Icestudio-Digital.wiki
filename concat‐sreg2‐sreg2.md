@@ -9,8 +9,13 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Regla de concatenación de registros de desplazamiento](#regla-de-concatenaci%C3%B3n-de-registros-de-desplazamiento)  
 * [Registro de desplazamiento de 4 bits](#registro-de-desplazamiento-de-4-bits)   
-
-🚧 TODO 🚧
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Recopilación de componentes](#recopilaci%C3%B3n-de-componentes)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces) 
 
 # Ficha: Concatenación de registros de desplazamiento encapsulados
 
