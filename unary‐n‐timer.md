@@ -98,13 +98,18 @@ En esta implementación se utilizan **4 registros de desplazamiento de 3 bits** 
 
 ## Implementación con registros de desplazamiento de 4 bits
 
-🚧 TODO 🚧
+En esta implementación se utilizan **3 registros de desplazamiento de 4 bits** (04-sreg-sr-basic) concatenados
 
-Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp4.png)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/measure-1.png)  
+## Mediciones con el analizador lógico
 
-Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs** (En la captura del analizador la señal se llama s_1us)  
+Todas las implementaciones son equivalentes. En este pantallazo se muestran las mediciones para la primera implementación
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/measure-1.png)  
+
+Comprobamos que efectivamente el temporizador se activa transcurrido 1µs
+ 
 
 🚧 TODO 🚧
 
