@@ -10,6 +10,8 @@
 
 # Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-n-timer/sreg-unary-n-timer.svg)  
+
 🚧 TODO 🚧
 
 
