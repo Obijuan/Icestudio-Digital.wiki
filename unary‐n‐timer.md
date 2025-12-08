@@ -113,6 +113,16 @@ Todas las implementaciones son equivalentes. En este pantallazo se muestran las 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/measure-1.png)  
 
 Comprobamos que efectivamente el temporizador se activa transcurrido 1µs
+
+# Limitaciones en el tiempo medido
+
+¿Cuál es el tiempo máximo que podemos medir? Dado que es un temporizador unario de $N_{max}$ ciclos, necesitamos $N_{max}$ biestables (+1 adicional). Sabiendo que en total tenemos **7680 celdas lógicas** en la placa **Alhambra-II**, llegamos a la conclusión de que **como mucho** podríamos contar hasta **7680** ciclos (sería uno menos, pero lo redondeamos)
+
+Si esto lo pasamos a tiempo (calculando $$D_{max}$$), tenemos que **el tiempo máximo** que se puede medir es:
+
+$$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7680}{12Mhz} = 640x10^{-6} = 640µs$$
+
+¡¡Sólo podemos medir un tiempo igual a **640µs** (aprox.)!!
  
 # Recursos
 
