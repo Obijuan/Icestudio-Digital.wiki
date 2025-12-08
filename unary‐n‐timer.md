@@ -17,6 +17,7 @@
   * [Implementación con registros de desplazamiento de 3 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-3-bits)  
   * [Implementación con registros de desplazamiento de 4 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-4-bits)  
   * [Mediciones con el analizador lógico](#mediciones-con-el-analizador-l%C3%B3gico)  
+* [Limitaciones en el tiempo medido](#limitaciones-en-el-tiempo-medido)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
