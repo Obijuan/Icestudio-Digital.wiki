@@ -68,6 +68,16 @@ $$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
 Este circuito empieza a contar en el ciclo 0 y el LED0 se enciende con la señal MAX, cuando han transcurrido exactamente **1µs** (un micro-segundo)
 
+Para implementar este circuito hay que conectar 12 biestables del sistema en serie. Por la izquierda se conecta un `1`constante, para realizar la cuenta en unario. La señal MAX se toma del biestable de la derecha
+
+Esta conexión de 12 biestables se puede **implementar de múltiples maneras**, utilizando sólo biestables del sistema o bien **registros de desplazamiento** concatenados
+
+Como ejemplo vamos a mostrar 4 implementaciones, pero habría muchas más:
+
+* **Implementación sólo con biestables del sistema**:
+
+(Dibujo)  
+
 🚧 TODO 🚧
 
 Esta es la pinta que tiene en **Icestudio**:
