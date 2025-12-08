@@ -10,6 +10,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Midiendo el tiempo](#midiendo-el-tiempo)  
 
 🚧 TODO 🚧
 
@@ -45,6 +46,36 @@ El diagrama de estados es el miso que el de [unary-n](https://github.com/Obijuan
 El cronograma sólo incluye una señal, la correspondiente a la salida del temporizador: MAX. Se activa una vez que han transcurrido los N ciclos
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/cronograma.svg)  
+
+# Midiendo el tiempo
+
+La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
+
+$$D = N.T = \frac{N}{F_{sys}}$$
+
+Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
+
+Esta fórmula es muy **importante** porque nos permite determinar **cuántos biestables** necesitamos para esperar un tiempo **D**, o a la inversa, conocer cuánto tiempo tarda un temporizador unario de **N biestables**
+
+# Caso de estudio: temporizador unario de 12 Biestables
+
+Vamos a estudiar el caso particular de **un contador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la duración de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables escribimos que $N=12$
+
+Sustituyendo en la fórmula tenemos que:
+
+$$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
+
+Este circuito empieza a contar en el ciclo 0 y enciendo los leds en los siguientes ciclos. El último LED (D0) se activa con la señal MAX, cuando han transcurrido exactamente **1µs** (un micro-segundo)
+
+Este es el primer circuito con el que podemos medir este tiempo de 1µs. Esta es la pinta que tiene en **Icestudio**:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
+
+Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/measure-1.png)  
+
+Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs** (En la captura del analizador la señal se llama s_1us)  
 
 🚧 TODO 🚧
 
