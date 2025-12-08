@@ -74,7 +74,8 @@ Esta conexión de 12 biestables se puede **implementar de múltiples maneras**, 
 
 Como ejemplo vamos a mostrar 4 implementaciones, pero habría muchas más:
 
-* **Implementación sólo con biestables del sistema**:
+## Implementación sólo con biestables del sistema
+
 
 (Dibujo)  
 
