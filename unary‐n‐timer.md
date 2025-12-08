@@ -17,8 +17,11 @@
   * [Implementación con registros de desplazamiento de 3 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-3-bits)  
   * [Implementación con registros de desplazamiento de 4 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-4-bits)  
   * [Mediciones con el analizador lógico](#mediciones-con-el-analizador-l%C3%B3gico)  
-
-🚧 TODO 🚧
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
 
 # Ficha: Temporizador unario de N ciclos
 
@@ -111,9 +114,31 @@ Todas las implementaciones son equivalentes. En este pantallazo se muestran las 
 
 Comprobamos que efectivamente el temporizador se activa transcurrido 1µs
  
+# Recursos
+
+En cada celda lógica hay un biestable D. Por tanto para implementar un temporizador unario de N biestables necesitamos al menos **N celdas lógicas**. Debido a la inclusión de la constante `1`, necesitamos un bloque adicional, porque lo que, de manera general (y aproximada) el número celdas lógicas utilizadas por un temporizador unario de N marcas es de **N+1**
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
 
 🚧 TODO 🚧
 
 
+# Enlaces
 
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
