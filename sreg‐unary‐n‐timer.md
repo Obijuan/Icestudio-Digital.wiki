@@ -8,8 +8,14 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [META-componente: Registro de desplazamiento de N bits](#meta-componente-registro-de-desplazamiento-de-n-bits)  
-
-🚧 TODO 🚧
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
 
 # Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado
 
@@ -36,8 +42,47 @@ En esta figura se muestra un ejemplo. El Meta-registro de desplazamiento de N bi
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-n-timer/meta-componente-1.svg)  
 
+# Evolución del estado
 
+Es la misma que para el circuito [unary-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n%E2%80%90timer)  
+
+# Diagrama de estados
+
+Es el mismo que para el circuito [unary-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n%E2%80%90timer)  
+
+# Cronograma
+
+Es el mismo que para el circuito [unary-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n%E2%80%90timer)  
+
+# Recursos
+
+Son los mismos que para el circuito [unary-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n%E2%80%90timer)  
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
+
+# Recopilación de componentes
 
 🚧 TODO 🚧
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
