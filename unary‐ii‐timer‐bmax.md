@@ -22,7 +22,7 @@
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.svg)  
 
-* **Circuito Icestudio**: [unary-ii-bmax.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.ice?raw=true)  
+* **Circuito Icestudio**: [unary-ii-timer-bmax.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.png?raw=true))  
 
 # Descripción
