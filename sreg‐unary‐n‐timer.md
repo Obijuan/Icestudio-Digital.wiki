@@ -28,6 +28,14 @@ Para representar de forma genérica a cualquier registro de desplazamiento de N 
 
 # META-componente: Registro de desplazamiento de N bits
 
+Un **META-componente** es un **bloque ficticio**, que no existe ni siquiera en el propio Icestudio. Lo utilizamos en los esquemas para representar un **bloque concreto**, asignando un valor a sus parámetros
+
+Así, en el caso de un **Registro de desplazamiento de N bits**, el parámetro es `N`. En los esquemas utilizamos el META-Componente, pero luego en los circuitos reales se tiene que sustituir por su bloque correspondiente
+
+En esta figura se muestra un ejemplo. El Meta-registro de desplazamiento de N bits se sustituye por su registro de desplazamiento concreto, por ejemplo de 2, 3 ó 4 bits...
+
+(Dibujo)  
+
 
 
 🚧 TODO 🚧
