@@ -72,7 +72,7 @@ Esta es la primera implementación
 
 # Conceptos nuevos
 
-* **Señal bmax**: Señal usada en los contadores unarios para indicar que no se ha alcanzado todavía el máximo. Es la negada de MAX
+* **Señal bmax**: Señal usada en los temporizadores unarios para indicar que no se ha alcanzado todavía el máximo. Es la negada de MAX
 
 # Enlaces
 
