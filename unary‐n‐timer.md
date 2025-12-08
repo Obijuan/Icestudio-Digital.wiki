@@ -62,7 +62,7 @@ Esta fórmula es muy **importante** porque nos permite determinar **cuántos bie
 
 🚧 TODO 🚧
 
-Vamos a estudiar el caso particular de **un contador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la duración de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables escribimos que $N=12$
+Vamos a estudiar el caso particular de **un temporizador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la **duración** de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables, $N=12$
 
 Sustituyendo en la fórmula tenemos que:
 
