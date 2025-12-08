@@ -16,6 +16,7 @@
   * [Implementación con registros de desplazamiento de 2 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-2-bits)  
   * [Implementación con registros de desplazamiento de 3 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-3-bits)  
   * [Implementación con registros de desplazamiento de 4 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-4-bits)  
+  * [Mediciones con el analizador lógico](#mediciones-con-el-analizador-l%C3%B3gico)  
 
 🚧 TODO 🚧
 
