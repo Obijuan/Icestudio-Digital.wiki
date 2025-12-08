@@ -5,12 +5,20 @@
 # Contenido
 
 * [Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado](#ficha-temporizador-unario-de-n-ciclos-implementado-con-registro-de-desplazamiento-encapsulado)  
+* [Descargas](#descargas)  
 
 🚧 TODO 🚧
 
 # Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-n-timer/sreg-unary-n-timer.svg)  
+
+# Descargas
+
+🚧 TODO 🚧
+
+* **Circuito Icestudio**: Caso de estudio: [unary-12-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-timer.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-n-timer.png?raw=true))  
 
 🚧 TODO 🚧
 
