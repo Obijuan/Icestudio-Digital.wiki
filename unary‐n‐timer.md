@@ -25,6 +25,8 @@ Este circuito es un **esquema de circuito** que describe **cómo construir** un 
 
 Su estructura es la misma que la del [Circuito unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n), pero se descartan las salidas de todos los biestables salvo la del situado en la derecha. Así, este circuito tiene en realidad una única salida (MAX), que indica cuándo han transcurrido los N ciclos
 
+# Evolución del estado
+
 🚧 TODO 🚧
 
 
