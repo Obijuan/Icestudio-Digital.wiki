@@ -1,3 +1,4 @@
+- [ ] sreg-unary-n-timer
 - [ ] unary-modn
 - [ ] Idea de prescaler!!!
 - [ ] sysdiv3: Divisor entre 3
