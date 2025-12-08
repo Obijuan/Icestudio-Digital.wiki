@@ -71,6 +71,12 @@ En esta figura se mustra el cronograma cuando la señal de entrada es la misma q
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/cronograma-1.svg)  
 
+# Recopilación de componentes
+
+Estos son todos los componentes de los que disponemos hasta el momento para construir los circuitos
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-04-sys-sr-basic/recopilacion-componentes.svg)  
+
 # Conceptos nuevos
 
 * **04-Sys-SR-basic**: Registro de desplazamiento encapsulado de 4 bits
