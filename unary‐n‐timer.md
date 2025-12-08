@@ -14,6 +14,7 @@
 * [Caso de estudio: Temporizador unario de 12 biestables](#caso-de-estudio-temporizador-unario-de-12-biestables)  
   * [Implementación sólo con biestables del sistema](#implementaci%C3%B3n-s%C3%B3lo-con-biestables-del-sistema)  
   * [Implementación con registros de desplazamiento de 2 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-2-bits)  
+  * [Implementación con registros de desplazamiento de 3 bits](#implementaci%C3%B3n-con-registros-de-desplazamiento-de-3-bits)  
 
 🚧 TODO 🚧
 
