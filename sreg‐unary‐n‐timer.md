@@ -66,11 +66,16 @@ Son los mismos que para el circuito [unary-n-timer](https://github.com/Obijuan/I
 
 # Recopilación de componentes
 
-🚧 TODO 🚧
+Estos son todos los componentes de los que disponemos hasta el momento para construir los circuitos
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-n-timer/recopilacion-componentes.svg)  
+
+Al incluir el **META**-componente, se está representando a todos los registro de desplazamiento de N bits. Por ello, a partir de ahora, utilizaremos sólo este componente en las recopilaciones de componentes futuras
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
+* **META-Componente**: Componentes virtual parametrizado, que representa a muchos componentes reales
+* **Meta-registro de desplazamiento**: Es el meta-componentes usado para representar a TODOS los registros de desplazamiento del sistema, básicos
 
 # Enlaces
 
