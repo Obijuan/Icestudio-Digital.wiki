@@ -77,6 +77,11 @@ Como ejemplo vamos a mostrar 4 implementaciones, pero habría muchas más:
 
 ## Implementación sólo con biestables del sistema
 
+Se conectan los 12 biestables en serie, dispuestos en 3 filas. Las filas se conectan entre ellas mediante etiquetas. La salida del biestable de la derecha (B0) se muestra en el LED
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp1.png)  
+
+## Implementación con registros de desplazamiento de 2 bits
 
 (Dibujo)  
 
