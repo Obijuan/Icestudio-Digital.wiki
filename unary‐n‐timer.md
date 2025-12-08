@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
 
 🚧 TODO 🚧
 
@@ -27,6 +28,12 @@ Este circuito es un **esquema de circuito** que describe **cómo construir** un 
 Su estructura es la misma que la del [Circuito unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n), pero se descartan las salidas de todos los biestables salvo la del situado en la derecha. Así, este circuito tiene en realidad una única salida (MAX), que indica cuándo han transcurrido los N ciclos
 
 # Evolución del estado
+
+El estado del circuito es el mismo que el de [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n). Está formado por N biestables conectados en serie. El `1` entra por la izquierda en el ciclo 1, y sale por la derecha en el ciclo N
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/estado-1.svg)  
+
+# Diagrama de estados
 
 🚧 TODO 🚧
 
