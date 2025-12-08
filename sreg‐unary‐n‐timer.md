@@ -23,7 +23,7 @@
 
 Esta ficha describe un esquema de circuito similar a [unary-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n%E2%80%90timer), pero implementada mediante un **registro de desplazamiento de N bits encapsulado**
 
-
+Para representar de forma genérica a cualquier registro de desplazamiento de N bits, utilizamos un **META-CIRCUITO**
 
 🚧 TODO 🚧
 
