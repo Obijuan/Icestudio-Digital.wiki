@@ -95,6 +95,8 @@ En esta implementación se utilizan **4 registros de desplazamiento de 3 bits** 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp3.png)  
 
+## Implementación con registros de desplazamiento de 4 bits
+
 🚧 TODO 🚧
 
 Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
