@@ -36,7 +36,7 @@ La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que 
 
 # Cronograma
 
-En esta gráfica se muestra la **señal bmax**, junto a **MAX**. Como se trata de un contador unario de 2 marcas, la cuenta se realiza en los ciclos **0**, **1** y **2**. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
+En esta gráfica se muestra la **señal bmax**, junto a **MAX**. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/cronograma.svg)  
 
