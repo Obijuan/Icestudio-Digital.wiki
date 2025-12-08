@@ -6,3 +6,8 @@
 
 🚧 TODO 🚧
 
+# Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado
+
+🚧 TODO 🚧
+
+
