@@ -7,6 +7,7 @@
 * [Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado](#ficha-temporizador-unario-de-n-ciclos-implementado-con-registro-de-desplazamiento-encapsulado)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [META-componente: Registro de desplazamiento de N bits](#meta-componente-registro-de-desplazamiento-de-n-bits)  
 
 🚧 TODO 🚧
 
