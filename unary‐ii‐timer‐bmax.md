@@ -20,10 +20,10 @@
 
 # Ficha: Señal bmax. Máximo NO alcanzado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/unary-ii-bmax.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.svg)  
 
-* **Circuito Icestudio**: [unary-ii-bmax.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/unary-ii-bmax.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/unary-ii-bmax.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/unary-ii-bmax.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/unary-ii-bmax.png?raw=true))  
+* **Circuito Icestudio**: [unary-ii-bmax.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/unary-ii-timer-bmax.png?raw=true))  
 
 # Descripción
 
@@ -38,7 +38,7 @@ La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que 
 
 En esta gráfica se muestra la **señal bmax**, junto a **MAX**. Como se trata de un contador unario de 2 marcas, la cuenta se realiza en los ciclos **0**, **1** y **2**. En el ciclo 2 es cuando se ha alcanzado el máximo (MAX se pone a '1'), mientras que en los ciclos 0 y 1 estamos por debajo, por lo que bmax está a `1`
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/cronograma.svg)  
 
 Observamos también que la señal **bmax** es en realidad un **Pulso** que comienza en el ciclo 0 (pulso inicial) y que tiene una anchura de 2 ciclos. Por ello a esta función la denominamos **pulse0-2**: Un pulso inicial de anchura 2
 
@@ -48,7 +48,7 @@ Realizamos la **medición** de las señales **MAX** y **bmax**. Necesitamos util
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/measure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/measure-1.png)  
 
 Comprobamos que:
 
@@ -61,7 +61,7 @@ El circuito **Pulse0-2** es el encargado de generar un pulso inicial de 2 ciclos
 
 Esta es la primera implementación
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-bmax/PULSE0-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer-bmax/PULSE0-2.svg)  
 
 # Recursos
 
