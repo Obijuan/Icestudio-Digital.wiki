@@ -11,6 +11,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Midiendo el tiempo](#midiendo-el-tiempo)  
+* [Caso de estudio: Temporizador unario de 12 biestables](#caso-de-estudio-temporizador-unario-de-12-biestables)  
 
 🚧 TODO 🚧
 
