@@ -39,6 +39,12 @@ El diagrama de estados es el miso que el de [unary-n](https://github.com/Obijuan
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/diagrama-estados.svg)  
 
+# Cronograma
+
+El cronograma sólo incluye una señal, la correspondiente a la salida del temporizador: MAX. Se activa una vez que han transcurrido los N ciclos
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/cronograma.svg)  
+
 🚧 TODO 🚧
 
 
