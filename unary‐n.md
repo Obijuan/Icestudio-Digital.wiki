@@ -83,7 +83,7 @@ El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en 
 
 La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
 
-$$ D = N.T = \frac{N}{F_{sys}}$$
+$$D = N.T = \frac{N}{F_{sys}}$$
 
 Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
 
