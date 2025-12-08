@@ -35,6 +35,10 @@ El estado del circuito es el mismo que el de [unary-n](https://github.com/Obijua
 
 # Diagrama de estados
 
+El diagrama de estados es el miso que el de [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/diagrama-estados.svg)  
+
 🚧 TODO 🚧
 
 
