@@ -32,7 +32,7 @@ El circuito es un **temporizador unario de 2 marcas** similar a [unary-ii-timer]
 * **bmax=1**: El contador unario NO ha alcanzado el valor máximo, está por debajo
 * **bmax=0**: El contador NO está por debajo del máximo, está en el máximo
 
-La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen
+La señal **bmax** la utilizaremos mucho en circuitos futuros. Es la señal que se usa para permitir que los bits `1` avancen al siguiente biestable D, mientras la cuenta no ha alcanzado su valor máximo. Cuando se llega al máximo hace que los biestables se reseteen. Cuando se utiliza con esos propósitos recibe el nombre de **ena**, para indicar que es una señal de habilitación
 
 # Cronograma
 
