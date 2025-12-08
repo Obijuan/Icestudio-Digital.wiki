@@ -84,13 +84,11 @@ Se conectan los 12 biestables en serie, dispuestos en 3 filas. Las filas se cone
 
 ## Implementación con registros de desplazamiento de 2 bits
 
-(Dibujo)  
+En esta implementación se utilizan **6 registros de desplazamiento de 2 bits** (02-sreg-sr-basic) concatenados
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp2.png)  
 
 🚧 TODO 🚧
-
-Esta es la pinta que tiene en **Icestudio**:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
 
 Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
 
