@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado](#ficha-temporizador-unario-de-n-ciclos-implementado-con-registro-de-desplazamiento-encapsulado)  
+
 🚧 TODO 🚧
 
 # Ficha: Temporizador unario de N ciclos implementado con registro de desplazamiento encapsulado
