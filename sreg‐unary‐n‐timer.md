@@ -34,7 +34,7 @@ Así, en el caso de un **Registro de desplazamiento de N bits**, el parámetro e
 
 En esta figura se muestra un ejemplo. El Meta-registro de desplazamiento de N bits se sustituye por su registro de desplazamiento concreto, por ejemplo de 2, 3 ó 4 bits...
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-unary-n-timer/meta-componente-1.svg)  
 
 
 
