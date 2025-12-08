@@ -136,7 +136,7 @@ En cada celda lógica hay un biestable D. Por tanto para implementar un temporiz
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
+* **Temporizador unario de N ciclos**. Es el primer temporizador que nos permite medir tiempo, hasta un máximo de 640µs (en la placa Alhambra-II)
 
 
 # Enlaces
