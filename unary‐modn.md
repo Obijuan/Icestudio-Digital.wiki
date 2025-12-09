@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
 
 
 🚧 TODO 🚧
@@ -43,7 +44,13 @@ El diagrama de estados es cíclico, porque es un contador módulo N. Al llegar a
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/diagrama-estados.svg)  
 
 
+# Cronograma
 
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/cronograma.svg)  
+
+Se observa cómo las 3 señales que salen del estado son **periódicas**
 
 
 🚧 TODO 🚧
