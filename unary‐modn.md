@@ -13,6 +13,7 @@
   * [Circuito en Icestudio](#circuito-en-icestudio)  
   * [Cronograma](#cronograma)  
   * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)  
+  * [Ciclo de trabajo](#ciclo-de-trabajo)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
@@ -77,12 +78,45 @@ Estas son las mediciones con el analizador lógico:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/measure-1.png)  
 
+## Ciclo de trabajo
+
+Al ser un contador módulo 8, el periodo es 8. El ciclo de trabajo de las diferentes señales es de 1/8, 2/8, 3/8, 4/8, 5/8, 6/8, y 7/8, que se corresponde con los porcentajes 12.5%, 25%, 37.5%, 50%, 62.5%, 75%,  y 87.5%
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/ciclo-trabajo-01.svg)
+
+## Resultado
+
+🚧 TODO 🚧
+
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  N+1     |  7680  | Celdas lógicas |
 |  IO      |  N+1     |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario módulo 3, de 2 marcas
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
 🚧 TODO 🚧
 
