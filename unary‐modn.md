@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
 
 
 🚧 TODO 🚧
@@ -34,6 +35,15 @@ En el extremo derecho hay que colocar el último biestable y generar la señal `
 La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada N ciclos de reloj: `000...`, `100...`, `110...` hasta `111...1`. En el siguiente ciclo vuelve al `000...`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/estado-1.svg)  
+
+# Diagrama de estado
+
+El diagrama de estados es cíclico, porque es un contador módulo N. Al llegar a la cuenta máxima se retorna al estado inicial (en el siguiente ciclo de reloj)
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/diagrama-estados.svg)  
+
 
 
 🚧 TODO 🚧
