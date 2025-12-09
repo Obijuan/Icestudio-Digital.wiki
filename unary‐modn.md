@@ -82,9 +82,7 @@ Estas son las mediciones con el analizador lógico:
 
 Al ser un contador módulo 8, el periodo es 8. El ciclo de trabajo de las diferentes señales es de 1/8, 2/8, 3/8, 4/8, 5/8, 6/8, y 7/8, que se corresponde con los porcentajes 12.5%, 25%, 37.5%, 50%, 62.5%, 75%,  y 87.5%
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/ciclo-trabajo-01.svg)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/ciclo-trabajo-01.svg)
 
 ## Resultado
 
