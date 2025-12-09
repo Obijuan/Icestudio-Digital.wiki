@@ -21,5 +21,13 @@
 
 # Descripción
 
+Es circuito muestra el esquema de un **contador unario módulo N**. Se puede ver como la generalización del circuito [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)
+
+Un **contador módulo N** tiene un **periodo de N ciclos**. Para su implementación se necesitan `N-1` biestables y `N-1` puertas AND, los que conforman un bloque que denominamos **SYSDFF_AND**. El contador módulo N se construye mediante la concatenación de `N-1` de estos módulos
+
+En el extremo derecho hay que colocar el último biestable y generar la señal `ena` mediante la puerta `NOT`
+
+
+
 🚧 TODO 🚧
 
