@@ -10,6 +10,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Caso de uso: N=8](#caso-de-uso-n8)  
+  * [circuito en Icestudio](#circuito-en-icestudio)  
   * [Cronograma](#cronograma)  
   * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)  
 
