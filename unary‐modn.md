@@ -95,9 +95,7 @@ Los LEDs utilizado en la placa AP-LED8 son muy eficientes y con muy poca energí
 
 Si los LEDs que encendemos son los verdes (LED0-LED6), sí que se aprecia ligeramente con los ojos (aunque en la foto no se aprecia tan bien como en real)
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/resultado-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/resultado-2.svg)  
 
 # Recursos
 
