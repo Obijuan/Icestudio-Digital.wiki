@@ -77,7 +77,12 @@ Estas son las mediciones con el analizador lógico:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/measure-1.png)  
 
+# Recursos
 
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  N+1     |  7680  | Celdas lógicas |
+|  IO      |  N+1     |  256   | Bloques de E/S |
 
 🚧 TODO 🚧
 
