@@ -6,6 +6,7 @@
 
 * [Ficha: Contador unario módulo N](#ficha-contador-unario-m%C3%B3dulo-n)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 🚧 TODO 🚧
 
@@ -18,6 +19,7 @@
 * **Circuito Icestudio**: Caso de estudio: [unary-mod8.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-mod8.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-modn.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-modn.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-modn.png?raw=true))  
 
+# Descripción
 
 🚧 TODO 🚧
 
