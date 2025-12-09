@@ -15,9 +15,7 @@
 
 # Descargas
 
-🚧 TODO 🚧
-
-* **Circuito Icestudio**: [unary-mod3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/unary-mod3.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/unary-mod3.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/unary-mod3.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod3/unary-mod3.png?raw=true))  
+* **Circuito Icestudio**: [unary-mod2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/unary-mod2.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/unary-mod2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/unary-mod2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/unary-mod2.png?raw=true))  
 
 🚧 TODO 🚧
