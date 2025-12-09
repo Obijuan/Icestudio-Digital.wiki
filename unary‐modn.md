@@ -11,6 +11,7 @@
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Caso de uso: N=8](#caso-de-uso-n8)  
   * [Cronograma](#cronograma)  
+  * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)  
 
 
 🚧 TODO 🚧
@@ -59,6 +60,8 @@ En este caso de uso se construye un **contador unario módulo 8** en la placa Al
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/cronograma.svg)  
 
 Se observa cómo las 7 señales que salen del estado son **periódicas**, y todas con **el mismo periodo**
+
+## Medición con el analizador lógico
 
 🚧 TODO 🚧
 
