@@ -40,9 +40,9 @@ La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada N ciclos d
 
 El diagrama de estados es cíclico, porque es un contador módulo N. Al llegar a la cuenta máxima se retorna al estado inicial (en el siguiente ciclo de reloj)
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/diagrama-estados.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/diagrama-estados.svg)  
+
 
 
 
