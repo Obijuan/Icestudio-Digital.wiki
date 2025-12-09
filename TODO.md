@@ -1,4 +1,3 @@
-- [ ] unary-modn
 - [ ] unary-mod2
 - [ ] unary-prescaler2: Idea de prescaler!!!
 - [ ] unary-prescaler3
