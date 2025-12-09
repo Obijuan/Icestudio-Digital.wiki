@@ -106,9 +106,7 @@ Si los LEDs que encendemos son los verdes (LED0-LED6), sí que se aprecia ligera
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-No hay conceptos nuevos en este circuito. Es una extensión del contador unario módulo 3, de 2 marcas
+No hay conceptos nuevos en este circuito. Es una generalización del contador unario módulo 4, de 3 marcas
 
 # Enlaces
 
@@ -123,7 +121,4 @@ No hay conceptos nuevos en este circuito. Es una extensión del contador unario 
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-🚧 TODO 🚧
 
