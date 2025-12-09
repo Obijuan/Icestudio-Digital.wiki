@@ -86,7 +86,17 @@ Al ser un contador módulo 8, el periodo es 8. El ciclo de trabajo de las difere
 
 ## Resultado
 
+Al probar el circuito del caso de estudio, los 7 LEDs se encienden (D0-D6). Se corresponden con las señales del contador unario desde `b0` a `b6`. Nuestro ojo NO aprecia ningún parpadeo, sino que los ves como si estuviesen encendidos (porque la frecuencia es muy alta)
+
+Los LEDs utilizado en la placa AP-LED8 son muy eficientes y con muy poca energía lucen casi a tope, por lo que apenas se nota diferencia con los ojos (y en la foto se aprecia menos todavía)
+
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/resultado-1.svg)  
+
+Si los LEDs que encendemos son los verdes (LED0, LED1 y LED2), sí que se aprecia ligeramente con los ojos (aunque en la foto no se aprecia tan bien como en real)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/resultado-2.svg)  
 
 # Recursos
 
