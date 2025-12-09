@@ -43,13 +43,6 @@ El diagrama de estados es cíclico, porque es un contador módulo N. Al llegar a
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/diagrama-estados.svg)  
 
-
-# Cronograma
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/cronograma.svg)  
-
-Se observa cómo las 7 señales que salen del estado son **periódicas**, y todas con **el mismo periodo**
-
 # Caso de uso: N=8
 
 En este caso de uso se construye un **contador unario módulo 8** en la placa Alhambra-II
@@ -59,6 +52,12 @@ En este caso de uso se construye un **contador unario módulo 8** en la placa Al
 * El periodo es de 8 ciclos
 * La frecuencia de todas las señales es: F = 1/(8*T) = Fsys/8 = 12Mhz / 8 =  1.5Mhz
 * El contador tiene 7 biestables
+
+## Cronograma
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/cronograma.svg)  
+
+Se observa cómo las 7 señales que salen del estado son **periódicas**, y todas con **el mismo periodo**
 
 🚧 TODO 🚧
 
