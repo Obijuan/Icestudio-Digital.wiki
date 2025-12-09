@@ -63,5 +63,11 @@ Se observa cómo las 7 señales que salen del estado son **periódicas**, y toda
 
 ## Medición con el analizador lógico
 
+Estas son las mediciones con el analizador lógico:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/measure-1.png)  
+
+
+
 🚧 TODO 🚧
 
