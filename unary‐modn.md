@@ -9,6 +9,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
+
 🚧 TODO 🚧
 
 # Ficha: Contador unario módulo N
@@ -32,9 +33,7 @@ En el extremo derecho hay que colocar el último biestable y generar la señal `
 
 La cuenta empieza en el Ciclo 0, y se repite **periódicamente** cada N ciclos de reloj: `000...`, `100...`, `110...` hasta `111...1`. En el siguiente ciclo vuelve al `000...`
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/estado-1.svg)  
 
 
 🚧 TODO 🚧
