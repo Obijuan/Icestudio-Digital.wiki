@@ -6,3 +6,7 @@
 
 🚧 TODO 🚧
 
+# Ficha: Contador unario módulo N
+
+🚧 TODO 🚧
+
