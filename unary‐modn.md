@@ -14,6 +14,7 @@
   * [Cronograma](#cronograma)  
   * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)  
   * [Ciclo de trabajo](#ciclo-de-trabajo)  
+  * [Resultado](#resultado)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos) 
 * [Enlaces](#enlaces)  
