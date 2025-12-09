@@ -55,6 +55,12 @@ En este caso de uso se construye un **contador unario módulo 8** en la placa Al
 * La frecuencia de todas las señales es: F = 1/(8*T) = Fsys/8 = 12Mhz / 8 =  1.5Mhz
 * El contador tiene 7 biestables
 
+## Circuito en Icestudio
+
+Este es el **contador unario módulo 8** en Icestudio:
+
+(dibujo)  
+
 ## Cronograma
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/cronograma.svg)  
