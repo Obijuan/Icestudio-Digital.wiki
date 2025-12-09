@@ -68,10 +68,10 @@
 062. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)  
 063. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
 064. [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn)🚧        
-064. [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2)🚧      
-065. [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)🚧    
-066. [heart-sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2)🚧      
-067. [sysdiv3](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3)🚧    
+065. [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2)🚧      
+066. [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)🚧    
+067. [heart-sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2)🚧      
+068. [sysdiv3](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3)🚧    
 
 🚧 TODO 🚧  
 
