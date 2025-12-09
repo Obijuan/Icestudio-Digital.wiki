@@ -59,7 +59,7 @@ En este caso de uso se construye un **contador unario módulo 8** en la placa Al
 
 Este es el **contador unario módulo 8** en Icestudio:
 
-(dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-mod8-circuit.png)  
 
 ## Cronograma
 
