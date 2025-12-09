@@ -46,11 +46,9 @@ El diagrama de estados es cíclico, porque es un contador módulo N. Al llegar a
 
 # Cronograma
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/cronograma.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod4/cronograma.svg)  
-
-Se observa cómo las 3 señales que salen del estado son **periódicas**
+Se observa cómo las 7 señales que salen del estado son **periódicas**, y todas con **el mismo periodo**
 
 
 🚧 TODO 🚧
