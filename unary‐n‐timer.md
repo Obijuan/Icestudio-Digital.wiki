@@ -131,8 +131,8 @@ En cada celda lógica hay un biestable D. Por tanto para implementar un temporiz
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  4       |  256   | Bloques de E/S |
+|  LC      |  N+1     |  7680  | Celdas lógicas |
+|  IO      |  N+1     |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
