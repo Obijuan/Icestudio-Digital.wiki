@@ -9,7 +9,8 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
-* [Cronograma](#cronograma)  
+* [Caso de uso: N=8](#caso-de-uso-n8)  
+  * [Cronograma](#cronograma)  
 
 
 🚧 TODO 🚧
