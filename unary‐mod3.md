@@ -188,10 +188,3 @@ Este circuito ha resuelto el **problema de la cuenta única**, lo que nos permit
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
-
-🚧 TODO 🚧
-* Efecto visual en los LEDs!!
-
-
-
-
