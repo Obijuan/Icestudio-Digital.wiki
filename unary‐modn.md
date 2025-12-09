@@ -10,5 +10,7 @@
 
 # Ficha: Contador unario módulo N
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/unary-modn.svg)  
+
 🚧 TODO 🚧
 
