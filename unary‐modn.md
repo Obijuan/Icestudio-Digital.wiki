@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Contador unario módulo N](#ficha-contador-unario-m%C3%B3dulo-n)  
+
 🚧 TODO 🚧
 
 # Ficha: Contador unario módulo N
