@@ -21,9 +21,9 @@
 
 # Descripción
 
-En este circuito se implementa un **contador unario módulo 2**. Para ello se utiliza un **contador unario de 1 marca**, que ólo necesita un único biestable, cuyo valor inicial es 0 (no hay marca). Este contador realiza la cuenta 0, 🟢️, 0 🟢️... donde 0 significa que NO hay marca
+En este circuito se implementa un **contador unario módulo 2**. Para ello se utiliza un **contador unario de 1 marca**, que sólo necesita un único biestable, cuyo valor inicial es ´0´ (no hay marca). Este contador realiza la cuenta ´0´, 🟢️, ´0´ 🟢️... donde ´0´ significa que NO hay marca
 
-Para entender cómo lo hemos obtenido partimos del contador unario módulo 3 que ya conocemos: [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3) y lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda y también la puerta AND.
+Para entender cómo lo hemos obtenido partimos del **contador unario módulo 3** que ya conocemos: [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3) y lo **reducimos** para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda y también la puerta AND.
 
 Cuando el único biestable que queda toma el valor `1`, es decir, que ha llegado a su valor máximo, debido a la puerta **NOT**, en el ciclo siguiente tomará el valor `0` por lo que se resetea, y todo vuelve a comenzar
 
