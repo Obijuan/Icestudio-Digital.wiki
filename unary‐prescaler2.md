@@ -1,4 +1,4 @@
-# Circuito 049-sysdiv2
+# Circuito 066-unary-prescaler2
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) |
 |----|----|---| 
 
