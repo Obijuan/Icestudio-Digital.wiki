@@ -63,7 +63,7 @@ En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`
 
 # Cronograma
 
-El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
+Observamos que la salida del biestable es una señal periódica, de ciclo de trabajo del 50% y que tiene un periodo que es el **doble** del **periodo del reloj del sistema**. Es decir, que su **frecuencia es la Mitad de la del reloj del sistema**. Cada dos flancos de reloj se produce un periodo de la señal de salida
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/cronograma.svg)  
 
@@ -85,19 +85,14 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
-# Principio general de división
-
-🚧 TODO 🚧
-
-* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
-
 # Conceptos nuevos
 
+* No hay conceptos nuevos introducidos con este circuito
+
+# Importancia de este circuito
+
 🚧 TODO 🚧
 
-* **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
-* **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
-* **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
 
 # Enlaces
 
@@ -112,6 +107,3 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-🚧 TODO 🚧
