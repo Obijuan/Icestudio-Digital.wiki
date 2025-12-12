@@ -92,7 +92,13 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 
 # Importancia de este circuito
 
-🚧 TODO 🚧
+Este circuito es el **contador unario mínimo** que podemos construir. Parte de un estado en el que NO hay marcas (0) y pasa al estado con una marca (🟢️). Esto se repite periódicamente
+
+El Biestable almacena el estado actual, y la puerta NOT nos proporciona el **siguiente estado** del contador, que es justo su negado. Sabemos que esta es la señal bmax, y es la que habilita la captura del siguiente estado. Pero en este caso **degenerado**, no hay puerta AND y todo se simplifica
+
+Aunque hemos llegado a este circuito a través de la simplificación de un contador unario módulo n, se trata también de un contador módulo 2 genérico. Es decir, un contador binario de 1-bit
+
+Este circuito es la **clave** para la generación de señales de temporización con frecuencia menor a la del sistema. Y da lugar, a partir del siguiente circuito a la **creación de PRESCALERS**
 
 
 # Enlaces
