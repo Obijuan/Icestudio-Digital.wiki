@@ -41,11 +41,9 @@ Aunque es un contador unario de 1 marca, también se puede ver como un **contado
 
 # Ruta de datos y control
 
-🚧 TODO 🚧
-
 Aunque es un circuito extremadamente simplificado, su estructura sigue el esquema de división entre **ruta de datos** y **circuito de control** que ya conocemos de los contadores unarios módulo N. La ruta de datos está compuesta por **un único biestable** que almacena el estado del contador (`0` ó `1`). El circuito de control es una **única PUERTA NOT**, que toma la salida del biestable, la niega, y la realimenta de nuevo hacia el propio biestable
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ruta-datos-control.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/ruta-datos-control.svg)  
 
 Este esquema se utiliza muchísimo, y lo veremos en multitud de circuitos. Hay un biestable que almacena el **estado actual**, y a su salida se conecta un **circuito combinacional** que calcula el **estado siguiente**. Es el estado que tendrá el circuito en el siguiente ciclo. Pero se calcula en el ciclo actual. Al llegar el flanco de reloj, se actualiza el estado y se calcula el nuevo estado siguiente, que tendrá efecto en el siguiente ciclo de reloj 
 
