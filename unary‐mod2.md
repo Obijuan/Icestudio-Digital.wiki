@@ -15,6 +15,7 @@
 * [Ciclo de trabajo](#ciclo-de-trabajo)  
 * [Recursos](#recursos)  
 * [Conceptos nuevos](#conceptos-nuevos)  
+* [Importancia de este circuito](#importancia-de-este-circuito)  
 * [Enlaces](#enlaces)  
 * [Autor](#autor)  
 * [Licencia](#licencia) 
