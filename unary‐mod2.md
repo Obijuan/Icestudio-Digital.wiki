@@ -63,25 +63,20 @@ En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`
 
 # Cronograma
 
-🚧 TODO 🚧
-
 El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/cronograma.svg)  
 
 # Medición con el analizador lógico
- 
-🚧 TODO 🚧
+
 
 En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/meassure-01.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/meassure-01.png)  
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/ciclo-trabajo-01.svg)  
 
 # Recursos
 
