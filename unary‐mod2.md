@@ -51,19 +51,15 @@ En el circuito se puede ver que hay un **bucle espacial**. La propia señal de s
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/estado-1.svg)  
 
 # Diagrama de estado
 
-🚧 TODO 🚧
-
 En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/diagrama-estados.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-mod2/diagrama-estados.svg)  
 
 # Cronograma
 
