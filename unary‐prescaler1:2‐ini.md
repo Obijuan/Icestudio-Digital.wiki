@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Divisor del reloj del sistema entre 2, con valor inicial](#ficha-divisor-del-reloj-del-sistema-entre-2-con-valor-inicial)  
+* [Ficha: Prescaler 1:2 con valor inicial](#ficha-prescaler-12-con-valor-inicial)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Osciladores y fase](#osciladores-y-fase)  
