@@ -41,7 +41,7 @@ Los circuitos que generan una señal periódica cuya frecuencia se obtiene **div
 
 # Prescaler 1:2
 
-Definimos un **prescaler 1:2** como un circuito que genera a su salida una señal con la mitad de frecuencia que la del reloj del sistema
+Definimos un **prescaler 1:2** como un circuito que genera a su salida una señal con la mitad de frecuencia que la del reloj del sistema. Los pulsos que genera esta señal son **tics**: tienen una anchura igual al periodo del reloj del sistema
 
 # Principio del prescaler 1:2
 
@@ -84,6 +84,8 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/meassure-01.png)  
 
 # Ciclo de trabajo
+
+La señal de salida tienen un ciclo de trabajo del 50%. La señal está a `0` durante 1 ciclo, y a `1`curante otro ciclo. El pulso generado es un `tic`. Así, esta señal **genera 1 tic por cada 2 ciclos de reloj**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/ciclo-trabajo-01.svg)  
 
