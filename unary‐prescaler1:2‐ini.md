@@ -102,8 +102,6 @@ Hay dos cronogramas, uno para cada circuito real
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/cronograma.svg)  
 
 # Medición con el analizador lógico
- 
-🚧 TODO 🚧
 
 Medimos ambos circuitos reales, con `INI=0` y `INI=1`, por separado. Como lo que nos interesa es su estado en el **ciclo inicial**, tenemos que visualizar el **Bit-bang**. Por ello hay que incluir en el circuito la señal **time0**
 
