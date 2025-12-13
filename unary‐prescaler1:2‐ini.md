@@ -33,8 +33,6 @@
 
 # Descripción
 
-🚧 TODO 🚧
-
 Generalización del circuito [unary-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2), que permite especificar el valor de arranque de la señal generada: `0` ó `1`, mediante el parámetro **INI**, que denominamos **valor inicial** o **estado inicial**
 
 La frecuencia de salida de la señal es la misma con independencia de este valor inicial: Fsys/2 (La mitad de la frecuencia del reloj del sistema)
