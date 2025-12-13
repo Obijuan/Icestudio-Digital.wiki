@@ -79,8 +79,6 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 
 # Fase inicial
 
-🚧 TODO 🚧
-
 La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se denota como $φ_0$. Cuando el **valor inicial** es INI=0, la secuencia arranca con el valor `0`, que se corresponde con la fase inicial de 0: $φ_0=0$. Por el contrario, cuando el valor inicial es INI=1, la secuencia arranca con el valor `1`, que se corresponde con una fase inicial de 180:  $φ_0=180$
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/osciladores-3.svg)  
@@ -91,7 +89,7 @@ La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se
 
 Este circuito es en realidad un **meta-circuito** que representa a dos circuitos reales, que se diferencian en el valor inicial. La evolución del estado depende de este valor inicial
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/estado-1.svg)  
 
 # Diagrama de estado
 
@@ -99,7 +97,7 @@ Este circuito es en realidad un **meta-circuito** que representa a dos circuitos
 
 Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos diagramas son similares. Sólo se diferencian en el estado inicial. Cuando INI=0, el estado inicial es el 0, y cuando INI=1, el estado inicial es el 1
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/diagrama-estados.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/diagrama-estados.svg)  
 
 # Cronograma
 
@@ -107,7 +105,7 @@ Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos d
 
 Hay dos cronogramas, uno para cada circuito real
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/cronograma.svg)  
 
 # Medición con el analizador lógico
  
@@ -117,11 +115,11 @@ Medimos ambos circuitos reales, con `INI=0` y `INI=1`, por separado. Como lo que
 
 Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es igual a la del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2). La frecuencia de la señal de salida es de **6Mhz**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/measure-1.png)  
 
 Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La frecuencia de salida **es la misma**: 6Mhz. Lo único que cambia es el valor inicial 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/measure-2.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/measure-2.png)  
 
 
 # Ciclo de trabajo
@@ -130,7 +128,7 @@ Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La
 
 Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/ciclo-trabajo-01.svg)  
 
 # Recursos
 
