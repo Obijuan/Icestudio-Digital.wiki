@@ -31,13 +31,11 @@
 
 # Descripción
 
-🚧 TODO 🚧
-
 Este circuito genera una **señal periódica** cuya frecuencia es **la mitad** de la del reloj del sistema. En el caso de la placa Alhambra-II, que tiene una frecuencia de **12Mhz**, la señal de salida **OUT** generada es de **6Mhz**
 
-Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema se denominan **divisores del sistema**. Así, este circuito es un **divisor del sistema entre 2**, o más comunmente llamado un **divisor entre 2**
+Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema entre un número n se denominan **prescalers** (en ingles). Así, un prescaler 1:2, obtiene una señal de frecuencia $F_sys/n$, donde $F_sys$ es la frecuencia del reloj del sistema
 
-Estos circuitos que generan una señal con una frecuencia obtenida diviendo la señal de reloj entre un número reciben el nombre técnico de **prescalers** (en inglés)
+🚧 TODO 🚧
 
 ¿Cómo se realiza esta división? El circuito es en realidad un **contador unario de 1 marca** que cuenta 0 y 1, y vuelve a repetir. Es en realidad un **contador unario módulo 2**. Para verlo, partimos del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). Lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda, y también la puerta AND. 
 
