@@ -85,8 +85,6 @@ La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 Este circuito es en realidad un **meta-circuito** que representa a dos circuitos reales, que se diferencian en el valor inicial. La evolución del estado depende de este valor inicial
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/estado-1.svg)  
