@@ -22,11 +22,9 @@
 * [Licencia](#licencia) 
 
 
-# Ficha: Divisor del reloj del sistema entre 2, con valor inicial
+# Ficha: Prescaler 1:2 con valor inicial
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/unary-prescaler1_2-ini.svg)  
 
 # Descargas
 
