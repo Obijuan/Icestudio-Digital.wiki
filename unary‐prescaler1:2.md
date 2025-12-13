@@ -106,8 +106,6 @@ La señal de salida tienen un ciclo de trabajo del 50%. La señal está a `0` du
 
 # Enlaces
 
-🚧 TODO 🚧
-
 * [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
 * [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
