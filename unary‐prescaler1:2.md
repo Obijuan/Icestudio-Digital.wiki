@@ -37,9 +37,13 @@ Los circuitos que generan una señal periódica cuya frecuencia se obtiene **div
 
 ¿Cómo se realiza esta división? Utilizando un **contador unario módulo 2**. De hecho, este circuito es exactamente el mismo que [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Pero ahora no nos estamos centrando en la cuenta que realiza, sino en las características de la señal que genera a su salida
 
-# Principio del prescaler
+# Prescaler 1:2
 
-* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
+Definimos un **prescaler 1:2** como un circuito que genera a su salida una señal con la mitad de frecuencia que la del reloj del sistema
+
+# Principio del prescaler 1:2
+
+* Para generar una señal de frecuencia **Fsys/2** hay que utilizar un **contador unario módulo 2**, y tomar como salida la del biestable de la derecha
 
 
 # Evolución del estado
