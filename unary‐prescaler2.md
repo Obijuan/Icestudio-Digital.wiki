@@ -22,9 +22,7 @@
 
 # Ficha: Divisor del reloj del sistema entre 2
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler2/unary-prescaler2.svg)  
 
 # Descargas
 
