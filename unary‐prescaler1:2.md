@@ -37,7 +37,10 @@ Los circuitos que generan una señal periódica cuya frecuencia se obtiene **div
 
 🚧 TODO 🚧
 
-¿Cómo se realiza esta división? El circuito es en realidad un **contador unario de 1 marca** que cuenta 0 y 1, y vuelve a repetir. Es en realidad un **contador unario módulo 2**. Para verlo, partimos del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). Lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda, y también la puerta AND. 
+¿Cómo se realiza esta división? Utilizando un **contador unario módulo 2**. De hecho, este circuito es exactamente el mismo que []()  
+
+
+El circuito es en realidad un **contador unario de 1 marca** que cuenta 0 y 1, y vuelve a repetir. Es en realidad un **contador unario módulo 2**. Para verlo, partimos del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). Lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda, y también la puerta AND. 
 
 Cuando el único biestable que queda toma el valor `1`, es decir, que ha llegado a su valor máximo, debido a la puerta **NOT**, en el ciclo siguiente tomará el valor `0` por lo que se resetea, y todo vuelve a comenzar
 
