@@ -7,7 +7,7 @@
 * [Ficha: Divisor del reloj del sistema entre 2](#ficha-divisor-del-reloj-del-sistema-entre-2)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Ruta de datos y control](#ruta-de-datos-y-control)  
+
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
@@ -35,38 +35,17 @@ Este circuito genera una **señal periódica** cuya frecuencia es **la mitad** d
 
 Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema entre un número n se denominan **prescalers** (en ingles). Así, un prescaler 1:2, obtiene una señal de frecuencia $F_{sys}/n$, donde $F_{sys}$ es la frecuencia del reloj del sistema
 
-🚧 TODO 🚧
-
-¿Cómo se realiza esta división? Utilizando un **contador unario módulo 2**. De hecho, este circuito es exactamente el mismo que []()  
-
-
-El circuito es en realidad un **contador unario de 1 marca** que cuenta 0 y 1, y vuelve a repetir. Es en realidad un **contador unario módulo 2**. Para verlo, partimos del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). Lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda, y también la puerta AND. 
-
-Cuando el único biestable que queda toma el valor `1`, es decir, que ha llegado a su valor máximo, debido a la puerta **NOT**, en el ciclo siguiente tomará el valor `0` por lo que se resetea, y todo vuelve a comenzar
-
-Aunque es un contador unario de 1 marca, también se puede ver como un **contador binario** de 1 bit. Son equivalentes en este caso
-
-# Ruta de datos y control
-
-🚧 TODO 🚧
-
-Aunque es un circuito extremadamente simplificado, su estructura sigue el esquema de división entre **ruta de datos** y **circuito de control**. La ruta de datos está compuesta por **un único biestable** que almacena el estado del contador (`0` ó `1`). El circuito de control es una **única PUERTA NOT**, que toma la salida del biestable, la niega, y la realimenta de nuevo hacia el propio biestable
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ruta-datos-control.svg)  
-
-Este esquema se utiliza muchísimo, y lo veremos en multitud de circuitos. Hay un biestable que almacena el **estado actual**, y a su salida se conecta un **circuito combinacional** que calcula el **estado siguiente**. Es el estado que tendrá el circuito en el siguiente ciclo. Pero se calcula en el ciclo actual. Al llegar el flanco de reloj, se actualiza el estado y se calcula el nuevo estado siguiente, que tendrá efecto en el siguiente ciclo de reloj 
-
-En el circuito se puede ver que hay un **bucle espacial**. La propia señal de salida, que se pasa por una puerta NOT, se lleva de nuevo hacia "atrás". El bit de estado se queda "confinado", dando vueltas continuamente en este **bucle espacial**. Una vuelta por cada ciclo de reloj
+¿Cómo se realiza esta división? Utilizando un **contador unario módulo 2**. De hecho, este circuito es exactamente el mismo que [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Pero ahora no nos estamos centrando en la cuenta que realiza, sino en las características de la señal que genera a su salida
 
 # Evolución del estado
 
-🚧 TODO 🚧
+El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Comienza en `0` y se va alternando: `1`, `0`, `1`, `0`...
 
-Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/estado-1.svg)  
 
 # Diagrama de estado
+
+🚧 TODO 🚧
 
 En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
 
