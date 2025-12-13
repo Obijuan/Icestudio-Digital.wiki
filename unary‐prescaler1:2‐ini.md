@@ -73,8 +73,6 @@ $$
 
 El oscilador va dando vueltas. Según en la región que se encuentre la fase, la señal digital se pone a `0` ó a `1`. Esto se muestra gráficamente en la siguiente figura. Cuando la aguja está en el semicírculo superior, la señal digital está a `0`. Cuando entra en el semicírculo inferior, la señal se pone a `1`. Así es como se genera cada periodo de la señal
 
-🚧 TODO 🚧
-
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/osciladores-2.svg)  
 
 Las transiciones de un estado a otro de la señal se producen en las fases 0 y 180
@@ -85,7 +83,7 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 
 La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se denota como $φ_0$. Cuando el **valor inicial** es INI=0, la secuencia arranca con el valor `0`, que se corresponde con la fase inicial de 0: $φ_0=0$. Por el contrario, cuando el valor inicial es INI=1, la secuencia arranca con el valor `1`, que se corresponde con una fase inicial de 180:  $φ_0=180$
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-3.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/osciladores-3.svg)  
 
 # Evolución del estado
 
