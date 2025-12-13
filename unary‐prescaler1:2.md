@@ -49,18 +49,17 @@ Definimos un **prescaler 1:2** como un circuito que genera a su salida una seña
 
 # Árbol de relojes
 
-🚧 TODO 🚧
+El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. Mediante los **prescalers** generamos señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
 
-El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. A partir de este reloj podemos generar señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
+Mediante el circuito **prescaler1:2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
 
-Mediante el circuito **sysdiv2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
-
-En **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
+El **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/arbol-relojes.svg)  
 
 # Evolución del estado
 
+🚧 TODO 🚧
 El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Comienza en `0` y se va alternando: `1`, `0`, `1`, `0`...
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/estado-1.svg)  
