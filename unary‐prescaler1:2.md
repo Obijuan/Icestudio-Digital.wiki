@@ -44,11 +44,9 @@ El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Ic
 
 # Diagrama de estado
 
-🚧 TODO 🚧
+Es el mismo que el del circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)
 
-En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`. Se pasa de uno al siguiente en cada ciclo de reloj. Los estados se van alternando
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/diagrama-estados.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/diagrama-estados.svg)  
 
 # Cronograma
 
