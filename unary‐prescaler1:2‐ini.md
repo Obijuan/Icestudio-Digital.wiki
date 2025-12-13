@@ -97,8 +97,6 @@ Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos d
 
 # Cronograma
 
-🚧 TODO 🚧
-
 Hay dos cronogramas, uno para cada circuito real
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/cronograma.svg)  
