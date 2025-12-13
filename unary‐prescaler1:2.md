@@ -50,19 +50,17 @@ Es el mismo que el del circuito [unary-mod2](https://github.com/Obijuan/Icestudi
 
 # Cronograma
 
-🚧 TODO 🚧
+Es el mismo que el del circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)
 
 El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/cronograma.svg)  
 
 # Medición con el analizador lógico
- 
-🚧 TODO 🚧
 
 En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/meassure-01.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/meassure-01.png)  
 
 # Ciclo de trabajo
 
