@@ -24,14 +24,20 @@
 
 # Ficha: Divisor del reloj del sistema entre 2, con valor inicial
 
+🚧 TODO 🚧
+
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.svg)  
 
 # Descargas
+
+🚧 TODO 🚧
 
 * **Circuito Icestudio**: [sysdiv2-ini.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.png?raw=true))  
 
 # Descripción
+
+🚧 TODO 🚧
 
 Generalización del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2), que permite especificar el valor de arranque de la señal generada: `0` ó `1`, mediante el parámetro **INI**, que denominamos **valor inicial** o **estado inicial**
 
@@ -48,6 +54,9 @@ Observamos que las secuencias son **complementarias**: una es la negada de la ot
 
 # Osciladores y fase
 
+
+🚧 TODO 🚧
+
 Las señales periódicas se **repiten** en el tiempo. Tienen la peculiaridad de que quedan todalmente definidas especificando sus valores para un único **periodo** [0,T]. El resto de la señal se forma mediante la concatenación de infinitos periodos
 
 Las modelamos mediante **un oscilador** que se representa mediante un **radio** que gira describiendo una **circunferencia**. Podemos pensar en este oscilador como un cronómetro que tiene una aguja que gira en sentido antihorario (sentido positivo de los ángulos). Esta aguja se mueve a una velocidad angular constante. El **ángulo φ** que determina la posición del radio lo denominamos **fase**
@@ -59,6 +68,8 @@ En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270.
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-1.svg)  
 
 # Señal periódica digital
+
+🚧 TODO 🚧
 
 La señales periódicas digitales las modelamos a partir de un oscilador y una **función de fase**, que nos indica el valor de la señal en función de la **fase**. Matemáticamente las definimos así:
 
@@ -78,11 +89,15 @@ Las transiciones de un estado a otro de la señal se producen en las fases 0 y 1
 
 # Fase inicial
 
+🚧 TODO 🚧
+
 La **fase inicial** es la posición de la aguja en el instante inicial (t=0). Se denota como $φ_0$. Cuando el **valor inicial** es INI=0, la secuencia arranca con el valor `0`, que se corresponde con la fase inicial de 0: $φ_0=0$. Por el contrario, cuando el valor inicial es INI=1, la secuencia arranca con el valor `1`, que se corresponde con una fase inicial de 180:  $φ_0=180$
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-3.svg)  
 
 # Evolución del estado
+
+🚧 TODO 🚧
 
 Este circuito es en realidad un **meta-circuito** que representa a dos circuitos reales, que se diferencian en el valor inicial. La evolución del estado depende de este valor inicial
 
@@ -90,11 +105,15 @@ Este circuito es en realidad un **meta-circuito** que representa a dos circuitos
 
 # Diagrama de estado
 
+🚧 TODO 🚧
+
 Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos diagramas son similares. Sólo se diferencian en el estado inicial. Cuando INI=0, el estado inicial es el 0, y cuando INI=1, el estado inicial es el 1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/diagrama-estados.svg)  
 
 # Cronograma
+
+🚧 TODO 🚧
 
 Hay dos cronogramas, uno para cada circuito real
 
@@ -102,6 +121,8 @@ Hay dos cronogramas, uno para cada circuito real
 
 # Medición con el analizador lógico
  
+🚧 TODO 🚧
+
 Medimos ambos circuitos reales, con `INI=0` y `INI=1`, por separado. Como lo que nos interesa es su estado en el **ciclo inicial**, tenemos que visualizar el **Bit-bang**. Por ello hay que incluir en el circuito la señal **time0**
 
 Esta es la medición correspondiente al circuito con valor inicial 0 (INI=0). Es igual a la del circuito [sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2). La frecuencia de la señal de salida es de **6Mhz**
@@ -115,11 +136,15 @@ Esta es la medición correspondiente al circuito con valor inicial 1 (INI=1). La
 
 # Ciclo de trabajo
 
+🚧 TODO 🚧
+
 Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/ciclo-trabajo-01.svg)  
 
 # Recursos
+
+🚧 TODO 🚧
 
 * Recursos consumidos cuando INI=0:
 
@@ -137,6 +162,8 @@ Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** d
 
 
 # Conceptos nuevos
+
+🚧 TODO 🚧
 
 * **Oscilador**: Objeto matemático que vuelve al comienzo cuando transcurre un tiempo igual al periodo (t=T). Se representa mediante una circunferencia y un radio (aguja) que gira en sentido antihorario, a velocidad angular constante
 * **Fase**: Ángulo que forma la aguja del oscilador con el eje x. Se denota por la letra φ. Nos indica la posición del oscilador en un instante de tiempo dado
