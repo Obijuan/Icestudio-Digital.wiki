@@ -22,14 +22,20 @@
 
 # Ficha: Divisor del reloj del sistema entre 2
 
+🚧 TODO 🚧
+
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.svg)  
 
 # Descargas
+
+🚧 TODO 🚧
 
 * **Circuito Icestudio**: [sysdiv2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/sysdiv2.png?raw=true))  
 
 # Descripción
+
+🚧 TODO 🚧
 
 Este circuito genera una **señal periódica** cuya frecuencia es **la mitad** de la del reloj del sistema. En el caso de la placa Alhambra-II, que tiene una frecuencia de **12Mhz**, la señal de salida **OUT** generada es de **6Mhz**
 
@@ -43,6 +49,8 @@ Aunque es un contador unario de 1 marca, también se puede ver como un **contado
 
 # Ruta de datos y control
 
+🚧 TODO 🚧
+
 Aunque es un circuito extremadamente simplificado, su estructura sigue el esquema de división entre **ruta de datos** y **circuito de control**. La ruta de datos está compuesta por **un único biestable** que almacena el estado del contador (`0` ó `1`). El circuito de control es una **única PUERTA NOT**, que toma la salida del biestable, la niega, y la realimenta de nuevo hacia el propio biestable
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ruta-datos-control.svg)  
@@ -52,6 +60,8 @@ Este esquema se utiliza muchísimo, y lo veremos en multitud de circuitos. Hay u
 En el circuito se puede ver que hay un **bucle espacial**. La propia señal de salida, que se pasa por una puerta NOT, se lleva de nuevo hacia "atrás". El bit de estado se queda "confinado", dando vueltas continuamente en este **bucle espacial**. Una vuelta por cada ciclo de reloj
 
 # Evolución del estado
+
+🚧 TODO 🚧
 
 Este circuito sólo tiene un biestable de estado, que evolucionando cambiando a su valor complementario, en cada ciclo, comenzando por `0`: 0, 1, 0, 1, 0...
 
@@ -65,21 +75,29 @@ En el diagrama de estado se ven los dos estados posibles del circuito: `0` y `1`
 
 # Cronograma
 
+🚧 TODO 🚧
+
 El periodo de la señal de salida es el **doble** del periodo del reloj. Es decir, que su frecuencia es la Mitad de la del reloj del sistema. Cada dos flancos de reloj se produce un periodo de la señal de salida
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/cronograma.svg)  
 
 # Medición con el analizador lógico
  
+🚧 TODO 🚧
+
 En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6Mhz**, mientras que la del reloj del sistema es de **12Mhz**. Esto lo calcula el propio programa **pulseview**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/meassure-01.png)  
 
 # Ciclo de trabajo
 
+🚧 TODO 🚧
+
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
 
 # Recursos
+
+🚧 TODO 🚧
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -88,15 +106,21 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 
 # Principio general de división
 
+🚧 TODO 🚧
+
 * Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
 
 # Conceptos nuevos
+
+🚧 TODO 🚧
 
 * **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
 * **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
 * **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
 
 # Enlaces
+
+🚧 TODO 🚧
 
 * [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
