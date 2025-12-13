@@ -33,7 +33,7 @@
 
 Este circuito genera una **señal periódica** cuya frecuencia es **la mitad** de la del reloj del sistema. En el caso de la placa Alhambra-II, que tiene una frecuencia de **12Mhz**, la señal de salida **OUT** generada es de **6Mhz**
 
-Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema entre un número n se denominan **prescalers** (en ingles). Así, un prescaler 1:2, obtiene una señal de frecuencia $F_sys/n$, donde $F_sys$ es la frecuencia del reloj del sistema
+Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema entre un número n se denominan **prescalers** (en ingles). Así, un prescaler 1:2, obtiene una señal de frecuencia $F_{sys}/n$, donde $F_{sys}$ es la frecuencia del reloj del sistema
 
 🚧 TODO 🚧
 
