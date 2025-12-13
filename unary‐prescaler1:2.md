@@ -98,11 +98,9 @@ La señal de salida tienen un ciclo de trabajo del 50%. La señal está a `0` du
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Divisor de frecuencia del sistema**: Circuito que genera a su salida una señal periódica cuya frecuencia es la del sistema dividida entre un número entero N
-* **Divisor del sistema entre dos**: Circuito que genera una señal de frecuencia Fsys/2 (la mitad de la frecuencia del sistema). En el caso de la placa Alhambra-II esta señal es de **6Mhz**
-* **Principio general de división**: Nos indica cómo obtener una señal de frecuencia **Fsys/N**: Basta con añadir un contador unario módulo N
+* **Prescaler 1:2**: Circuito que obtiene una señal con frecuencia de salida igual a la mitad de la del sistema: $F_{out}=\frac{F_{Sys}}{2}$  
+* **Principio del prescaler 1:2**: Para generar una señal de frecuencia **Fsys/2** hay que utilizar un **contador unario módulo 2**, y tomar como salida la del biestable de la derecha  
+* **Árbol de relojes**: diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
 
 # Enlaces
 
@@ -117,6 +115,4 @@ La señal de salida tienen un ciclo de trabajo del 50%. La señal está a `0` du
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
