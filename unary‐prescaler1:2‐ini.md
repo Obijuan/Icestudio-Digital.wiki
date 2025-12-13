@@ -61,8 +61,6 @@ En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270.
 
 # Señal periódica digital
 
-🚧 TODO 🚧
-
 La señales periódicas digitales las modelamos a partir de un oscilador y una **función de fase**, que nos indica el valor de la señal en función de la **fase**. Matemáticamente las definimos así:
 
 $$
@@ -74,6 +72,8 @@ f(φ) =
 $$
 
 El oscilador va dando vueltas. Según en la región que se encuentre la fase, la señal digital se pone a `0` ó a `1`. Esto se muestra gráficamente en la siguiente figura. Cuando la aguja está en el semicírculo superior, la señal digital está a `0`. Cuando entra en el semicírculo inferior, la señal se pone a `1`. Así es como se genera cada periodo de la señal
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-2.svg)  
 
