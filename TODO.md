@@ -1,5 +1,3 @@
-- [ ] unary-prescaler2: Idea de prescaler!!!
-- [ ] unary-prescaler2-ini
 - [ ] unary-prescaler3
 - [ ] unary-prescaler4
 - [ ] unary-prescalern: Dividir la señal del sistema entre n
