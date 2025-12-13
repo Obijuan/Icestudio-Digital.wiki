@@ -49,17 +49,17 @@ Observamos que las secuencias son **complementarias**: una es la negada de la ot
 # Osciladores y fase
 
 
-🚧 TODO 🚧
-
 Las señales periódicas se **repiten** en el tiempo. Tienen la peculiaridad de que quedan todalmente definidas especificando sus valores para un único **periodo** [0,T]. El resto de la señal se forma mediante la concatenación de infinitos periodos
 
 Las modelamos mediante **un oscilador** que se representa mediante un **radio** que gira describiendo una **circunferencia**. Podemos pensar en este oscilador como un cronómetro que tiene una aguja que gira en sentido antihorario (sentido positivo de los ángulos). Esta aguja se mueve a una velocidad angular constante. El **ángulo φ** que determina la posición del radio lo denominamos **fase**
+
+🚧 TODO 🚧
 
 Es este **movimiento circular** el que nos permite modelar la idea de **repetición**. Transcurrido un tiempo igual al periodo la aguja habrá completado una vuelta completa, volviendo a empezar
 
 En esta figura se representa el oscilador en diferentes fases: 0, 90, 180 y 270. Al cabo de un tiempo t=T, se encuentra de nuevo en la fase 0, pero ya ha dado una vuelta
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/osciladores-1.svg)  
 
 # Señal periódica digital
 
