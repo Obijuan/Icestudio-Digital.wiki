@@ -75,7 +75,7 @@ El oscilador va dando vueltas. Según en la región que se encuentre la fase, la
 
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/osciladores-2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/osciladores-2.svg)  
 
 Las transiciones de un estado a otro de la señal se producen en las fases 0 y 180
 
