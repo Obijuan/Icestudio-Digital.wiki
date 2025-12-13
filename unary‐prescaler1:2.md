@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Prescaler 1:2](#prescaler-12)  
-* [Principio del prescaler 1:2](#principio-del-prescaler)  
+* [Principio del prescaler 1:2](#principio-del-prescaler-12)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
