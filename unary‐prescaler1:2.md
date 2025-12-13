@@ -26,7 +26,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [unary-prescaler2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler2/unary-prescaler2.ice?raw=true)  
+* **Circuito Icestudio**: [unary-prescaler1_2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler2/unary-prescaler2.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/unary-prescaler1_2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/unary-prescaler1_2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/unary-prescaler1_2.png?raw=true))  
 
 # Descripción
