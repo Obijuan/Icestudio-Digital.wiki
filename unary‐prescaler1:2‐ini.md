@@ -30,8 +30,8 @@
 
 🚧 TODO 🚧
 
-* **Circuito Icestudio**: [sysdiv2-ini.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2-ini/sysdiv2-ini.png?raw=true))  
+* **Circuito Icestudio**: [sysdiv2-ini.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/unary-prescaler1_2-ini.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/unary-prescaler1_2-ini.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/unary-prescaler1_2-ini.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/unary-prescaler1_2-ini.png?raw=true))  
 
 # Descripción
 
