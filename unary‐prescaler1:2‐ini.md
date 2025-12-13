@@ -91,8 +91,6 @@ Este circuito es en realidad un **meta-circuito** que representa a dos circuitos
 
 # Diagrama de estado
 
-🚧 TODO 🚧
-
 Hay un diagrama de estado para cada uno de los dos **circuitos reales**. Ambos diagramas son similares. Sólo se diferencian en el estado inicial. Cuando INI=0, el estado inicial es el 0, y cuando INI=1, el estado inicial es el 1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/diagrama-estados.svg)  
