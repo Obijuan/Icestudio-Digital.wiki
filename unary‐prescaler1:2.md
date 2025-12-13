@@ -59,8 +59,7 @@ El **árbol de relojes** es un diagrama donde se muestran todas las señales de 
 
 # Evolución del estado
 
-🚧 TODO 🚧
-El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Comienza en `0` y se va alternando: `1`, `0`, `1`, `0`...
+El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/estado-1.svg)  
 
