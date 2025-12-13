@@ -1,4 +1,4 @@
-# Circuito 066-unary-prescaler2
+# Circuito 066-unary-prescaler1:2
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini) |
 |----|----|---| 
 
