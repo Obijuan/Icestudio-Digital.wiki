@@ -36,6 +36,11 @@ Los circuitos que generan una señal periódica cuya frecuencia se obtiene **div
 
 ¿Cómo se realiza esta división? Utilizando un **contador unario módulo 2**. De hecho, este circuito es exactamente el mismo que [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Pero ahora no nos estamos centrando en la cuenta que realiza, sino en las características de la señal que genera a su salida
 
+# Principio del prescaler
+
+* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
+
+
 # Evolución del estado
 
 El estado es el mismo que el circuito [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2). Comienza en `0` y se va alternando: `1`, `0`, `1`, `0`...
@@ -64,24 +69,14 @@ En las medidas reales comprobamos cómo la frecuencia de la señal OUT es de **6
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv2/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/ciclo-trabajo-01.svg)  
 
 # Recursos
-
-🚧 TODO 🚧
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  3       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
-
-# Principio general de división
-
-🚧 TODO 🚧
-
-* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
 
 # Conceptos nuevos
 
