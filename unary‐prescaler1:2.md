@@ -7,6 +7,7 @@
 * [Ficha: Divisor del reloj del sistema entre 2](#ficha-divisor-del-reloj-del-sistema-entre-2)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Principio del prescaler](#principio-del-prescaler)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
