@@ -1,5 +1,5 @@
-# Circuito 052-sysdiv3
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2) | Navegar por los circuitos | 🔵 |
+# Circuito 068-unary-prescaler1:3
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
 # Contenido
