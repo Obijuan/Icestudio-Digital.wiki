@@ -57,7 +57,7 @@ Mediante el circuito **sysdiv2** obtenemos la señal de frecuencia **Fsys/2**, q
 
 En **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/arbol-relojes.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/arbol-relojes.svg)  
 
 # Evolución del estado
 
