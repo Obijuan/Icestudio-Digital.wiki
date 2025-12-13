@@ -37,6 +37,8 @@ Este circuito genera una **señal periódica** cuya frecuencia es **la mitad** d
 
 Los circuitos que generan una señal periódica cuya frecuencia se obtiene **dividiendo** el reloj del sistema se denominan **divisores del sistema**. Así, este circuito es un **divisor del sistema entre 2**, o más comunmente llamado un **divisor entre 2**
 
+Estos circuitos que generan una señal con una frecuencia obtenida diviendo la señal de reloj entre un número reciben el nombre técnico de **prescalers** (en inglés)
+
 ¿Cómo se realiza esta división? El circuito es en realidad un **contador unario de 1 marca** que cuenta 0 y 1, y vuelve a repetir. Es en realidad un **contador unario módulo 2**. Para verlo, partimos del circuito [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). Lo reducimos para que tenga sólo 1 marca en vez de 2, por lo que eliminamos el biestable de la izquierda, y también la puerta AND. 
 
 Cuando el único biestable que queda toma el valor `1`, es decir, que ha llegado a su valor máximo, debido a la puerta **NOT**, en el ciclo siguiente tomará el valor `0` por lo que se resetea, y todo vuelve a comenzar
