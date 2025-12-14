@@ -56,6 +56,19 @@ Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez
 
 # Señal periódica
 
+La señal generada tiene un periodo de 3 ciclos. Si partimos del oscilador genérico, lo dividimos en 3 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=120 y φ=-120
+
+Esta es la función digital:
+
+$$
+f(φ) = 
+\begin{cases}
+0 & \text{si } φ \in [0, 120] \\
+0 & \text{si } φ \in [-120, 120] \\
+1 & \text{si } a \in (-120, 0]
+\end{cases}
+$$
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
