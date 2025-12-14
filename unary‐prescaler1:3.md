@@ -13,6 +13,16 @@
 * [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 * [Fase inicial](#fase-inicial)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
+
 
 🚧 TODO 🚧  
 
@@ -87,6 +97,12 @@ El oscilador puede comenzar en los valores `00`, `10` y `11`, que se corresponde
 Esta es la evolución del estado del circuito, en función de la fase inicial del oscilador
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/estado-1.svg)  
+
+# Diagrama de estado
+
+El diagrama de estados es el mismo que [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3). La diferencia está en el valor inicial, que determina el punto de arranque y por tanto el valor de la señal en el instante inicial
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/diagrama-estados.svg)  
 
 🚧 TODO 🚧  
 
