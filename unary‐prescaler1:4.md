@@ -6,6 +6,7 @@
 * [Ficha: Divisor del reloj del sistema entre 4](#ficha-divisor-del-reloj-del-sistema-entre-4)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Prescaler 1:4](#prescaler-14)  
 
 🚧 TODO 🚧
 
@@ -32,5 +33,9 @@ La cuenta que realiza el contador comienza con un **valor inicial**, que es `000
 * Valor inicial `111`: 111-000-100-110-111...
 
 Este valor inicial determina **la fase inicial**
+
+# Prescaler 1:4
+
+Definimos un **prescaler 1:4** como un circuito que genera a su salida una señal con frecuencia igual a la cuarta parte de la del reloj del sistema. Los pulsos que genera esta señal son **tics**: tienen una anchura igual al periodo del reloj del sistema
 
 🚧 TODO 🚧
