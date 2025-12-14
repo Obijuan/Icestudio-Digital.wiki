@@ -11,6 +11,7 @@
 * [Principio del prescaler 1:3](#principio-del-prescaler-13)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
+* [Fase inicial](#fase-inicial)  
 
 🚧 TODO 🚧  
 
@@ -72,6 +73,12 @@ $$
 En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
+
+# Fase inicial
+
+El oscilador puede comenzar en los valores `00`, `10` y `11`, que se corresponden con las fases iniciales $φ_0=0$, $φ_0=120$ y $φ_0=-120$  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-2.svg)  
 
 🚧 TODO 🚧  
 
