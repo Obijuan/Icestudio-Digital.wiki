@@ -122,7 +122,9 @@ Esta es la medición del circuito cuando el valor inicial es `00` (Fase 0). se c
 
 * Medición de la señal con el valor inicial `11` (Fase -120)
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-03.png)  
 
+Comprobamos que la frecuencia de todas las señales es la misma: 4Mhz (con independencia de la fase inicial)
 
 # Ciclo de trabajo
 
