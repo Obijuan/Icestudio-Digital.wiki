@@ -134,14 +134,14 @@ El ciclo de trabajo de todas las señales es el mismo: del 33%, con independenci
 
 # Recursos
 
-* Recursos consumidos cuando INI=´00´ o INI=´10´:
+* Recursos consumidos cuando INI=`00` o INI=`10`:
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
-* Recursos consumidos cuando INI=´11´
+* Recursos consumidos cuando INI=`11`
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
