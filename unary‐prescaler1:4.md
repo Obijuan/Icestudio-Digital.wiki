@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Prescaler 1:4](#prescaler-14)  
 * [Principio del prescaler 1:4](#principio-del-prescaler-14)  
+* [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 
 🚧 TODO 🚧
 
@@ -43,5 +44,15 @@ Definimos un **prescaler 1:4** como un circuito que genera a su salida una seña
 
 * Para generar una señal de frecuencia **Fsys/4** hay que utilizar un **contador unario módulo 4**, y tomar como salida la del biestable de la derecha
 
+# Árbol de relojes
 
 🚧 TODO 🚧
+
+Mediante el circuito **prescaler1:3** obtenemos la señal de frecuencia **Fsys/3**, que en el caso de la Alhambra-II es de **4Mhz**. Así es como queda el **árbol de relojes**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/arbol-relojes.svg)  
+
+Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez podremos generar más señales de temporización
+
+🚧 TODO 🚧
+
