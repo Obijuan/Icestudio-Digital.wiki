@@ -12,6 +12,7 @@
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 * [Fase inicial](#fase-inicial)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 🚧 TODO 🚧  
 
@@ -79,6 +80,13 @@ En esta figura se muestra la representación gráfica. El oscilador es continuo 
 El oscilador puede comenzar en los valores `00`, `10` y `11`, que se corresponden con las fases iniciales $φ_0=0$, $φ_0=120$ y $φ_0=-120$  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-2.svg)  
+
+
+# Evolución del estado
+
+Esta es la evolución del estado del circuito, en función de la fase inicial del oscilador
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/estado-1.svg)  
 
 🚧 TODO 🚧  
 
