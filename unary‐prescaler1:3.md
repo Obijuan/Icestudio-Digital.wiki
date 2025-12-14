@@ -28,6 +28,14 @@ Este circuito genera una señal de salida cuya **frecuencia** es la **tercera pa
 
 Para generar esta señal se utiliza un **contador unario módulo 3**. Por eso el circuito es similar a [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3) tomando como salida el bit de la derecha
 
+La cuenta que realiza el contador comienza con un **valor inicial**, que es `00` por defecto. Tiene esta pinta:
+
+* Valor inicial `00`: 00-10-11-00-10-11...
+* Valor inicial `10`: 10-11-00-10-11-00...
+* Valor inicial `11`: 11-00-10-11-00-10...
+
+Este valor inicial determina **la fase inicial**
+
 # Prescaler 1:3
 
 Definimos un **prescaler 1:3** como un circuito que genera a su salida una señal con frecuencia igual a la tercera parte de la del reloj del sistema. Los pulsos que genera esta señal son **tics**: tienen una anchura igual al periodo del reloj del sistema
@@ -43,8 +51,6 @@ Mediante el circuito **prescaler1:3** obtenemos la señal de frecuencia **Fsys/3
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/arbol-relojes.svg)  
 
 Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez podremos generar más señales de temporización
-
-
 
 
 🚧 TODO 🚧  
