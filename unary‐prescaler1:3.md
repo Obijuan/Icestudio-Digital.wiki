@@ -69,7 +69,7 @@ f(φ) =
 \end{cases}
 $$
 
-🚧 TODO 🚧  
+En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
 
