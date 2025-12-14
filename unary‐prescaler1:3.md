@@ -128,11 +128,9 @@ Comprobamos que la frecuencia de todas las señales es la misma: 4Mhz (con indep
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧  
+El ciclo de trabajo de todas las señales es el mismo: del 33%, con independencia de la fase inicial
 
-Ambas señales, cuando `INI=0` y `INI=1`, tienen el **mismo ciclo de trabajo** del 50%. La **fase inicial** (o el valor inicial) NO INFLUYE en la cantidad de energía transmitida por ciclo. Es decir, NO INFLUYE en el ciclo de trabajo φ
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/ciclo-trabajo-01.svg)  
 
 # Recursos
 
