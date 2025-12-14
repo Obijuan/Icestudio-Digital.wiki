@@ -24,8 +24,6 @@
 * [Licencia](#licencia) 
 
 
-🚧 TODO 🚧  
-
 # Ficha: Divisor del reloj del sistema entre 3
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/unary-prescaler1_3.svg)  
