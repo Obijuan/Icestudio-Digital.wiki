@@ -21,7 +21,7 @@
 
 # Descripción
 
-Este circuito genera una señal de salida cuya **frecuencia** es la **tercera parte** de la de entrada. Es decir, que **divide** la frecuencia del reloj del sistema entre 3: $F=\frac{F_{sys}}{3}$. Para el caso de la placa Alhambra-II, esta frecuencia es de **4MHz**
+Este circuito genera una señal de salida cuya **frecuencia** es la **tercera parte** de la de entrada. Es decir, que **divide** la frecuencia del reloj del sistema entre 3: $F_{out}=\frac{F_{sys}}{3}$. Para el caso de la placa Alhambra-II, esta frecuencia es de **4MHz**
 
 
 
