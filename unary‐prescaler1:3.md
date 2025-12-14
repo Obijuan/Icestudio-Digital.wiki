@@ -10,6 +10,7 @@
 * [Prescaler 1:3](#prescaler-13)  
 * [Principio del prescaler 1:3](#principio-del-prescaler-13)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
+* [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 
 🚧 TODO 🚧  
 
