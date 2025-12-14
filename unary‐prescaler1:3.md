@@ -16,10 +16,8 @@
 
 # Descargas
 
-🚧 TODO 🚧  
-
-* **Circuito Icestudio**: [sysdiv3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/sysdiv3.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/sysdiv3.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/sysdiv3.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/sysdiv3.png?raw=true))  
+* **Circuito Icestudio**: [prescaler1_3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/unary-prescaler1_3.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/unary-prescaler1_3.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/unary-prescaler1_3.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/unary-prescaler1_3.png?raw=true))  
 
 # Descripción
 
