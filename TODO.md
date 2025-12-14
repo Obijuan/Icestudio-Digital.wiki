@@ -1,4 +1,3 @@
-- [ ] unary-prescaler3
 - [ ] unary-prescaler4
 - [ ] unary-prescalern: Dividir la señal del sistema entre n
 - [ ] heart-prescaler2
