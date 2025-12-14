@@ -108,9 +108,7 @@ El diagrama de estados es el mismo que [unary-mod3](https://github.com/Obijuan/I
 
 Estos son los cronogramas de las 3 señales que se se generan en función de la **fase inicial**
 
-🚧 TODO 🚧  
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/cronograma.svg)  
 
 🚧 TODO 🚧  
 
