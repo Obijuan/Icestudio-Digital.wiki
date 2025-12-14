@@ -53,6 +53,12 @@ Mediante el circuito **prescaler1:3** obtenemos la señal de frecuencia **Fsys/3
 Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez podremos generar más señales de temporización
 
 
+# Señal periódica
+
+🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/meassure-01.png)  
