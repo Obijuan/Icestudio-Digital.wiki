@@ -134,20 +134,18 @@ El ciclo de trabajo de todas las señales es el mismo: del 33%, con independenci
 
 # Recursos
 
-🚧 TODO 🚧  
-
-* Recursos consumidos cuando INI=0:
-
-| Recurso  | Cantidad | Máximo | Descripcioin |
-|----------|----------|--------|--------------|
-|  LC      |  3       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
-
-* Recursos consumidos cuando INI=1
+* Recursos consumidos cuando INI=´00´ o INI=´10´:
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+* Recursos consumidos cuando INI=´11´
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  5       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
 
@@ -173,9 +171,4 @@ El ciclo de trabajo de todas las señales es el mismo: del 33%, con independenci
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
-🚧 TODO 🚧  
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/meassure-01.png)  
 
