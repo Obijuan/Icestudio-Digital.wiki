@@ -39,7 +39,7 @@ Este valor inicial determina **la fase inicial**
 
 Definimos un **prescaler 1:4** como un circuito que genera a su salida una señal con frecuencia igual a la cuarta parte de la del reloj del sistema. Los pulsos que genera esta señal son **tics**: tienen una anchura igual al periodo del reloj del sistema
 
-# Principio del prescaler 1:3
+# Principio del prescaler 1:4
 
 * Para generar una señal de frecuencia **Fsys/4** hay que utilizar un **contador unario módulo 4**, y tomar como salida la del biestable de la derecha
 
