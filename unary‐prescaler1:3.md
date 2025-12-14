@@ -104,6 +104,14 @@ El diagrama de estados es el mismo que [unary-mod3](https://github.com/Obijuan/I
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/diagrama-estados.svg)  
 
+# Cronograma
+
+🚧 TODO 🚧  
+
+Hay dos cronogramas, uno para cada circuito real
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2-ini/cronograma.svg)  
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/meassure-01.png)  
