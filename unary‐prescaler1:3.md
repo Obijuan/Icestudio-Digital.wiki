@@ -38,20 +38,11 @@ Definimos un **prescaler 1:3** como un circuito que genera a su salida una seña
 
 # Árbol de relojes
 
-🚧 TODO 🚧  
+Mediante el circuito **prescaler1:3** obtenemos la señal de frecuencia **Fsys/3**, que en el caso de la Alhambra-II es de **4Mhz**. Así es como queda el **árbol de relojes**
 
-El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. Mediante los **prescalers** generamos señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/arbol-relojes.svg)  
 
-Mediante el circuito **prescaler1:2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
-
-El **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_2/arbol-relojes.svg)  
-
-
-
-
-
+Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez podremos generar más señales de temporización
 
 
 
