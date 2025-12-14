@@ -21,6 +21,17 @@
 
 # Descripción
 
+Este circuito genera una señal de salida cuya **frecuencia** es la **tercera parte** de la de entrada. Es decir, que **divide** la frecuencia del reloj del sistema entre 3: $F=\frac{F_{sys}}{3}=3$. Para el caso de la placa Alhambra-II, esta frecuencia es de **4MHz**
+
+
+
+🚧 TODO 🚧  
+
+
+
+[unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)  
+
+
 🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sysdiv3/meassure-01.png)  
