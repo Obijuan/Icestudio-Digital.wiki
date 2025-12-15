@@ -2,12 +2,20 @@
 - [ ] unary-prescaler1:n: Dividir la señal del sistema entre n. Calcular la señal más lenta que se podría obtener con la Alhambra-ii
 - [ ] heart-prescaler1:2
 - [ ] En principio NO encapsulamos más prescaleers. Lo haremos cuando se necesiten (Hay que llegar al contador binario)
-- [ ] Aquí se puede empezar la rama de los contadores one-hot... Contar las limitaciones de los unarios tal vez
-- [ ] Contadores one-hot: la señal max es siempre un pulso. ¡¡Es nuestro primer evento!! Contador terminado...
-- [ ] Contadores one-hot con estados de espera
-- [ ] Contadores one-hot modulo N: El concepto de reset es distinto... se reinician sin señal de señal de reset, por realimentación...
-- [ ] Contadores one-hot modulo N con reset: El reset arranca el sistema, pero usando biestables del sistema con reset
-- [ ] Divisores de frecuencia con contadores one-hot
+- [ ] 1hot-ii. Contar las limitaciones de los unarios tal vez
+- [ ] 1hot-iii
+- [ ] 1hot-n
+- [ ] 1hot-timer-ii. La señal max es siempre un pulso. ¡Nuestro primer evento!
+- [ ] 1hot-timer-iii
+- [ ] 1hot-timer-iv. Contar que se implememtan con regs de desplazamiento
+- [ ] 1hot-timer-n
+- [ ] 1hot-mod2. Señal reset por feedback
+- [ ] 1hot-mod3
+- [ ] 1hot-mod4
+- [ ] 1hot-modn
+- [ ] 1hot-prescaler1:2
+- [ ] 1hot-prescaler1:3
+- [ ] 1hot-prescaler1:n
 - [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
 - Introducción del multiplexor, para realizr el reset, en los siguientes circuitos
 - [ ] leds exclusivos: o uno u otro. ¿Cómo llamarlo? ¿Sirena? ¿Secuencia alternante manual de 2 leds?. Pulsador ->O1 -> not > O2
