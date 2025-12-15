@@ -5,10 +5,10 @@
 - [ ] 1hot-ii. Contar las limitaciones de los unarios tal vez
 - [ ] 1hot-iii
 - [ ] 1hot-n
-- [ ] 1hot-timer-ii. La señal max es siempre un pulso. ¡Nuestro primer evento!
-- [ ] 1hot-timer-iii
-- [ ] 1hot-timer-iv. Contar que se implememtan con regs de desplazamiento
-- [ ] 1hot-timer-n
+- [ ] 1hot-ii-timer. La señal max es siempre un pulso. ¡Nuestro primer evento!
+- [ ] 1hot-iii-timer
+- [ ] 1hot-iv-timer. Contar que se implememtan con regs de desplazamiento
+- [ ] 1hot-n-timer
 - [ ] 1hot-mod2. Señal reset por feedback
 - [ ] 1hot-mod3
 - [ ] 1hot-mod4
