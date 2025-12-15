@@ -1,11 +1,7 @@
-- [ ] unary-prescaler4
-- [ ] unary-prescalern: Dividir la señal del sistema entre n
-- [ ] heart-prescaler2
-- [ ] heart-prescaler3
-- [ ] heart-prescaler4
-- [ ] heart-prescalern: Caso de estudio: heart-prescaler12
-- [ ] Encapsulamos sysdiv3, sysdiv4, sysdiv6 y sysdiv12?. Podría tener sentido porque son las únicas señales que podemos obtener directamente a partir del reloj del sistema en la Alhambra-II
-- [ ] sysdivN: Divisor entre N: Ideas generales: para tener un divisor freq entre N, hay que usar un contador modulo N. Calcular la señal periódica más lenta que se podría obtener con la Alhambra-II, con los que sabemos hasta ahora...
+- [ ] unary-prescaler1:4
+- [ ] unary-prescaler1:n: Dividir la señal del sistema entre n. Calcular la señal más lenta que se podría obtener con la Alhambra-ii
+- [ ] heart-prescaler1:2
+- [ ] En principio NO encapsulamos más prescaleers. Lo haremos cuando se necesiten (Hay que llegar al contador binario)
 - [ ] Aquí se puede empezar la rama de los contadores one-hot... Contar las limitaciones de los unarios tal vez
 - [ ] Contadores one-hot: la señal max es siempre un pulso. ¡¡Es nuestro primer evento!! Contador terminado...
 - [ ] Contadores one-hot con estados de espera
