@@ -53,22 +53,23 @@ Mediante el circuito **prescaler1:4** obtenemos la señal de frecuencia **Fsys/4
 
 # Señal periódica
 
-🚧 TODO 🚧
-
-La señal generada tiene un periodo de 3 ciclos. Si partimos del oscilador genérico, lo dividimos en 3 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=120 y φ=-120
+La señal generada tiene un periodo de **4 ciclos**. Si partimos del oscilador genérico, lo dividimos en 4 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=90, φ=180 y φ=-90
 
 Esta es la función digital:
 
 $$
 f(φ) = 
 \begin{cases}
-0 & \text{si } φ \in [0, 120] \\
-0 & \text{si } φ \in [-120, 120] \\
-1 & \text{si } a \in (-120, 0]
+0 & \text{si } φ \in [0, 90] \\
+0 & \text{si } φ \in [90, 180] \\
+0 & \text{si } φ \in (-180, -90] \\
+1 & \text{si } φ \in (-90, 0)
 \end{cases}
 $$
 
 En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
 
