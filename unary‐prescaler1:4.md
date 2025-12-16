@@ -128,11 +128,9 @@ Comprobamos que la frecuencia de todas las señales es la misma: 3Mhz (con indep
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
+El ciclo de trabajo de todas las señales es el mismo: del 25%, con independencia de la fase inicial
 
-El ciclo de trabajo de todas las señales es el mismo: del 33%, con independencia de la fase inicial
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/ciclo-trabajo-01.svg)  
 
 # Recursos
 
