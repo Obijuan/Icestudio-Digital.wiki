@@ -81,11 +81,9 @@ El oscilador puede comenzar en los valores `000`, `100`, `110` y `111`, que se c
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 Esta es la evolución del estado del circuito, en función de la fase inicial del oscilador
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/estado-1.svg)  
 
 🚧 TODO 🚧
 
