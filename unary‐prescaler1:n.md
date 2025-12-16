@@ -48,6 +48,22 @@ En esta tabla se **resumen** sus características:
 
 * Para implementar un prescaler unario 1:N hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
 
+# Frecuencias generadas en la Alhambra-II
+
+| Divisor (N) | Prescaler  |Frecuencia | Descripción |
+|-------------|------------|-----------|-------------|
+|  1          | 1:1        | 12Mhz     | Fsys: Reloj del sistema |
+|  2          | 1:2        | 6Mhz      |   |
+|  3          | 1:3        | 4Mhz      |   |
+|  4          | 1:4        | 3Mhz      |   |
+|  6          | 1:6        | 2Mhz      |   |
+|  12         | 1:12       | 1Mhz      |   |
+|  120        | 1:120      | 100Khz    |   |
+|  600        | 1:600      | 20Khz     | Comienzo del rango audible |
+|  1200       | 1:1200     | 10Khz     | Audible  |
+
+
+
 🚧 TODO 🚧
 
 
