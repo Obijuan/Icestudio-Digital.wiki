@@ -46,13 +46,10 @@ Definimos un **prescaler 1:4** como un circuito que genera a su salida una seña
 
 # Árbol de relojes
 
-🚧 TODO 🚧
+Mediante el circuito **prescaler1:4** obtenemos la señal de frecuencia **Fsys/4**, que en el caso de la Alhambra-II es de **3Mhz**. Así es como queda el **árbol de relojes**
 
-Mediante el circuito **prescaler1:3** obtenemos la señal de frecuencia **Fsys/3**, que en el caso de la Alhambra-II es de **4Mhz**. Así es como queda el **árbol de relojes**
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/arbol-relojes.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/arbol-relojes.svg)  
-
-Según vayamos creando nuevos prescalers, este árbol irá creciendo, y cada vez podremos generar más señales de temporización
 
 🚧 TODO 🚧
 
