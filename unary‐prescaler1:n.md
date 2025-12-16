@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Divisor del reloj del sistema entre n](#ficha-divisor-del-reloj-del-sistema-entre-n)  
+
 🚧 TODO 🚧
 
 # Ficha: Divisor del reloj del sistema entre n
