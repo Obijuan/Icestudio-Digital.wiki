@@ -10,4 +10,6 @@
 
 # Ficha: Divisor del reloj del sistema entre n
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/unary-prescaler1_n.svg)  
+
 🚧 TODO 🚧
