@@ -31,15 +31,20 @@ Para generar esta señal se utiliza un **contador unario módulo n**. El circuit
 
 Definimos un **prescaler 1:N** como un circuito que genera a su salida una señal con frecuencia igual $\frac{F_sys}{N}$. Se trata de una **señal periódica normalizada**: los pulsos que genera son **tics**: tienen una anchura igual al periodo de reloj
 
+Este circuito se implementa a partir de un **contador unario módulo N** (Circuito: [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn))
+
+En esta tabla se **resumen** sus características:
+
+|                   |                           |
+|-------------------|---------------------------|
+| Implementación:   | Contador unario módulo N  |
+| Periodo:          | N ciclos                  |
+| Estado:           | N-1 biestables            |
+| Ciclo de trabajo: | 1/N                       |
+| Fase inicial:     | i*360/N, con i ∈ [0, N-1] |
 
 🚧 TODO 🚧
 
-  
-* Prescaler 1:N. Se implementa con contador unario MÓDULO N
-  * Periodo de la señal: N ciclos
-  * biestables: N-1
-  * Ciclo de trabajo: 1/N
-  * Fase inicial: i * 360/N, con i en [0, N-1]
 
 * Conceptos nuevos: Señal periódica normalizada
 * **Circuito Icestudio**: [prescaler1_3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/unary-prescaler1_4.ice?raw=true)
