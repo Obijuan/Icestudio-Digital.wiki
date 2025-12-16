@@ -35,7 +35,7 @@ Este circuito se implementa a partir de un **contador unario módulo N** (Circui
 
 En esta tabla se **resumen** sus características:
 
-|                   |                           |
+|  PROPIEDAD        |   VALOR                   |
 |-------------------|---------------------------|
 | Implementación:   | Contador unario módulo N  |
 | Periodo:          | N ciclos                  |
