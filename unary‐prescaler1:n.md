@@ -7,6 +7,7 @@
 * [Ficha: Divisor del reloj del sistema entre n](#ficha-divisor-del-reloj-del-sistema-entre-n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Prescaler 1:N](#prescaler-1n)  
 
 🚧 TODO 🚧
 
