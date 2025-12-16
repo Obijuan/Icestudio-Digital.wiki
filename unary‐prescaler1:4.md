@@ -22,8 +22,6 @@
 * [Autor](#autor)  
 * [Licencia](#licencia) 
 
-🚧 TODO 🚧
-
 # Ficha: Divisor del reloj del sistema entre 4
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/unary-prescaler1_4.svg)  
