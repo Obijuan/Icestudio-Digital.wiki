@@ -3,3 +3,9 @@
 |----|----|---| 
 
 # Contenido
+
+🚧 TODO 🚧
+
+# Ficha: Divisor del reloj del sistema entre n
+
+🚧 TODO 🚧
