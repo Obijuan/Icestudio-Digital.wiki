@@ -112,11 +112,11 @@ Esta es la medición del circuito cuando el valor inicial es `000` (Fase 0). se 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/meassure-01.png)  
 
-🚧 TODO 🚧
-
 * Medición de la señal con el valor inicial `100` (Fase 90)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-02.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/meassure-02.png)  
+
+🚧 TODO 🚧
 
 * Medición de la señal con el valor inicial `110` (Fase 180)
 
