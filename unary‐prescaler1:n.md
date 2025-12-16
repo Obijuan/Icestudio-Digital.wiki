@@ -46,7 +46,7 @@ En esta tabla se **resumen** sus características:
 
 # Principio del prescaler unario
 
-* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
+* Para implementar un prescaler unario 1:N hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
 
 🚧 TODO 🚧
 
