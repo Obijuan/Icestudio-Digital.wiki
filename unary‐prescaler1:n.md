@@ -62,6 +62,7 @@ En esta tabla se **resumen** sus características:
 |  120        | 1:120      | 100Khz    |   |
 |  600        | 1:600      | 20Khz     | Comienzo del rango audible |
 |  1200       | 1:1200     | 10Khz     | Audible  |
+| 7680        | 1:7680     | 1.5Khz (aprox) | Audible. Señal mínima |
 
 
 
