@@ -9,6 +9,7 @@
 * [Prescaler 1:4](#prescaler-14)  
 * [Principio del prescaler 1:4](#principio-del-prescaler-14)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
+* [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 
 🚧 TODO 🚧
 
@@ -49,6 +50,27 @@ Definimos un **prescaler 1:4** como un circuito que genera a su salida una seña
 Mediante el circuito **prescaler1:4** obtenemos la señal de frecuencia **Fsys/4**, que en el caso de la Alhambra-II es de **3Mhz**. Así es como queda el **árbol de relojes**
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/arbol-relojes.svg)  
+
+# Señal periódica
+
+🚧 TODO 🚧
+
+La señal generada tiene un periodo de 3 ciclos. Si partimos del oscilador genérico, lo dividimos en 3 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=120 y φ=-120
+
+Esta es la función digital:
+
+$$
+f(φ) = 
+\begin{cases}
+0 & \text{si } φ \in [0, 120] \\
+0 & \text{si } φ \in [-120, 120] \\
+1 & \text{si } a \in (-120, 0]
+\end{cases}
+$$
+
+En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/oscilador-1.svg)  
 
 
 🚧 TODO 🚧
