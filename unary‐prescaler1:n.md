@@ -51,6 +51,8 @@ En esta tabla se **resumen** sus características:
 
 # Frecuencias generadas en la Alhambra-II
 
+🚧 TODO 🚧
+
 | Divisor (N) | Prescaler  |Frecuencia | Descripción |
 |-------------|------------|-----------|-------------|
 |  1          | 1:1        | 12Mhz     | Fsys: Reloj del sistema |
