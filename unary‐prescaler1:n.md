@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Prescaler 1:N](#prescaler-1n)  
-* [Principio del prescaler 1:4](#principio-del-prescaler-14)  
+* [Principio del prescaler unario](#principio-del-prescaler-unario)  
 
 🚧 TODO 🚧
 
