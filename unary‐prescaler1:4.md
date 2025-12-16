@@ -108,17 +108,17 @@ Estos son los cronogramas de las 4 señales que se se generan en función de la 
 
 # Medición con el analizador lógico
 
+Esta es la medición del circuito cuando el valor inicial es `000` (Fase 0). se comprueba que efectivamente la señal de salida es de **3MHZ**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/meassure-01.png)  
+
 🚧 TODO 🚧
 
-Esta es la medición del circuito cuando el valor inicial es `00` (Fase 0). se comprueba que efectivamente la señal de salida es de **4MHZ**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-01.png)  
-
-* Medición de la señal con el valor inicial `10` (Fase 120)
+* Medición de la señal con el valor inicial `100` (Fase 90)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-02.png)  
 
-* Medición de la señal con el valor inicial `11` (Fase -120)
+* Medición de la señal con el valor inicial `110` (Fase 180)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-03.png)  
 
