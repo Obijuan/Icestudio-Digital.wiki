@@ -134,29 +134,25 @@ El ciclo de trabajo de todas las señales es el mismo: del 25%, con independenci
 
 # Recursos
 
-🚧 TODO 🚧
-
-* Recursos consumidos cuando INI=`00` o INI=`10`:
-
-| Recurso  | Cantidad | Máximo | Descripcioin |
-|----------|----------|--------|--------------|
-|  LC      |  4       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
-
-* Recursos consumidos cuando INI=`11`
+* Recursos consumidos cuando INI≠`111`
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  5       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
+* Recursos consumidos cuando INI=`111`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  6       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Prescaler 1:3**: Circuito que obtiene una señal con frecuencia de salida igual a la tercera parte de la del sistema: $F_{out}=\frac{F_{Sys}}{3}$  
-* **Principio del prescaler 1:3**: Para generar una señal de frecuencia **Fsys/3** hay que utilizar un **contador unario módulo 3**, y tomar como salida la del biestable de la derecha  
+* **Prescaler 1:4**: Circuito que obtiene una señal con frecuencia de salida igual a la cuarta parte de la del sistema: $F_{out}=\frac{F_{Sys}}{4}$  
+* **Principio del prescaler 1:4**: Para generar una señal de frecuencia **Fsys/4** hay que utilizar un **contador unario módulo 4**, y tomar como salida la del biestable de la derecha  
 
 # Enlaces
 
@@ -171,6 +167,4 @@ El ciclo de trabajo de todas las señales es el mismo: del 25%, con independenci
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
