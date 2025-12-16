@@ -15,6 +15,12 @@
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia) 
 
 🚧 TODO 🚧
 
