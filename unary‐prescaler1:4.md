@@ -11,6 +11,7 @@
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 * [Fase inicial](#fase-inicial)  
+* [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 
 🚧 TODO 🚧
 
@@ -78,6 +79,13 @@ El oscilador puede comenzar en los valores `000`, `100`, `110` y `111`, que se c
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/oscilador-2.svg)  
 
+# Evolución del estado
+
+🚧 TODO 🚧
+
+Esta es la evolución del estado del circuito, en función de la fase inicial del oscilador
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/estado-1.svg)  
 
 🚧 TODO 🚧
 
