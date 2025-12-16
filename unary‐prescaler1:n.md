@@ -24,19 +24,10 @@ Este circuito muestra el esquema de un **prescaler unario 1:n**. Se puede ver co
 
 El prescaler unario 1:n genera una **señal de salida** cuya frecuencia está dada por la ecuación: $F_{out}=\frac{F_{sys}}{n}$. Para el caso de la placa Alhambra-II la frecuencia generada es $\frac{12}{n} Mhz$
 
+Para generar esta señal se utiliza un **contador unario módulo n**. El circuito de este prescaler es similar a [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn), pero quedándose sólo con la salida del bit de la derecha
 
-🚧 TODO 🚧
 
-Para generar esta señal se utiliza un **contador unario módulo 4**. Por eso el circuito es similar a [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4) tomando como salida el bit de la derecha
 
-La cuenta que realiza el contador comienza con un **valor inicial**, que es `000` por defecto. Tiene esta pinta:
-
-* Valor inicial `000`: 000-100-110-111-000-...
-* Valor inicial `100`: 100-110-111-000-100...
-* Valor inicial `110`: 110-111-000-100-110...
-* Valor inicial `111`: 111-000-100-110-111...
-
-Este valor inicial determina **la fase inicial**
 
 🚧 TODO 🚧
 
