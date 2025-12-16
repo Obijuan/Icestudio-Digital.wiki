@@ -1,4 +1,3 @@
-- [ ] unary-prescaler1:4
 - [ ] unary-prescaler1:n: Dividir la señal del sistema entre n. Calcular la señal más lenta que se podría obtener con la Alhambra-ii
 - [ ] heart-prescaler1:2
 - [ ] En principio NO encapsulamos más prescaleers. Lo haremos cuando se necesiten (Hay que llegar al contador binario)
