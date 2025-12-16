@@ -73,6 +73,7 @@
 067. [unary-prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini)  
 068. [unary-prescaler1:3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:3)  
 069. [unary-prescaler1:4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:4)  
+070. [unary-prescaler1:n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n)🚧   
 
 🚧 TODO 🚧  
 * [heart-sysdiv2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90sysdiv2)🚧      
