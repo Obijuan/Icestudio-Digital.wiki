@@ -14,6 +14,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
 
 🚧 TODO 🚧
 
@@ -99,5 +100,71 @@ Estos son los cronogramas de las 4 señales que se se generan en función de la 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/cronograma.svg)  
 
+# Medición con el analizador lógico
+
 🚧 TODO 🚧
+
+Esta es la medición del circuito cuando el valor inicial es `00` (Fase 0). se comprueba que efectivamente la señal de salida es de **4MHZ**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-01.png)  
+
+* Medición de la señal con el valor inicial `10` (Fase 120)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-02.png)  
+
+* Medición de la señal con el valor inicial `11` (Fase -120)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/meassure-03.png)  
+
+Comprobamos que la frecuencia de todas las señales es la misma: 4Mhz (con independencia de la fase inicial)
+
+# Ciclo de trabajo
+
+🚧 TODO 🚧
+
+El ciclo de trabajo de todas las señales es el mismo: del 33%, con independencia de la fase inicial
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_3/ciclo-trabajo-01.svg)  
+
+# Recursos
+
+🚧 TODO 🚧
+
+* Recursos consumidos cuando INI=`00` o INI=`10`:
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+* Recursos consumidos cuando INI=`11`
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Prescaler 1:3**: Circuito que obtiene una señal con frecuencia de salida igual a la tercera parte de la del sistema: $F_{out}=\frac{F_{Sys}}{3}$  
+* **Principio del prescaler 1:3**: Para generar una señal de frecuencia **Fsys/3** hay que utilizar un **contador unario módulo 3**, y tomar como salida la del biestable de la derecha  
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
 
