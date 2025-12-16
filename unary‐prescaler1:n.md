@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Prescaler 1:N](#prescaler-1n)  
+* [Principio del prescaler 1:4](#principio-del-prescaler-14)  
 
 🚧 TODO 🚧
 
@@ -43,10 +44,15 @@ En esta tabla se **resumen** sus características:
 | Ciclo de trabajo: | 1/N                       |
 | Fase inicial:     | i*360/N, con i ∈ [0, N-1] |
 
+# Principio del prescaler unario
+
+* Para generar una señal de frecuencia **Fsys/N** hay que utilizar un **contador unario módulo N**, y tomar como salida la del biestable de la derecha
+
 🚧 TODO 🚧
 
 
 * Conceptos nuevos: Señal periódica normalizada
+* Concepto nuevo: Principio del prescaler unario
 * **Circuito Icestudio**: [prescaler1_3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/unary-prescaler1_4.ice?raw=true)
 
 
