@@ -12,6 +12,7 @@
 * [Frecuencias generadas en la Alhambra-II](#frecuencias-generadas-en-la-alhambra-ii)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
+* [Fase inicial](#fase-inicial)  
 
 🚧 TODO 🚧
 
@@ -109,9 +110,16 @@ $$
 La señal cambia de ciclo en las fases: $φ=iΔφ_{min}=i\frac{360}{N}$ con i ∈ [0, N-1]  
 En esta figura se muestra la representación gráfica:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/oscilador-1.svg)  
+
+# Fase inicial
+
 🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/oscilador-1.svg)  
+El oscilador puede comenzar en los valores `000`, `100`, `110` y `111`, que se corresponden con las fases iniciales $φ_0=0$, $φ_0=90$, $φ_0=180$  y $φ_0=-90$  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/oscilador-2.svg)  
+
 
 🚧 TODO 🚧
 
