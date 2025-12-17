@@ -10,6 +10,7 @@
 * [Prescaler 1:N](#prescaler-1n)  
 * [Principio del prescaler unario](#principio-del-prescaler-unario)  
 * [Frecuencias generadas en la Alhambra-II](#frecuencias-generadas-en-la-alhambra-ii)  
+* [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 
 🚧 TODO 🚧
 
@@ -81,6 +82,14 @@ Para N=1200 obtenemos una señal de 10Khz, que también es audible. Esta ya no e
 El valor máximo para N es de 7680 aproximadamente, lo que nos da una **frecuencia mínima** de 1.5Khz. Es decir, que con estos **prescalers unarios** la señal de menor frecuencia que podemos obtener es de 1.5KHz
 
 Esto nos deja sin responder a la pregunta que teníamos abierta: ¿Cómo generar una señal de 1Hz?. Con los prescaler unarios necesitaríamos una FPGA muchísimo más grande. Pero podemos intuir que aunque estos prescaleers son muy sencillos, necesitamos una implementación **más potente**. Todavía nos queda un largo recorrido hasta llegar a ellos...
+
+# Árbol de relojes
+
+🚧 TODO 🚧
+
+Mediante el circuito **prescaler1:4** obtenemos la señal de frecuencia **Fsys/4**, que en el caso de la Alhambra-II es de **3Mhz**. Así es como queda el **árbol de relojes**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/arbol-relojes.svg)  
 
 🚧 TODO 🚧
 
