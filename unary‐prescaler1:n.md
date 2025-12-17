@@ -51,6 +51,10 @@ En esta tabla se **resumen** sus características:
 
 # Frecuencias generadas en la Alhambra-II
 
+Con este prescaler genérico, ya somos capaces de generar **muchas señales** de temporización, cuyas frecuencias dependen del valor N: $F_{out}=\frac{F_{Sys}}{N}$
+
+Para el caso de la placa Alhambra-II, sabemos que $F_{Sys}=12Mhz$, por tanto podemos generar señales de frecuencias $F_{out}=\frac{12}{N}Mhz$
+
 🚧 TODO 🚧
 
 | Divisor (N) | Prescaler  |Frecuencia | Descripción |
