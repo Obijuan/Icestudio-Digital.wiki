@@ -102,7 +102,7 @@ $$
 f(φ) = 
 \begin{cases}
 1 & \text{si } φ \in [-Δφ_{min}, 0] \\
-1 & \text{resto de casos } \\
+0 & \text{resto de casos } \\
 \end{cases}
 $$
 
