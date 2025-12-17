@@ -11,6 +11,7 @@
 * [Principio del prescaler unario](#principio-del-prescaler-unario)  
 * [Frecuencias generadas en la Alhambra-II](#frecuencias-generadas-en-la-alhambra-ii)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
+* [Señal periódica](#se%C3%B1al-peri%C3%B3dica)  
 
 🚧 TODO 🚧
 
@@ -85,11 +86,33 @@ Esto nos deja sin responder a la pregunta que teníamos abierta: ¿Cómo generar
 
 # Árbol de relojes
 
-Mediante los prescalers 1:n ya somos capaces de obtener señales de muchas frecuencias. Sin embargo, los **prescalers unarios** son todavía muy limitados. Requieren de muchos recursos (biestables) para obtener señales de baja frecuencia (como ya hemos visto). Por ello, en la práctica, como mucho los usamos para obtener hasta señales de 1Mhz (en la placa Alhambra-II). Este sería un árbol realista:
+Mediante los prescalers 1:n ya somos capaces de obtener señales de muchas frecuencias. Sin embargo, los **prescalers unarios** son todavía muy limitados. Requieren de muchos recursos (biestables) para obtener señales de baja frecuencia (como ya hemos visto). Por ello, en la práctica, como mucho los usamos para obtener hasta señales de 1Mhz (en la placa Alhambra-II). Este sería un **árbol realista**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/arbol-relojes.svg)  
 
 En los casos de estudio veremos cómo generar señales de 1Mhz, 100Khz y 10Khz, pero sólo como un ejemplo de implementación
+
+# Señal periódica
+
+🚧 TODO 🚧
+
+La señal generada tiene un periodo de **4 ciclos**. Si partimos del oscilador genérico, lo dividimos en 4 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=90, φ=180 y φ=-90
+
+Esta es la función digital:
+
+$$
+f(φ) = 
+\begin{cases}
+0 & \text{si } φ \in [0, 90] \\
+0 & \text{si } φ \in [90, 180] \\
+0 & \text{si } φ \in (-180, -90] \\
+1 & \text{si } φ \in (-90, 0)
+\end{cases}
+$$
+
+En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/oscilador-1.svg)  
 
 🚧 TODO 🚧
 
