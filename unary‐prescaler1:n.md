@@ -85,11 +85,11 @@ Esto nos deja sin responder a la pregunta que teníamos abierta: ¿Cómo generar
 
 # Árbol de relojes
 
-🚧 TODO 🚧
+Mediante los prescalers 1:n ya somos capaces de obtener señales de muchas frecuencias. Sin embargo, los **prescalers unarios** son todavía muy limitados. Requieren de muchos recursos (biestables) para obtener señales de baja frecuencia (como ya hemos visto). Por ello, en la práctica, como mucho los usamos para obtener hasta señales de 1Mhz (en la placa Alhambra-II). Este sería un árbol realista:
 
-Mediante el circuito **prescaler1:4** obtenemos la señal de frecuencia **Fsys/4**, que en el caso de la Alhambra-II es de **3Mhz**. Así es como queda el **árbol de relojes**
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/arbol-relojes.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/arbol-relojes.svg)  
+En los casos de estudio veremos cómo generar señales de 1Mhz, 100Khz y 10Khz, pero sólo como un ejemplo de implementación
 
 🚧 TODO 🚧
 
