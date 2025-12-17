@@ -106,23 +106,10 @@ f(φ) =
 \end{cases}
 $$
 
+La señal cambia de ciclo en las fases: $φ=iΔφ_{min}=i\frac{360}{N}$ con i ∈ [0, N-1]  
+En esta figura se muestra la representación gráfica:
+
 🚧 TODO 🚧
-
-La señal generada tiene un periodo de **4 ciclos**. Si partimos del oscilador genérico, lo dividimos en 4 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=90, φ=180 y φ=-90
-
-Esta es la función digital:
-
-$$
-f(φ) = 
-\begin{cases}
-0 & \text{si } φ \in [0, 90] \\
-0 & \text{si } φ \in [90, 180] \\
-0 & \text{si } φ \in (-180, -90] \\
-1 & \text{si } φ \in (-90, 0)
-\end{cases}
-$$
-
-En esta figura se muestra la representación gráfica. El oscilador es continuo y va girando en sentido antihorario. Según entra en los diferentes sectores la función toma los valores digitales correspondientes `0` ó `1`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/oscilador-1.svg)  
 
