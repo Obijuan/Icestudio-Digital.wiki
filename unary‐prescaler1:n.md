@@ -55,7 +55,11 @@ Con este prescaler genérico, ya somos capaces de generar **muchas señales** de
 
 Para el caso de la placa Alhambra-II, sabemos que $F_{Sys}=12Mhz$, por tanto podemos generar señales de frecuencias $F_{out}=\frac{12}{N}Mhz$
 
-🚧 TODO 🚧
+NO son infinitas señales, porque N tiene un valor máximo, que depende del número de bistables totales (que son N-1). Así que, el valor máximo de N está determinado por **los recursos internos** de la placa Alhambra-II
+
+Aproximadamente el número todal de biestables que podemos poner son de 7680, así que, aproximadamente, N es 7680. El valor de N va desde 2 hasta 7680
+
+En esta tabla se muestran algunas de las frecuencias que se pueden obtener
 
 | Divisor (N) | Prescaler  |Frecuencia | Descripción |
 |-------------|------------|-----------|-------------|
@@ -70,7 +74,13 @@ Para el caso de la placa Alhambra-II, sabemos que $F_{Sys}=12Mhz$, por tanto pod
 |  1200       | 1:1200     | 10Khz     | Audible  |
 | 7680        | 1:7680     | 1.5Khz (aprox) | Audible. Frecuencia mínima |
 
+A partir de N=600, ya se obtiene una señal periódica de frecuencia 20Khz. Esta señal se encuentra **dentro del rango audible**. Es muy aguda, pero los humanos lo podemos percibir. Si esta señal se envía a un zumbador, seremos capaces de escuhar el pitido, aunque muy muy bajito, porque el ciclo de trabajo sería 1/600 = 1.7% aprox. Estamos enviando muy poca potencia
 
+Para N=1200 obtenemos una señal de 10Khz, que también es audible. Esta ya no está en el límite: la escuchará cualquier humano sano
+
+El valor máximo para N es de 7680 aproximadamente, lo que nos da una **frecuencia mínima** de 1.5Khz. Es decir, que con estos **prescalers unarios** la señal de menor frecuencia que podemos obtener es de 1.5KHz
+
+Esto nos deja sin responder a la pregunta que teníamos abierta: ¿Cómo generar una señal de 1Hz?. Con los prescaler unarios necesitaríamos una FPGA muchísimo más grande. Pero podemos intuir que aunque estos prescaleers son muy sencillos, necesitamos una implementación **más potente**. Todavía nos queda un largo recorrido hasta llegar a ellos...
 
 🚧 TODO 🚧
 
