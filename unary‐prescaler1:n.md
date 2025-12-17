@@ -94,6 +94,18 @@ En los casos de estudio veremos cómo generar señales de 1Mhz, 100Khz y 10Khz, 
 
 # Señal periódica
 
+Un **prescaler unario 1:N** genera una **señal periódica normalizada** de **periodo N**. El oscilador asociado lo dividimos en N sectores, lo que nos da un **incremento de fase mínimo**: $Δφ_{min}=\frac{360}{N}$
+
+La función digital la definimos así:
+
+$$
+f(φ) = 
+\begin{cases}
+1 & \text{si } φ \in [-Δφ_{min}, 0] \\
+1 & \text{resto de casos } \\
+\end{cases}
+$$
+
 🚧 TODO 🚧
 
 La señal generada tiene un periodo de **4 ciclos**. Si partimos del oscilador genérico, lo dividimos en 4 sectores iguales, uno por ciclo. Con esto obtenemos las fases donde la señal cambia de ciclo: φ=0, φ=90, φ=180 y φ=-90
