@@ -15,6 +15,7 @@
 * [Fase inicial](#fase-inicial)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧
 
@@ -131,6 +132,12 @@ Esta es la evolución del estado del circuito, en función de la fase inicial de
 El diagrama de estados es el mismo que [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn). La diferencia está en el valor inicial, que determina el punto de arranque y por tanto el valor de la señal en el instante inicial. En la figura se muestra el diagrama para la fase inicial de 0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/diagrama-estados.svg)  
+
+# Cronograma
+
+Este es el cronograma de la señal cuando tiene una fase inicial de 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/cronograma.svg)  
 
 🚧 TODO 🚧
 
