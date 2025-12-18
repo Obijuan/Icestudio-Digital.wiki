@@ -17,6 +17,7 @@
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
 * [Ciclo de trabajo](#ciclo-de-trabajo)  
+* [Recursos](#recursos)  
 
 🚧 TODO 🚧
 
@@ -145,6 +146,13 @@ Este es el cronograma de la señal cuando tiene una fase inicial de 0
 El ciclo de trabajo de todas las señales es el mismo: 1/N, con independencia de la fase inicial
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/ciclo-trabajo.svg)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  N+1     |  7680  | Celdas lógicas |
+|  IO      |  N+1     |  256   | Bloques de E/S |
 
 🚧 TODO 🚧
 
