@@ -18,6 +18,7 @@
 * [Cronograma](#cronograma)  
 * [Ciclo de trabajo](#ciclo-de-trabajo)  
 * [Recursos](#recursos)  
+* [Caso de estudio: Prescaler 1:6](#caso-de-estudio-prescaler-16)  
 
 🚧 TODO 🚧
 
