@@ -157,6 +157,17 @@ El ciclo de trabajo de todas las señales es el mismo: 1/N, con independencia de
 
 # Caso de estudio: N=6
 
+Construcción de un prescaler unario 1:6
+
+## Prescaler unario 1:6
+
+|  PROPIEDAD             |   VALOR                   |
+|------------------------|---------------------------|
+| **Implementación**     | Contador unario módulo 6  |
+| **Periodo**            | 6 ciclos                  |
+| **Estado**             | 5 biestables              |
+| **Ciclo de trabajo**   | 1/6 = 16.6%               |
+| **Incremento de fase** | 360/6 = 60⁰               |
 
 🚧 TODO 🚧
 
