@@ -170,6 +170,8 @@ Construcción de un prescaler unario 1:6
 | **Ciclo de trabajo**   | 1/6 = 16.6%               |
 | **Incremento de fase** | 360/6 = 60⁰               |
 
+## Implementación
+
 🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
