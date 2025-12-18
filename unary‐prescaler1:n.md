@@ -114,7 +114,7 @@ En esta figura se muestra la representación gráfica:
 
 # Fase inicial
 
-El oscilador puede comenzar en los valores `000...0`, `100...0`, `110...0` ... `111...0`, que se corresponden con las fases iniciales $φ_0=iΔφ_{min}=i\frac{360}{N}$ con i ∈ [0, N-1]  
+El oscilador puede comenzar en los valores `000...0`, `100...0`, `110...0` ... `111...1`, que se corresponden con las fases iniciales $φ_0=iΔφ_{min}=i\frac{360}{N}$ con i ∈ [0, N-1]  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/oscilador-2.svg)  
 
