@@ -160,6 +160,10 @@ El ciclo de trabajo de todas las señales es el mismo: 1/N, con independencia de
 
 🚧 TODO 🚧
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
+
+🚧 TODO 🚧
+
 
 * Conceptos nuevos: Señal periódica normalizada
 * Concepto nuevo: Principio del prescaler unario
