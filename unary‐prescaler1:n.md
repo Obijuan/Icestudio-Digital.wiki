@@ -155,7 +155,7 @@ El ciclo de trabajo de todas las señales es el mismo: 1/N, con independencia de
 |  LC      |  N+1     |  7680  | Celdas lógicas |
 |  IO      |  N+1     |  256   | Bloques de E/S |
 
-# Caso de estudio: Prescaler 1:6
+# Caso de estudio: N=6
 
 
 🚧 TODO 🚧
