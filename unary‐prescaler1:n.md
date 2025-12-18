@@ -142,11 +142,9 @@ Este es el cronograma de la señal cuando tiene una fase inicial de 0
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
+El ciclo de trabajo de todas las señales es el mismo: 1/N, con independencia de la fase inicial
 
-El ciclo de trabajo de todas las señales es el mismo: del 25%, con independencia de la fase inicial
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/ciclo-trabajo.svg)  
 
 🚧 TODO 🚧
 
