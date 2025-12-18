@@ -16,6 +16,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
+* [Ciclo de trabajo](#ciclo-de-trabajo)  
 
 🚧 TODO 🚧
 
@@ -138,6 +139,14 @@ El diagrama de estados es el mismo que [unary-modn](https://github.com/Obijuan/I
 Este es el cronograma de la señal cuando tiene una fase inicial de 0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/cronograma.svg)  
+
+# Ciclo de trabajo
+
+🚧 TODO 🚧
+
+El ciclo de trabajo de todas las señales es el mismo: del 25%, con independencia de la fase inicial
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/ciclo-trabajo-01.svg)  
 
 🚧 TODO 🚧
 
