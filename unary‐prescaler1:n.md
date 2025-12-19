@@ -188,6 +188,32 @@ Medición de la señal de salida. Se comprueba que es de 2Mhz
 
 # Caso de estudio: N=12
 
+Construcción de un prescaler unario 1:12
+
+## Prescaler unario 1:12
+
+|  PROPIEDAD             |   VALOR                   |
+|------------------------|---------------------------|
+| **Implementación**     | Contador unario módulo 12 |
+| **Periodo**            | 12 ciclos                 |
+| **Estado**             | 11 biestables             |
+| **Ciclo de trabajo**   | 1/12 = 8.3%               |
+| **Incremento de fase** | 360/12 = 30⁰              |
+
+## Implementación
+
+🚧 TODO 🚧
+
+Esta es la implementación en Icestudio
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-impl.png)  
+
+## Medición
+
+Medición de la señal de salida. Se comprueba que es de 2Mhz
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
+
 
 
 🚧 TODO 🚧
