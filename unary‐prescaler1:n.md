@@ -173,7 +173,13 @@ Construcción de un prescaler unario 1:6
 
 ## Implementación
 
-🚧 TODO 🚧
+Esta es la implementación en Icestudio
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-impl.png)  
+
+## Medición
+
+Medición de la señal de salida. Se comprueba que es de 2Mhz
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
 
