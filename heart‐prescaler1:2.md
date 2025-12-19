@@ -1,4 +1,4 @@
-# Circuito 051-heart-sysdiv2
+# Circuito 071-heart-prescaler1:2
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3) |
 |----|----|---| 
 
