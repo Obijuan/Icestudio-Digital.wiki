@@ -248,17 +248,15 @@ Esta es la implementación en Icestudio. Se utilizan los bloques SYSDFF-AND12 y 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl.png)  
 
-🚧 TODO 🚧
-
 Así es como está implementado el **bloque sysdff-and12**:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-impl2.png)  
-
-Estos bloques son LOCALES para estos ejemplos. NO ESTÁN INCLUIDOS en ninguna colección estándar. Los usamos para hacer más sencilla la implementación en Icestudio, y poder escalar más fácilmente
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl2.png)  
 
 ## Medición
 
-Medición de la señal de salida. Se comprueba que es de 1Mhz
+🚧 TODO 🚧
+
+Medición de la señal de salida. Se comprueba que es de 100Khz
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-measure.png)  
 
