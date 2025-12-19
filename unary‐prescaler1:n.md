@@ -267,15 +267,15 @@ Construcción de un prescaler unario 1:1200
 
 🚧 TODO 🚧
 
-## Prescaler unario 1:120
+## Prescaler unario 1:1200
 
 |  PROPIEDAD             |   VALOR                    |
 |------------------------|----------------------------|
-| **Implementación**     | Contador unario módulo 120 |
-| **Periodo**            | 120 ciclos                 |
-| **Estado**             | 119 biestables             |
-| **Ciclo de trabajo**   | 1/120 = 0.8%               |
-| **Incremento de fase** | 360/120 = 3⁰               |
+| **Implementación**     | Contador unario módulo 1200|
+| **Periodo**            | 1200 ciclos                |
+| **Estado**             | 1199 biestables            |
+| **Ciclo de trabajo**   | 1/1200 = 0.08%             |
+| **Incremento de fase** | 360/1200 = 0.3⁰            |
 
 ## Implementación
 
