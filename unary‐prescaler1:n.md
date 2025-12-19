@@ -229,19 +229,19 @@ Medición de la señal de salida. Se comprueba que es de 1Mhz
 
 Construcción de un prescaler unario 1:120
 
-🚧 TODO 🚧
-
 ## Prescaler unario 1:120
 
-|  PROPIEDAD             |   VALOR                   |
-|------------------------|---------------------------|
-| **Implementación**     | Contador unario módulo 12 |
-| **Periodo**            | 12 ciclos                 |
-| **Estado**             | 11 biestables             |
-| **Ciclo de trabajo**   | 1/12 = 8.3%               |
-| **Incremento de fase** | 360/12 = 30⁰              |
+|  PROPIEDAD             |   VALOR                    |
+|------------------------|----------------------------|
+| **Implementación**     | Contador unario módulo 120 |
+| **Periodo**            | 120 ciclos                 |
+| **Estado**             | 119 biestables             |
+| **Ciclo de trabajo**   | 1/120 = 0.8%               |
+| **Incremento de fase** | 360/120 = 3⁰               |
 
 ## Implementación
+
+🚧 TODO 🚧
 
 Esta es la implementación en Icestudio. Se han encapsulado los bloques con la puerta AND y sysdff en sus propios bloques: SYSDFF-AND6 y SYSDFF-AND4
 
