@@ -27,6 +27,7 @@
   * [Implementación](#implementaci%C3%B3n-1)  
 * [Caso de estudio: N=120](#caso-de-estudio-n120)   
   * [Prescaler unario 1:120](#prescaler-unario-1120)  
+  * [Implementación](#implementaci%C3%B3n-2)  
 
 🚧 TODO 🚧
 
