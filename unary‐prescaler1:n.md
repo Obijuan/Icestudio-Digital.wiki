@@ -184,6 +184,11 @@ Medición de la señal de salida. Se comprueba que es de 2Mhz
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
 
+
+# Caso de estudio: N=12
+
+
+
 🚧 TODO 🚧
 
 
