@@ -255,11 +255,9 @@ Así es como está implementado el **bloque sysdff-and12**:
 
 ## Medición
 
-🚧 TODO 🚧
-
 Medición de la señal de salida. Se comprueba que es de 100Khz
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-measure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-measure.png)  
 
 
 🚧 TODO 🚧
