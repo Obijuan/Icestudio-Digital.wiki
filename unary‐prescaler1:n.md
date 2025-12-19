@@ -32,6 +32,7 @@
 * [Caso de estudio: N=1200](#caso-de-estudio-n1200)  
   * [Prescaler unario 1:1200](#prescaler-unario-11200)  
   * [Implementación](#implementaci%C3%B3n-3)  
+  * [Medición](#medici%C3%B3n-3)  
 
 🚧 TODO 🚧
 
