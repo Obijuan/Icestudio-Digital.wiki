@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Encapsulación de sysdiv2-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-sysdiv2-ini-en-bloque-coraz%C3%B3n)  
+* [Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-unary-prescaler-ii-ini-en-bloque-coraz%C3%B3n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
