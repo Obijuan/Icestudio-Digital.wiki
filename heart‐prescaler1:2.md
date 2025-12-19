@@ -23,7 +23,7 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-# Ficha: Encapsulación de sysdiv2-ini en bloque corazón
+# Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.svg)  
 
