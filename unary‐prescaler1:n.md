@@ -260,6 +260,41 @@ Medición de la señal de salida. Se comprueba que es de 100Khz
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-measure.png)  
 
 
+# Caso de estudio: N=1200
+
+Construcción de un prescaler unario 1:1200
+
+🚧 TODO 🚧
+
+## Prescaler unario 1:120
+
+|  PROPIEDAD             |   VALOR                    |
+|------------------------|----------------------------|
+| **Implementación**     | Contador unario módulo 120 |
+| **Periodo**            | 120 ciclos                 |
+| **Estado**             | 119 biestables             |
+| **Ciclo de trabajo**   | 1/120 = 0.8%               |
+| **Incremento de fase** | 360/120 = 3⁰               |
+
+## Implementación
+
+Esta es la implementación en Icestudio. Se utilizan los bloques SYSDFF-AND12 y SYSDFF-AND10 para tener **119 Biestables**, que son los que necesitamos para tener módulo N=120
+
+* **Número de biestables**: 9 * 12 + 10 + 1 = 119
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl.png)  
+
+Así es como está implementado el **bloque sysdff-and12**:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl2.png)  
+
+## Medición
+
+Medición de la señal de salida. Se comprueba que es de 100Khz
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-measure.png)  
+
+
 🚧 TODO 🚧
 
 
