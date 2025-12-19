@@ -279,14 +279,12 @@ Construcción de un prescaler unario 1:1200
 
 ## Implementación
 
+Esta es la implementación en Icestudio. Se utilizan los bloques SYSDFF-AND120 y SYSDFF-AND118 para tener **1199 Biestables**, que son los que necesitamos para tener módulo N=1200
+
+* **Número de biestables**: 9 * 120 + 118 + 1 = 1199  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_1200-impl.png)  
 🚧 TODO 🚧
-
-Esta es la implementación en Icestudio. Se utilizan los bloques SYSDFF-AND12 y SYSDFF-AND10 para tener **119 Biestables**, que son los que necesitamos para tener módulo N=120
-
-* **Número de biestables**: 9 * 12 + 10 + 1 = 119
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl.png)  
-
 Así es como está implementado el **bloque sysdff-and12**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl2.png)  
