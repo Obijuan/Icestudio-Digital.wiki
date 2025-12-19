@@ -1,5 +1,5 @@
 # Circuito 071-heart-prescaler1:2
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv3) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
 # Contenido
