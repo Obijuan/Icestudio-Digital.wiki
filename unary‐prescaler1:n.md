@@ -23,6 +23,7 @@
   * [Implementación](#implementaci%C3%B3n)  
   * [Medición](#medici%C3%B3n)  
 * [Caso de estudio: N=12](#caso-de-estudio-n12)  
+  * [Prescaler unario 1:12](#prescaler-unario-12)  
 
 🚧 TODO 🚧
 
