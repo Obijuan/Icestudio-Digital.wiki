@@ -25,7 +25,7 @@
 
 # Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/heart-sysdiv2.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.svg)  
 
 # Descargas
 
