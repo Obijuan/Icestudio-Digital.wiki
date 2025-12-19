@@ -204,17 +204,23 @@ Construcción de un prescaler unario 1:12
 
 ## Implementación
 
-🚧 TODO 🚧
+Esta es la implementación en Icestudio. Se han encapsulado los bloques con la puerta AND y sysdff en sus propios bloques: SYSDFF-AND6 y SYSDFF-AND4
 
-Esta es la implementación en Icestudio
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-impl.png)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-impl.png)  
+En total hay 11 biestables, de los cuales 10 están en los bloques sysdff-and, y uno aislado con la puerta NOT a su salida
+
+Así es como está implementado el bloque sysdff-and6:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-impl2.png)  
+
+Estos bloques son LOCALES para estos ejemplos. NO ESTÁN INCLUIDOS en ninguna colección estándar. Los usamos para hacer más sencilla la implementación en Icestudio, y poder escalar más fácilmente
 
 ## Medición
 
-Medición de la señal de salida. Se comprueba que es de 2Mhz
+Medición de la señal de salida. Se comprueba que es de 1Mhz
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_6-measure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-measure.png)  
 
 
 
