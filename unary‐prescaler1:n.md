@@ -210,7 +210,7 @@ Esta es la implementación en Icestudio. Se han encapsulado los bloques con la p
 
 En total hay 11 biestables, de los cuales 10 están en los bloques sysdff-and, y uno aislado con la puerta NOT a su salida
 
-Así es como está implementado el bloque sysdff-and6:
+Así es como está implementado el **bloque sysdff-and6**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_12-impl2.png)  
 
