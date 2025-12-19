@@ -284,23 +284,21 @@ Esta es la implementación en Icestudio. Se utilizan los bloques SYSDFF-AND120 y
 * **Número de biestables**: 9 * 120 + 118 + 1 = 1199  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_1200-impl.png)  
-🚧 TODO 🚧
-Así es como está implementado el **bloque sysdff-and12**:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-impl2.png)  
+Así es como está implementado el **bloque sysdff-and120**:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_1200-impl2.png)  
 
 ## Medición
 
-🚧 TODO 🚧
+Medición de la señal de salida. Se comprueba que es de 10Khz
 
-Medición de la señal de salida. Se comprueba que es de 100Khz
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_120-measure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_1200-measure.png)  
 
 
 🚧 TODO 🚧
 
-
+* Experimentos de audición!!
 * Conceptos nuevos: Señal periódica normalizada
 * Concepto nuevo: Principio del prescaler unario
 * **Circuito Icestudio**: [prescaler1_3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/unary-prescaler1_4.ice?raw=true)
