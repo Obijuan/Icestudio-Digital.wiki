@@ -33,8 +33,12 @@
   * [Prescaler unario 1:1200](#prescaler-unario-11200)  
   * [Implementación](#implementaci%C3%B3n-3)  
   * [Medición](#medici%C3%B3n-3)  
+* [Resultado](#resultado)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
-🚧 TODO 🚧
 
 # Ficha: Divisor del reloj del sistema entre n
 
@@ -296,12 +300,43 @@ Medición de la señal de salida. Se comprueba que es de 10Khz
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_n/caso-estudio-1_1200-measure.png)  
 
+# Resultado
+
+🚧 TODO 🚧
+
+Al probar el circuito del caso de estudio, los 7 LEDs se encienden (D0-D6). Se corresponden con las señales del contador unario desde `b0` a `b6`. Nuestro ojo NO aprecia ningún parpadeo, sino que los ves como si estuviesen encendidos (porque la frecuencia es muy alta)
+
+Los LEDs utilizado en la placa AP-LED8 son muy eficientes y con muy poca energía lucen casi a tope, por lo que apenas se nota diferencia con los ojos (y en la foto se aprecia menos todavía)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/resultado-1.svg)  
+
+Si los LEDs que encendemos son los verdes (LED0-LED6), sí que se aprecia ligeramente con los ojos (aunque en la foto no se aprecia tan bien como en real)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-modn/resultado-2.svg)  
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+No hay conceptos nuevos en este circuito. Es una generalización del contador unario módulo 4, de 3 marcas
+
+# Enlaces
+
+* [iceGates](https://github.com/FPGAwars/iceGates/wiki): Colección de Icestudio con puertas lógicas
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 🚧 TODO 🚧
 
 * Experimentos de audición!!
 * Conceptos nuevos: Señal periódica normalizada
 * Concepto nuevo: Principio del prescaler unario
-* **Circuito Icestudio**: [prescaler1_3.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-prescaler1_4/unary-prescaler1_4.ice?raw=true)
-
 
