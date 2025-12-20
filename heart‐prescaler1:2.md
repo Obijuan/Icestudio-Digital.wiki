@@ -34,6 +34,8 @@
 
 # Descripción
 
+Prescaler 1:2 que está **encapsulado** en un bloque nuevo. Se construye a partir del circuito []()  
+
 🚧 TODO 🚧
 
 **Circuito oscilador** que produce una **señal periódica** con frecuencia $\frac{Fsys}{2}$. También lo llamamos **generador**. Para el caso de la placa **Alhambra-II** la frecuencia generada es de **6Mhz**
