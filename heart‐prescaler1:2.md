@@ -29,7 +29,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [heart-sysdiv2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.ice?raw=true)  
+* **Circuito Icestudio**: [heart-prescaler1_2.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.png?raw=true))  
 
 # Descripción
