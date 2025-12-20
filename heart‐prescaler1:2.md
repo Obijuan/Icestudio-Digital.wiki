@@ -7,7 +7,6 @@
 * [Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-unary-prescaler-ii-ini-en-bloque-coraz%C3%B3n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Principio de encapsulación](#principio-de-encapsulaci%C3%B3n)  
 * [Componente sysdiv2](#componente-sysdiv2)  
 * [Implementación de sysdiv2](#implementaci%C3%B3n-de-sysdiv2)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
@@ -34,25 +33,15 @@
 
 # Descripción
 
-Prescaler 1:2 que está **encapsulado** en un bloque nuevo. Se construye a partir del circuito []()  
+Prescaler 1:2 que está **encapsulado** en un bloque nuevo. Se construye a partir del circuito [unary-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini) aplicando el **principio de encapsulación**
 
-🚧 TODO 🚧
+Es un **Circuito oscilador** que produce una **señal periódica** con frecuencia $\frac{Fsys}{2}$. También lo llamamos **generador**. Para el caso de la placa **Alhambra-II** la frecuencia generada es de **6Mhz**
 
-**Circuito oscilador** que produce una **señal periódica** con frecuencia $\frac{Fsys}{2}$. También lo llamamos **generador**. Para el caso de la placa **Alhambra-II** la frecuencia generada es de **6Mhz**
-
-La manera de construirlo es mediante el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini).
-
-En esta lámina se aplica **el principio de encapsulación**. Creamos un componente nuevo y nos centramos sólo en su **funcionalidad**: un generador de señal cuadrada con frecuencia la mitad de la del sistema. Lo metemos en un **nuevo bloque**, que tiene como entrada la señal de reloj del sistema (sysclk), y como salida la señal generada. Intermamente está construir con el circuito  [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), pero esto es indiferente. Lo importante es que tenemos un nuevo componente que hace una función muy específica. Nos da igual cómo está implementado. De hecho, se puede implementar de muchas maneras. El circuito sysdiv2-ini es sólo una de ellas (la primera)
-
-Este principio es una de las **grandes herramientas intelectuales** que tenemos en la Ingeniería y las Ciencias: **la abstracción**
-
-# Principio de encapsulación
-
-Dado un circuito con una **funcionalidad específica**, creado a partir de **N elementos**, podemos construir un **bloque nuevo**, que contenga en su interior el circuito anterior. La funcionalidad de este nuevo bloque es la misma, pero su complejidad está "encapsulada". Esto nos permite usar el nuevo bloque para construir nuevos circuitos más complejos, sin necesidad de conocer los detalles internos. Hemos hecho **abstracción** de ellos y nos quedamos con lo esencial
-
-Así, al usar el **bloque corazón** sabemos qué es lo que hace: Generar una señal de frecuencia $\frac{Fsys}{2}$. Pero nos da igual qué hay en su interior. Hacemos abstracción de ello. Podemos considerar este nuevo bloque como un componente primitivo, con el que poder construir otros circuitos. A partir de ahora, además de las puertas lógicas y el biestable DFF del sistema, contamos con un bloque generador
+En esta lámina se aplica **el principio de encapsulación**. Creamos un componente nuevo y nos centramos sólo en su **funcionalidad**: un generador de señal cuadrada con frecuencia la mitad de la del sistema. Lo metemos en un **nuevo bloque**, que tiene como entrada la señal de reloj del sistema (sysclk), y como salida la señal generada. Intermamente está construir con el circuito  [unary-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), pero esto es indiferente. Lo importante es que tenemos un nuevo componente que hace una función muy específica. Nos da igual cómo está implementado. De hecho, se puede implementar de muchas maneras. El circuito unary-prescaler1:2-ini es sólo una de ellas (la primera)
 
 # Componente sysdiv2
+
+🚧 TODO 🚧
 
 El **componente sysdiv2** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.sysdiv2**
 
