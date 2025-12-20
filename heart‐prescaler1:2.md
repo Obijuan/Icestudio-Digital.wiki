@@ -34,6 +34,8 @@
 
 # Descripción
 
+🚧 TODO 🚧
+
 **Circuito oscilador** que produce una **señal periódica** con frecuencia $\frac{Fsys}{2}$. También lo llamamos **generador**. Para el caso de la placa **Alhambra-II** la frecuencia generada es de **6Mhz**
 
 La manera de construirlo es mediante el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini).
