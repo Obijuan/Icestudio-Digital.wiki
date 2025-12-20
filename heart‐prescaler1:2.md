@@ -7,7 +7,7 @@
 * [Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-unary-prescaler-ii-ini-en-bloque-coraz%C3%B3n)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
-* [Componente sysdiv2](#componente-sysdiv2)  
+* [Componente heart-prescaler1:2](#componente-heart-prescaler12)  
 * [Implementación de sysdiv2](#implementaci%C3%B3n-de-sysdiv2)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
