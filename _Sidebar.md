@@ -74,9 +74,14 @@
 068. [unary-prescaler1:3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:3)  
 069. [unary-prescaler1:4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:4)  
 070. [unary-prescaler1:n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n)  
-071. [heart-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90prescaler1:2)🚧    
+071. [heart-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90prescaler1:2)🟡  
 
 🚧 TODO 🚧
+
+
+## Leyenda
+
+* 🟡: Nuevo bloque introducido
 
 ## TODO
 
