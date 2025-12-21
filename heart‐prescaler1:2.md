@@ -78,17 +78,17 @@ En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 Es la misma que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini)  
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/estado-1.svg)  
 
 # Diagrama de estado
 
-Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
+Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), con valor inicial 0
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/diagrama-estados.svg)  
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/diagrama-estados.svg)  
 
 # Cronograma
 
