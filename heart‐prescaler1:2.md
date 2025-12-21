@@ -102,13 +102,13 @@ Medimos la salida del componente **prescaler1:2**, con su valor inicial por defe
 
 # Ciclo de trabajo
 
-🚧 TODO 🚧
+Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), con valor inicial 0
 
-Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/ciclo-trabajo-01.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/ciclo-trabajo-01.svg)  
 
 # Recursos
+
+🚧 TODO 🚧
 
 * Recursos consumidos cuando el valor inicial es 0:
 
