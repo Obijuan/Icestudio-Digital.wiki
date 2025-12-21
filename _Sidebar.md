@@ -86,7 +86,7 @@
 062. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)🔵    
 063. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
 064. [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn)  
-065. [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)  
+065. [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)🔵     
 
 ### Prescaler unario
 
