@@ -65,13 +65,13 @@ Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el
 
 # Implementación del prescaler1:2
 
-🚧 TODO 🚧
+El componente **prescaler1:2** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
 
-El componente **sysdiv2** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
-
-Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podemos ver la implementación, que en este caso es el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)  
+Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podemos ver la implementación, que en este caso es el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini)  
 
 Esta es su implementación:
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/implementacion-1.png)  
 
