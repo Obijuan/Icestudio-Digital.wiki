@@ -59,7 +59,7 @@
 047. [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii)  
 048. [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
 049. [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)  
-050. [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer)  
+050. [unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer)🔵  
 051. [unary-ii-timer-bmax](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90timer%E2%80%90bmax)  
 052. [unary-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90timer)  
 053. [sreg-unary-ii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90unary%E2%80%90ii%E2%80%90timer)  
@@ -88,6 +88,7 @@
 ## Leyenda
 
 * 🟡: Nuevo bloque introducido
+* 🔵: Circuito importante
 
 ## TODO
 
