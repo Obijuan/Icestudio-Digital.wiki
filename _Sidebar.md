@@ -36,9 +36,6 @@
 027. [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk)  
 028. [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)   
 028. [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff)   
-
-### Circuitos derivados  
-
 030. [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn)  
 031. [sysdff-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdff%E2%80%90ini)  
 032. [1sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff1) 
@@ -47,6 +44,9 @@
 035. [1sysdff0-not](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not)  
 036. [delay1](https://github.com/Obijuan/Icestudio-Digital/wiki/delay1)  
 037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
+
+### Circuitos derivados  
+
 038. [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 039. [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic)🟡   
 040. [sreg-concat-left](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90concat%E2%80%90left)  
