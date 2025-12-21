@@ -5,7 +5,7 @@
 
 000. [Conceptos iniciales](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini)
 
-### Componentes primitivos
+### Bits constantes y cables
 
 001. [ax-bit1](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit1)   
 002. [ax-bit0](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90bit0)  
@@ -16,6 +16,9 @@
 007. [dup](https://github.com/Obijuan/Icestudio-Digital/wiki/Dup)  
 008. [label-dup](https://github.com/Obijuan/Icestudio-Digital/wiki/label%E2%80%90dup)  
 009. [3labels](https://github.com/Obijuan/Icestudio-Digital/wiki/3labels)  
+
+### Puerta NOT
+
 010. [ax-not](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90not)  
 011. [complementary](https://github.com/Obijuan/Icestudio-Digital/wiki/complementary)  
 012. [not0](https://github.com/Obijuan/Icestudio-Digital/wiki/not0)  
