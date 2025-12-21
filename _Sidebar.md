@@ -37,7 +37,7 @@
 028. [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)   
 028. [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff)   
 
-### Test  
+### Circuitos derivados  
 
 030. [sysclk-conn](https://github.com/Obijuan/Icestudio-Digital/wiki/sysclk%E2%80%90conn)  
 031. [sysdff-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdff%E2%80%90ini)  
