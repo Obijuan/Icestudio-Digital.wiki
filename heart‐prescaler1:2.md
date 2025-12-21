@@ -86,11 +86,11 @@ Es la misma que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/I
 
 Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), con valor inicial 0
 
-🚧 TODO 🚧
-
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/diagrama-estados.svg)  
 
 # Cronograma
+
+🚧 TODO 🚧
 
 Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
 
