@@ -9,6 +9,10 @@
 * Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
 * Cada marca es un tic
 * Contar limitaciones de los unarios
+* Numero válido: Sólo un bit activo cada vez
+* El caso 00 NO es un número válido en one-hot. Se usa para indicar que algo direrente a un número, como: cuenta finalizada, estado inicial...
+
+
 
 
 
