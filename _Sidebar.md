@@ -3,7 +3,7 @@
 
 ## Circuitos
 
-000. [Conceptos iniciales](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini)  
+000. [Conceptos iniciales](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini)
 
 ### Componentes primitivos
 
