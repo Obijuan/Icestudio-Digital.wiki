@@ -80,9 +80,9 @@ En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay
 
 🚧 TODO 🚧
 
-Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
+Es la misma que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/estado-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/estado-1.svg)  
 
 # Diagrama de estado
 
