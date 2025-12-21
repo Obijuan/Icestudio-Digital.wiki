@@ -95,14 +95,14 @@ Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Ices
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/cronograma.svg)  
 
 # Medición con el analizador lógico
- 
-🚧 TODO 🚧
 
-Medimos la salida del componente **sysdiv2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
+Medimos la salida del componente **sysdiv2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/meassure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/meassure-1.png)  
 
 # Ciclo de trabajo
+
+🚧 TODO 🚧
 
 Es mismo que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini), con valor inicial 0
 
