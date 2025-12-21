@@ -1,5 +1,3 @@
-- [ ] heart-prescaler1:2
-- [ ] En principio NO encapsulamos más prescaleers. Lo haremos cuando se necesiten (Hay que llegar al contador binario)
 - [ ] 1hot-ii. Contar las limitaciones de los unarios tal vez
 - [ ] 1hot-iii
 - [ ] 1hot-n
