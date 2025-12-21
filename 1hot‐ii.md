@@ -5,4 +5,6 @@
 # Contenido
 
 🚧 TODO 🚧
+* Equivalente al circuito shift: https://github.com/Obijuan/Icestudio-Digital/wiki/shift  
+
 
