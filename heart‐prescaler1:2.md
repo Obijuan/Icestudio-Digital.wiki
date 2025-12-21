@@ -2,6 +2,8 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
+https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii
+
 # Contenido
 
 * [Ficha: Encapsulación de unary-prescaler-ii-ini en bloque corazón](#ficha-encapsulaci%C3%B3n-de-unary-prescaler-ii-ini-en-bloque-coraz%C3%B3n)  
