@@ -8,7 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Componente heart-prescaler1:2](#componente-heart-prescaler12)  
-* [Implementación de sysdiv2](#implementaci%C3%B3n-de-sysdiv2)  
+* [Implementación de heart-prescaler1:2](#implementaci%C3%B3n-de-prescaler12)  
 * [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
@@ -63,7 +63,7 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
 
-# Implementación de prescaler1:2
+# Implementación del prescaler1:2
 
 🚧 TODO 🚧
 
