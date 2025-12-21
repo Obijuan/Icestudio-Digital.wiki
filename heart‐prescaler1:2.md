@@ -47,9 +47,9 @@ El **componente heart-prescaler1:2** se encuentra en la [colección iceheart](ht
 
 En esta figura se muestra el significado de todos los iconos situados dentro del bloque prescaler1:2
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-2.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-2.svg)  
+🚧 TODO 🚧
 
 * **Icono corazón**: El corazón ❤️ se usa para indicar un **bombeo de bits**. Es decir, que el componente es un generador que expulsa bits a un ritmo constante. En el caso de sysdiv2 el bombeo es: 0-1-0-1-0-1-0-..., generándose un bit en cada ciclo de reloj del sistema
 
