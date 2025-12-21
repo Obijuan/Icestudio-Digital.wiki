@@ -43,11 +43,11 @@ En esta lámina se aplica **el principio de encapsulación**. Creamos un compone
 
 El **componente heart-prescaler1:2** se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.prescaler1:2**
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2.svg)  
+
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque prescaler1:2
+
 🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
-
-En esta figura se muestra el significado de todos los iconos situados dentro del bloque sysdiv2
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-2.svg)  
 
