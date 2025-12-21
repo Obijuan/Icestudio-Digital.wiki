@@ -83,7 +83,7 @@
 059. [unary-ii-wait2-simp](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90wait2%E2%80%90simp)  
 060. [unary-ii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii%E2%80%90rst)  
 061. [unary-iii-rst](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii%E2%80%90rst)  
-062. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)  
+062. [unary-mod3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod3)🔵    
 063. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
 064. [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn)  
 065. [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)  
