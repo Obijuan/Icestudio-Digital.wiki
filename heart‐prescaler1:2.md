@@ -41,9 +41,9 @@ En esta lámina se aplica **el principio de encapsulación**. Creamos un compone
 
 # Componente heart-prescaler1:2
 
-🚧 TODO 🚧
+El **componente heart-prescaler1:2** se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.prescaler1:2**
 
-El **componente sysdiv2** es el primero que hemos construido mediante **encapsulación** (abstracción). Se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.sysdiv2**
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/iceheart-sysdiv2-1.svg)  
 
