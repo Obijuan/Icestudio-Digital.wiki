@@ -61,11 +61,11 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-4.svg)  
 
+Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
+
+# Implementación de prescaler1:2
+
 🚧 TODO 🚧
-
-Si pensamos en el componente **sysdiv2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
-
-# Implementación de sysdiv2
 
 El componente **sysdiv2** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
 
