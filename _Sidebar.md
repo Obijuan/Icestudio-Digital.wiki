@@ -78,6 +78,9 @@
 063. [unary-mod4](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod4)  
 064. [unary-modn](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90modn)  
 065. [unary-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90mod2)  
+
+### Prescaler unario
+
 066. [unary-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2)  
 067. [unary-prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini)  
 068. [unary-prescaler1:3](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:3)  
