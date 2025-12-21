@@ -9,7 +9,6 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Componente heart-prescaler1:2](#componente-heart-prescaler12)  
 * [Implementación del prescaler1:2](#implementaci%C3%B3n-del-prescaler12)  
-* [Árbol de relojes](#%C3%A1rbol-de-relojes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
@@ -73,23 +72,13 @@ Esta es su implementación:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/implementacion-1.png)  
 
-🚧 TODO 🚧
-
 Los pines del bloque se muestran en la izquierda y la derecha como etiquetas oscuras sin nombre (porque no se han asignado nombres a los pines). Estos pines se conectan a los componentes de la implementación mediante etiquetas (pero se podrían conectar directamente)
 
 En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
 
-# Árbol de relojes
-
-El reloj que gobierna TODOS nuestros elementos dentro de la FPGA es el **reloj del sistema** que denotamos como **sysclk**. A partir de este reloj podemos generar señales de temporización de menor frecuencia, para utilizarlas en diferentes partes del circuito
-
-Mediante el circuito **sysdiv2** obtenemos la señal de frecuencia **Fsys/2**, que en el caso de la Alhambra-II es de 6Mhz
-
-En **árbol de relojes** es un diagrama donde se muestran todas las señales de temporización y cómo se han obtenido a partir del reloj del sistema
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-sysdiv2/arbol-relojes.svg)  
-
 # Evolución del estado
+
+🚧 TODO 🚧
 
 Es la misma que para el circuito [sysdiv2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/sysdiv2%E2%80%90ini)
 
