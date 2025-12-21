@@ -108,8 +108,6 @@ Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Ices
 
 # Recursos
 
-🚧 TODO 🚧
-
 * Recursos consumidos cuando el valor inicial es 0:
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
@@ -118,6 +116,8 @@ Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Ices
 |  IO      |  2       |  256   | Bloques de E/S |
 
 # Recopilación de componentes
+
+🚧 TODO 🚧
 
 Hasta ahora sólo hemos utiliza los **componentes primitivos** presentados en la ficha [000-Ini](https://github.com/Obijuan/Icestudio-Digital/wiki/Ini). Con ellos hemos ido construyendo otros circuitos, con los que vamos introduciendo conceptos
 
