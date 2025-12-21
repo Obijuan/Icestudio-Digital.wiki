@@ -25,17 +25,24 @@
 013. [not1](https://github.com/Obijuan/Icestudio-Digital/wiki/not1)  
 014. [notk](https://github.com/Obijuan/Icestudio-Digital/wiki/notk)  
 015. [notnot](https://github.com/Obijuan/Icestudio-Digital/wiki/notnot)  
+
+### Puerta AND
+
 016. [ax-and](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90and)  
 017. [enable](https://github.com/Obijuan/Icestudio-Digital/wiki/enable)  
 018. [intersection](https://github.com/Obijuan/Icestudio-Digital/wiki/intersection)  
 019. [and0](https://github.com/Obijuan/Icestudio-Digital/wiki/and0)  
 020. [and1](https://github.com/Obijuan/Icestudio-Digital/wiki/and1)   
 021. [andk](https://github.com/Obijuan/Icestudio-Digital/wiki/andk)  
+
+### Puerta OR
 022. [ax-or](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90or)  
 023. [union](https://github.com/Obijuan/Icestudio-Digital/wiki/union)  
 024. [or0](https://github.com/Obijuan/Icestudio-Digital/wiki/or0)  
 025. [or1](https://github.com/Obijuan/Icestudio-Digital/wiki/or1)  
 026. [ork](https://github.com/Obijuan/Icestudio-Digital/wiki/ork)   
+
+### Biestable D del sistema
 027. [clk](https://github.com/Obijuan/Icestudio-Digital/wiki/clk)  
 028. [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)   
 028. [ax-sysdff](https://github.com/Obijuan/Icestudio-Digital/wiki/ax%E2%80%90sysdff)   
@@ -48,7 +55,7 @@
 036. [delay1](https://github.com/Obijuan/Icestudio-Digital/wiki/delay1)  
 037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
 
-### Circuitos derivados  
+### Registros de desplazamiento  
 
 038. [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 039. [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic)🟡   
