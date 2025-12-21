@@ -97,6 +97,8 @@
 070. [unary-prescaler1:n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:n)  
 071. [heart-prescaler1:2](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90prescaler1:2)🟡  
 
+### Contador one-hot
+
 🚧 TODO 🚧
 
 
