@@ -53,10 +53,9 @@
 034. [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)   
 035. [1sysdff0-not](https://github.com/Obijuan/Icestudio-Digital/wiki/1sysdff0%E2%80%90not)  
 036. [delay1](https://github.com/Obijuan/Icestudio-Digital/wiki/delay1)  
-037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
 
 ### Registros de desplazamiento  
-
+037. [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)  
 038. [shift-reg2](https://github.com/Obijuan/Icestudio-Digital/wiki/shift%E2%80%90reg2)  
 039. [sreg-02-sys-sr-basic](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%9002%E2%80%90sys%E2%80%90sr%E2%80%90basic)🟡   
 040. [sreg-concat-left](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%90concat%E2%80%90left)  
