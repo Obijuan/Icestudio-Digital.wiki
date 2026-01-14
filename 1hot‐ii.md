@@ -11,7 +11,7 @@
 * Contar limitaciones de los unarios
 * Numero válido: Sólo un bit activo cada vez
 * El caso 00 NO es un número válido en one-hot. Se usa para indicar que algo direrente a un número, como: cuenta finalizada, estado inicial...
-
+* El sistema onehot es la base para la construcción de autómatas
 
 
 
