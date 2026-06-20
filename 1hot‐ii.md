@@ -31,6 +31,8 @@ La **codificación 1-hot** es la que nos permite pensar en los bits como si fues
 
 # Codificación one-hot (1-hot)
 
+Todos los detalles de la **codificación 1-hot** están descritos en este **cuaderno técnico**: [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot)  
+
 🚧 TODO 🚧  
 
 
@@ -48,7 +50,6 @@ En estos números sólo hay **1 marca** (por eso es unario), que se desplaza. El
 * Numero válido: Sólo un bit activo cada vez
 * El caso 00 NO es un número válido en one-hot. Se usa para indicar que algo direrente a un número, como: cuenta finalizada, estado inicial...
 * El sistema onehot es la base para la construcción de autómatas
-
-
+* https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot
 
 
