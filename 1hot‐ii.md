@@ -65,6 +65,12 @@ El circuito comienza en el ciclo 0, con el valor de la cuenta `0`. En ciclo 1 la
 
 En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vacío**. Es decir, con un valor **inválido**. Lo que significa es que se ha superado el valor máximo de este contador. Este valor lo podríamos considerar como **una condición de overflow**
 
+La salida de los biestables está conectada a los LEDs 1 y 0 respectivamente. Si pudiésemos ver el funcionamiento del circuito a cámara lenta, veríamos cómo en estos LEDs aparece la cuenta 1-hot, que se corresponde con el desplazamiento de la marca hacia la derecha hasta que sale del tablero:
+
+En esta animación veríamos esta cuenta:
+
+TODO
+
 # Estado del circuito
 
 🚧 TODO 🚧  
