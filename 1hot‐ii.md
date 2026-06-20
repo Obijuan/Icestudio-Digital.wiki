@@ -67,10 +67,14 @@ En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vací
 
 La salida de los biestables está conectada a los LEDs 1 y 0 respectivamente. Si pudiésemos ver el funcionamiento del circuito a cámara lenta, veríamos cómo en estos LEDs aparece la cuenta 1-hot, que se corresponde con el desplazamiento de la marca hacia la derecha hasta que sale del tablero:
 
-
-TODO
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/cuenta-1.gif)  
 
 # Estado del circuito
+
+El estado del circuito está definido por sus **2 biestables**. En total este circuito puede tener 2²=4 estados, pero de ellos sólo 2 son válidos. Los que se corresponden a los valores `10` y `01`. El estado `00` es el que indica overflow, y el `11` nunca puede ocurrir en este circuito
+
+(Dibujo estado)
+
 
 🚧 TODO 🚧  
 
