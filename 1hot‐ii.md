@@ -60,6 +60,12 @@ En este circuito tenemos **2 biestables**, que representan las 2 casillas del ta
 |  1    |    ▪️🟢️       | 1        | Valor máximo  |
 |  2    |    ▪️▪️       | Inválida | Overflow. Se ha superado la cuenta máxima. Número inválido |
 
+El circuito comienza en el ciclo 0, con el valor de la cuenta `0`. En ciclo 1 la **marca** se desplaza hacia la derecha, por lo que la cuenta es `1`. Se llega a su valor máximo (el tablero se termina, NO hay más casillas)
+
+En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vacío**. Es decir, con un valor **inválido**. Lo que significa es que se ha superado el valor máximo de este contador. Este valor lo podríamos considerar como **una condición de overflow**
+
+
+
 🚧 TODO 🚧  
 
 
