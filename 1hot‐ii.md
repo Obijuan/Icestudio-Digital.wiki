@@ -104,11 +104,9 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # Cronograma
 
-🚧 TODO 🚧
+Es mismo que para el circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
 
-Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), con valor inicial 0
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/cronograma-1.svg)  
 
 # TODO
 🚧 TODO 🚧
