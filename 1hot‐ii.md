@@ -73,7 +73,9 @@ La salida de los biestables está conectada a los LEDs 1 y 0 respectivamente. Si
 
 El estado del circuito está definido por sus **2 biestables**. En total este circuito puede tener 2²=4 estados, pero de ellos sólo 2 son válidos. Los que se corresponden a los valores `10` y `01`. El estado `00` es el que indica overflow, y el `11` nunca puede ocurrir en este circuito
 
-(Dibujo estado)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/estado.svg)  
+
+# Diagrama de estado
 
 
 🚧 TODO 🚧  
