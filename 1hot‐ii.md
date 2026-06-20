@@ -27,6 +27,7 @@ Sigue siendo un **contador unario**, pero que utiliza una **codificación difere
 
 La **codificación 1-hot** es la que nos permite pensar en los bits como si fuese **fichas** en un tablero, que se desplazan. Por eso este circuito `1hot-ii` es equivalente a [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift). En el circuito **shift** es donde se introduce esta idea de "desplazamiento" de un bit. En el circuito `1hot-ii` ahora nos centramos en usar este desplazamiento para realizar una **cuenta** desde 0 hasta 1
 
+# Codificación one-hot (1-hot)
 
 
 
