@@ -4,3 +4,7 @@
 
 # Contenido
 
+🚧 TODO 🚧
+
+# Ficha: Contador one-hot de 3 marcas
+
