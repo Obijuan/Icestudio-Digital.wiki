@@ -7,6 +7,7 @@
 * [Ficha: Contador one-hot de 2 marcas](#ficha-contador-one-hot-de-2-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Codificación one-hot (1-hot)](#codificaci%C3%B3n-one-hot-1-hot)  
 
 
 🚧 TODO 🚧
