@@ -64,7 +64,7 @@ El circuito comienza en el ciclo 0, con el valor de la cuenta `0`. En ciclo 1 la
 
 En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vacío**. Es decir, con un valor **inválido**. Lo que significa es que se ha superado el valor máximo de este contador. Este valor lo podríamos considerar como **una condición de overflow**
 
-
+# Estado del circuito
 
 🚧 TODO 🚧  
 
@@ -72,10 +72,8 @@ En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vací
 # TODO
 🚧 TODO 🚧
 * Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
-* Cada marca es un tic
 * Contar limitaciones de los unarios
-* Numero válido: Sólo un bit activo cada vez
 * El sistema onehot es la base para la construcción de autómatas
-* https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot
+
 
 
