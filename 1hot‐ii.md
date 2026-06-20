@@ -7,6 +7,7 @@
 * [Ficha: Contador one-hot de 2 marcas](#ficha-contador-one-hot-de-2-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Limitaciones del sistema unario natural](#limitaciones-del-sistema-unario-natural)  
 * [Codificación one-hot (1-hot)](#codificaci%C3%B3n-one-hot-1-hot)  
 * [Contando hasta el ciclo 1](#contando-hasta-el-ciclo-1)  
 * [Estado del circuito](#estado-del-circuito)  
