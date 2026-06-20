@@ -49,6 +49,7 @@ Esto dota a la codificación 1-hot de una propiedad: tenemos la manera de indica
 
 Para el caso del contador de 2 marcas (2 casillas), los valores correctos son 10 y 01, que se corresponden respectivamente con las cuentas `0` y `1`. Sin embargo el valor `00` **es incorrecto**
 
+# Contando hasta el ciclo 1
 
 🚧 TODO 🚧  
 
