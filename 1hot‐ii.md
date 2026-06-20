@@ -52,6 +52,14 @@ Para el caso del contador de 2 marcas (2 casillas), los valores correctos son 10
 
 # Contando hasta el ciclo 1
 
+En este circuito tenemos **2 biestables**, que representan las 2 casillas del tablero. La casilla izquierda es la cuenta `0` y la derecha la cuenta `1`
+
+| Ciclo |  Cuenta 1-hot | Cuenta   | Descripción   |
+|-------|---------------|----------|---------------|
+|  0    |    🟢️▪️       | 0        | Valor incial  |
+|  1    |    ▪️🟢️       | 1        | Valor máximo  |
+|  2    |    ▪️▪️       | Inválida | Overflow. Se ha superado la cuenta máxima. Número inválido |
+
 🚧 TODO 🚧  
 
 
