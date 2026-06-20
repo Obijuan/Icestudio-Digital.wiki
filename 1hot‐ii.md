@@ -67,7 +67,6 @@ En el ciclo 2 **la marca sale del tablero**, por lo que el tablero queda **vací
 
 La salida de los biestables está conectada a los LEDs 1 y 0 respectivamente. Si pudiésemos ver el funcionamiento del circuito a cámara lenta, veríamos cómo en estos LEDs aparece la cuenta 1-hot, que se corresponde con el desplazamiento de la marca hacia la derecha hasta que sale del tablero:
 
-En esta animación veríamos esta cuenta:
 
 TODO
 
