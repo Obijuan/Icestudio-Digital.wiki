@@ -6,6 +6,7 @@
 
 * [Ficha: Contador one-hot de 2 marcas](#ficha-contador-one-hot-de-2-marcas)  
 * [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 
 
@@ -19,6 +20,8 @@
 
 * **Circuito Icestudio**: [1hot-ii.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii/1hot-ii.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii/1hot-ii.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-ii.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-ii.png?raw=true))  
+
+# Descripción
 
 🚧 TODO 🚧
 
