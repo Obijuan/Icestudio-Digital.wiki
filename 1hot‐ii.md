@@ -31,7 +31,15 @@ La **codificación 1-hot** es la que nos permite pensar en los bits como si fues
 
 # Codificación one-hot (1-hot)
 
-Todos los detalles de la **codificación 1-hot** están descritos en este **cuaderno técnico**: [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot)  
+Todos los detalles de la **codificación 1-hot** están descritos en este **cuaderno técnico**: [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). Se recomienda leer el apartado [Codificación one-hot](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot) para entender los fundamentos en profundidad. En esta sección sólo nos centraremos en las **ideas principales**
+
+La codificación one-hot es un **sitema unario**, donde sólo hay **1 marca**. Si bien en el sistema unario normal cada marca representa una cuenta, en la codificación 1-hot es **la posición de la marca** la que indica de qué número se trata. La forma de contar NO es añadir una nueva marca, sino desplazar la marca actual una posición a la derecha
+
+Así, tenemos un **tablero** donde cada casilla representa la cuenta. La ficha es un **puntero** a la cuenta actual: Nos indica cuál es la **casilla activa**
+
+En el caso de un contador de 2 marcas, con codificación one-hot, lo que tenemos son **2 casillas** y la marca está inicialmente en la casilla izquierda, que representa el 0. Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
+
+
 
 🚧 TODO 🚧  
 
