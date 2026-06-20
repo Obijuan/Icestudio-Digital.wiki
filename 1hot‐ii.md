@@ -37,7 +37,20 @@ La **codificación 1-hot**, además, es la base para la construcción de **autó
 
 # Limitaciones del sistema unario natural
 
-🚧 TODO 🚧
+Con el **sistema unario natural**, el que hemos estado usando hasta ahora, los contadores se comportan como **barras de progreso**: van crecinedo la cantidad de marcas a media que aumenta el contador. Esta forma de representación es muy simple para los humanos, pero complica los circuitos. Presentan estos **problemas**:
+
+* El principal problema es que para conocer el valor exacto del contador, necesitamos **conocer el valor de sus N biestables**. Si miramos un biestable aislado y vemos que está a 1, podemos concluir que el número es mayor o igual a su posición, pero no sabemos el valor exacto
+* La ***señal max**, generada cuando se activa el bit de más a la derecha, tiene una **duración infinita**. Es decir, que se queda activa hasta que la reiniciemos usando un circuito de puesta a 0. Aunque puede ser útil en algunas aplicaciones, en general complica los circuitos
+* Para convertir un **contador unario** en uno que sea **módulo N** hay que añadir una **lógica de reinicio**, que aumenta la complejidad
+
+
+Los **contadores 1-hot** se comportan como un **cursor**, **puntero** o **ficha** que se mueve por el tablero, señalando el número exacto que representa. Los problemas anteriores se solucionan:
+
+* Mirando un único biestable, podemos saber si el contador ha alcanzado ese valor o no. Si está a `1` es que tiene el valor de su posición. Un valor exacto, sin incertidubre
+* La **señal max** ahora sólo dura **1 ciclo** de reloj (un tic). Es decir, que se genera un **tic** para indicar que ha ocurrido **el evento** de llegada al valor máximo. Describir los eventos mediante **tics** simplifica los circuitos, poque no hay que reiniciar las señales
+* La conversión de un **contador de N biestables** en un **contador módulo N** es **inmediata**
+
+En los próximos circuitos iremos viendo todas estas ventajas, y comprobamso cómo en general, **los contadores 1-hot son más simples** que los unarios
 
 # Codificación one-hot (1-hot)
 
