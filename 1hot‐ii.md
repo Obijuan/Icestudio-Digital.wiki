@@ -4,6 +4,9 @@
 
 # Contenido
 
+* [Ficha: Contador one-hot de 2 marcas](#ficha-contador-one-hot-de-2-marcas)  
+
+
 🚧 TODO 🚧
 
 # Ficha: Contador one-hot de 2 marcas
