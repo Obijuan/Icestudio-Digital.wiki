@@ -21,7 +21,7 @@
 
 # Descripción
 
-Este circuito es un contador que empieza en `0` y alcanza su valor máximo con `1`. Es decir, que es un contador que cuenta 0 y 1. PERO a partir del ciclo 2, al superarse su **valor máximo**, genera un **valor incorrecto**, que se mantiene hasta que se quite la alimentación al circuito
+Este circuito es **un contador** que empieza en `0` y alcanza su valor máximo con `1`. Es decir, que es un contador que cuenta 0 y 1. PERO a partir del ciclo 2, al superarse su **valor máximo**, genera un **valor incorrecto**, que se mantiene hasta que se quite la alimentación al circuito
 
 Sigue siendo un **contador unario**, pero que utiliza una **codificación diferente**, que llamamos **condificación one-hot**, y que se describe con más detalle en los apartados siguientes
 
