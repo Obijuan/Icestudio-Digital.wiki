@@ -127,15 +127,13 @@ Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **iceheart.prescaler1:2**: Bloque corazón para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
+* **Codificación 1-hot**: Representación de números unarios en los que sólo hay una marca. Esta marca es un puntero o ficha cuya posición indica el número
 
 # Enlaces
 
-🚧 TODO 🚧
-
-* [iceHeart](https://github.com/FPGAwars/iceHeart): Colección de Icestudio con generadores de señales para temporización (corazones)  
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)
 
 # Autor
 
@@ -144,13 +142,3 @@ Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-
-
-
-
-
-
-
