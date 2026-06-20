@@ -35,9 +35,13 @@ Todos los detalles de la **codificación 1-hot** están descritos en este **cuad
 
 La codificación one-hot es un **sitema unario**, donde sólo hay **1 marca**. Si bien en el sistema unario normal cada marca representa una cuenta, en la codificación 1-hot es **la posición de la marca** la que indica de qué número se trata. La forma de contar NO es añadir una nueva marca, sino desplazar la marca actual una posición a la derecha
 
-Así, tenemos un **tablero** donde cada casilla representa la cuenta. La ficha es un **puntero** a la cuenta actual: Nos indica cuál es la **casilla activa**
+Así, tenemos un **tablero** donde cada casilla representa la cuenta. En el caso de un contador de 2 marcas, con codificación one-hot, la casilla izquierda es el `0` y la casilla derecha el `1`. Recordemos esta idea: la cantidad NO la da el número de marcas, sino la posición en la que se encuentra la única marca que hay en esta codificación
 
-En el caso de un contador de 2 marcas, con codificación one-hot, lo que tenemos son **2 casillas** y la marca está inicialmente en la casilla izquierda, que representa el 0. Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-tablero.svg) 
+
+Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-cuenta.svg)  
 
 
 
