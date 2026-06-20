@@ -1,5 +1,5 @@
 # Circuito 072-1hot-ii
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90prescaler1:2) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/heart%E2%80%90prescaler1:2) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii) |
 |----|----|---| 
 
 # Contenido
