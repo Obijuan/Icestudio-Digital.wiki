@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 
+
 🚧 TODO 🚧
 
 # Ficha: Contador one-hot de 2 marcas
