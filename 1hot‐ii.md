@@ -13,6 +13,12 @@
 * [Estado del circuito](#estado-del-circuito)  
 * [Diagrama de estado](#diagrama-de-estado)  
 * [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 🚧 TODO 🚧
 
@@ -108,8 +114,50 @@ Es mismo que para el circuito [shift](https://github.com/Obijuan/Icestudio-Digit
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/cronograma-1.svg)  
 
-# TODO
+# Medición con el analizador lógico
+
+
 🚧 TODO 🚧
+
+Medimos la salida del componente **prescaler1:2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/meassure-1.png)  
+
+# Recursos
+
+🚧 TODO 🚧
+
+* Recursos consumidos cuando el valor inicial es 0:
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  3       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **iceheart.prescaler1:2**: Bloque corazón para generar una señal cuya frecuencia es la mitad que la del sistema. En el caso de la Alhambra-II, la señal generada es de **6Mhz**. Este bloque se encuentra en la [Colección iceHeart](https://github.com/FPGAwars/iceHeart)
+
+# Enlaces
+
+🚧 TODO 🚧
+
+* [iceHeart](https://github.com/FPGAwars/iceHeart): Colección de Icestudio con generadores de señales para temporización (corazones)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
+
+
 
 
 
