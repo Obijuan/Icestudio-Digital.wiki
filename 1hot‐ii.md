@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Codificación one-hot (1-hot)](#codificaci%C3%B3n-one-hot-1-hot)  
+* [Contando hasta el ciclo 1](#contando-hasta-el-ciclo-1)  
 
 
 🚧 TODO 🚧
