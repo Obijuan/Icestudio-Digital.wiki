@@ -48,12 +48,6 @@ Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
 🚧 TODO 🚧  
 
 
-
-# TODO
-
-🚧 TODO 🚧  
-En estos números sólo hay **1 marca** (por eso es unario), que se desplaza. El número lo determina **la posición de la marca**. Así, el número `0` es cuando la marca está en la posición izquierda. En el siguiente ciclo se "mueve" hacia la derecha, indicando que ahora es el `1`
-
 # TODO
 🚧 TODO 🚧
 * Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
