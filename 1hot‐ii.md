@@ -32,6 +32,12 @@ Sigue siendo un **contador unario**, pero que utiliza una **codificación difere
 
 La **codificación 1-hot** es la que nos permite pensar en los bits como si fuese **fichas** en un tablero, que se desplazan. Por eso este circuito `1hot-ii` es equivalente a [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift). En el circuito **shift** es donde se introduce esta idea de "desplazamiento" de un bit. En el circuito `1hot-ii` ahora nos centramos en usar este desplazamiento para realizar una **cuenta** desde 0 hasta 1
 
+La **codificación 1-hot**, además, es la base para la construcción de **autómatas**, con las que se implementan las **unidades de control** que gestionan las **rutas de datos**. Por esa razón este circuito, el *1hot-ii* es **muy importante**
+
+# Limitaciones del sistema unario natural
+
+🚧 TODO 🚧
+
 # Codificación one-hot (1-hot)
 
 Todos los detalles de la **codificación 1-hot** están descritos en este **cuaderno técnico**: [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario). Se recomienda leer el apartado [Codificación one-hot](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot) para entender los fundamentos en profundidad. En esta sección sólo nos centraremos en las **ideas principales**
@@ -82,13 +88,10 @@ El estado del circuito está definido por sus **2 biestables**. En total este ci
 
 El estado final es el de overflow, donde permanece **indefinidamente** hasta que se quite la alimentación
 
-🚧 TODO 🚧  
-
-
 # TODO
 🚧 TODO 🚧
 * Contar limitaciones de los unarios
-* El sistema onehot es la base para la construcción de autómatas
+
 
 
 
