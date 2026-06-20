@@ -20,8 +20,6 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-🚧 TODO 🚧
-
 # Ficha: Contador one-hot de 2 marcas
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-ii.svg)  
