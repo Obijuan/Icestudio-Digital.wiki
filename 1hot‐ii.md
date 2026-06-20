@@ -91,7 +91,7 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # TODO
 🚧 TODO 🚧
-* Contar limitaciones de los unarios
+
 
 
 
