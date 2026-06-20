@@ -1,4 +1,3 @@
-- [ ] 1hot-ii. Contar las limitaciones de los unarios tal vez
 - [ ] 1hot-iii
 - [ ] 1hot-n
 - [ ] 1hot-ii-timer. La señal max es siempre un pulso. ¡Nuestro primer evento!
