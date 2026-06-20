@@ -31,12 +31,13 @@ La **codificación 1-hot** es la que nos permite pensar en los bits como si fues
 
 # Codificación one-hot (1-hot)
 
+🚧 TODO 🚧  
 
 
 
+# TODO
 
-
-🚧 TODO 🚧
+🚧 TODO 🚧  
 En estos números sólo hay **1 marca** (por eso es unario), que se desplaza. El número lo determina **la posición de la marca**. Así, el número `0` es cuando la marca está en la posición izquierda. En el siguiente ciclo se "mueve" hacia la derecha, indicando que ahora es el `1`
 
 # TODO
