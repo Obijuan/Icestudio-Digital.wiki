@@ -84,7 +84,6 @@ El estado del circuito está definido por sus **2 biestables**. En total este ci
 
 # TODO
 🚧 TODO 🚧
-* Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
 * Contar limitaciones de los unarios
 * El sistema onehot es la base para la construcción de autómatas
 
