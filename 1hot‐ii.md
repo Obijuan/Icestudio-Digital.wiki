@@ -8,8 +8,6 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 
-
-
 🚧 TODO 🚧
 
 # Ficha: Contador one-hot de 2 marcas
@@ -23,11 +21,23 @@
 
 # Descripción
 
+Este circuito es un contador que empieza en `0` y alcanza su valor máximo con `1`. Es decir, que es un contador que cuenta 0 y 1. PERO a partir del ciclo 2, al superarse su **valor máximo**, genera un **valor incorrecto**, que se mantiene hasta que se quite la alimentación al circuito
+
+Sigue siendo un **contador unario**, pero que utiliza una **codificación diferente**, que llamamos **condificación one-hot**, y que se describe con más detalle en los apartados siguientes
+
+La **codificación 1-hot** es la que nos permite pensar en los bits como si fuese **fichas** en un tablero, que se desplazan. Por eso este circuito `1hot-ii` es equivalente a [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift). En el circuito **shift** es donde se introduce esta idea de "desplazamiento" de un bit. En el circuito `1hot-ii` ahora nos centramos en usar este desplazamiento para realizar una **cuenta** desde 0 hasta 1
+
+
+
+
+
+
+
 🚧 TODO 🚧
+En estos números sólo hay **1 marca** (por eso es unario), que se desplaza. El número lo determina **la posición de la marca**. Así, el número `0` es cuando la marca está en la posición izquierda. En el siguiente ciclo se "mueve" hacia la derecha, indicando que ahora es el `1`
 
 # TODO
 🚧 TODO 🚧
-* Equivalente al circuito shift: https://github.com/Obijuan/Icestudio-Digital/wiki/shift  
 * Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
 * Cada marca es un tic
 * Contar limitaciones de los unarios
