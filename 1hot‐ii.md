@@ -17,6 +17,9 @@
 
 # Descargas
 
+* **Circuito Icestudio**: [1hot-ii.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii/1hot-ii.ice?raw=true)  
+* **Ficha circuito**: ([SVG](1hot-ii.ice?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/heart-prescaler1_2.png?raw=true))  
+
 🚧 TODO 🚧
 
 # TODO
