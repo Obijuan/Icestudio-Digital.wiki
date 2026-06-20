@@ -5,6 +5,13 @@
 # Contenido
 
 🚧 TODO 🚧
+
+# Ficha: Contador one-hot de 2 marcas
+
+🚧 TODO 🚧
+
+# TODO
+🚧 TODO 🚧
 * Equivalente al circuito shift: https://github.com/Obijuan/Icestudio-Digital/wiki/shift  
 * Contador one-hot de 2 marcas. Cuenta hasta 1:  10, 01. El numero con el 1 a la izquierda es el '0'
 * Cada marca es un tic
