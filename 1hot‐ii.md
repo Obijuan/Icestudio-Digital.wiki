@@ -128,6 +128,8 @@ Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/
 # Conceptos nuevos
 
 * **Codificación 1-hot**: Representación de números unarios en los que sólo hay una marca. Esta marca es un puntero o ficha cuya posición indica el número
+* Este circuito es la base de los contadores 1hot
+* Este circuito es la base del pensamiento espacial y de los autómatas
 
 # Enlaces
 
