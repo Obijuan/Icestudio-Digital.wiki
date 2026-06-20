@@ -12,7 +12,7 @@
 * [Contando hasta el ciclo 1](#contando-hasta-el-ciclo-1)  
 * [Estado del circuito](#estado-del-circuito)  
 * [Diagrama de estado](#diagrama-de-estado)  
-
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧
 
@@ -101,6 +101,14 @@ El estado del circuito está definido por sus **2 biestables**. En total este ci
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/diagrama-estado.svg)  
 
 El estado final es el de overflow, donde permanece **indefinidamente** hasta que se quite la alimentación
+
+# Cronograma
+
+🚧 TODO 🚧
+
+Es mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini), con valor inicial 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/cronograma.svg)  
 
 # TODO
 🚧 TODO 🚧
