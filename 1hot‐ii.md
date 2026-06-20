@@ -43,6 +43,11 @@ Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-cuenta.svg)  
 
+La **regla fundamental** de la codificación 1-hot es que **siempre hay una unica marca**. En el símil del tablero, significa que siempre tiene que haber una ficha (y sólo una!!). Dicho de otra manera: un **tablero vacío** es un **Número NO válido** en esta codificación
+
+Esto dota a la codificación 1-hot de una propiedad: tenemos la manera de indicar que un valor es **inválido**. Por ejemplo poniendo todos los biestables a 0
+
+Para el caso del contador de 2 marcas (2 casillas), los valores correctos son 10 y 01, que se corresponden respectivamente con las cuentas `0` y `1`. Sin embargo el valor `00` **es incorrecto**
 
 
 🚧 TODO 🚧  
@@ -54,7 +59,6 @@ Para contar hasta '1' basta con mover la ficha una posición hacia la derecha
 * Cada marca es un tic
 * Contar limitaciones de los unarios
 * Numero válido: Sólo un bit activo cada vez
-* El caso 00 NO es un número válido en one-hot. Se usa para indicar que algo direrente a un número, como: cuenta finalizada, estado inicial...
 * El sistema onehot es la base para la construcción de autómatas
 * https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario#codificaci%C3%B3n-one-hot
 
