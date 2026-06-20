@@ -5,6 +5,8 @@
 # Contenido
 
 * [Ficha: Contador one-hot de 2 marcas](#ficha-contador-one-hot-de-2-marcas)  
+* [Descargas](#descargas)  
+
 
 
 🚧 TODO 🚧
@@ -12,6 +14,8 @@
 # Ficha: Contador one-hot de 2 marcas
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/1hot-ii.svg)  
+
+# Descargas
 
 🚧 TODO 🚧
 
