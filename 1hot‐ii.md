@@ -114,23 +114,16 @@ Es mismo que para el circuito [shift](https://github.com/Obijuan/Icestudio-Digit
 
 # Medición con el analizador lógico
 
+Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
 
-🚧 TODO 🚧
-
-Medimos la salida del componente **prescaler1:2**, con su valor inicial por defecto (0), en la tarjeta **Alhambra-II**. Es el mismo que para el circuito [prescaler1:2-ini](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90prescaler1:2%E2%80%90ini). Es necesario generar la señal **time0** para medir desde el **Bit-bang**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/meassure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/meassure.png)  
 
 # Recursos
 
-🚧 TODO 🚧
-
-* Recursos consumidos cuando el valor inicial es 0:
-
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  3       |  7680  | Celdas lógicas |
-|  IO      |  2       |  256   | Bloques de E/S |
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
