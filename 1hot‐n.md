@@ -10,6 +10,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Circuito TicN](#circuito-tic-n)  
+* [Midiendo el tiempo](#midiendo-el-tiempo)  
 
 
 🚧 TODO 🚧
@@ -67,6 +68,17 @@ El circuito **Tic-N** es un circuito que **cuenta** ciclos usando codificación 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/Tic-N.svg)  
 
 El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N-1 ciclos**
+
+# Midiendo el tiempo
+
+La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N-1**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
+
+$$D = (N-1).T = \frac{N-1}{F_{sys}}$$
+
+Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
+
+Esta fórmula es muy **importante** porque nos permite determinar **cuántos biestables** necesitamos para esperar un tiempo **D**, o a la inversa, conocer cuánto tiempo tarda un contador de **N biestables**
+
 
 🚧 TODO 🚧
 
