@@ -10,8 +10,13 @@
 * [Contando hasta el ciclo 2](#contando-hasta-el-ciclo-2)  
 * [Estado del circuito](#estado-del-circuito)  
 * [Diagrama de estado](#diagrama-de-estado)  
-
-🚧 TODO 🚧
+* [Cronograma](#cronograma)  
+* [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
+* [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos)  
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 # Ficha: Contador one-hot de 3 marcas
 
@@ -70,5 +75,53 @@ El estado del circuito está definido por sus **3 biestables**. En total este ci
 
 El estado final es el de overflow, donde permanece **indefinidamente** hasta que se quite la alimentación
 
+# Cronograma
+
 🚧 TODO 🚧
+
+Es mismo que para el circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/cronograma-1.svg)  
+
+# Medición con el analizador lógico
+
+🚧 TODO 🚧
+
+Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/meassure.png)  
+
+# Recursos
+
+🚧 TODO 🚧
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  5       |  7680  | Celdas lógicas |
+|  IO      |  3       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+🚧 TODO 🚧
+
+* **Codificación 1-hot**: Representación de números unarios en los que sólo hay una marca. Esta marca es un puntero o ficha cuya posición indica el número
+* **Contador 1-hot**: Un circuito que cuenta ciclos utilizando la codificación 1-hot
+* Este circuito es la base del **pensamiento espacial** y de los **autómatas**
+
+# Enlaces
+
+🚧 TODO 🚧
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [CT18: Fundamentos. Sistema Unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
 
