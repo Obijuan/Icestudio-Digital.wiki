@@ -9,7 +9,7 @@
 * [Contando hasta el ciclo N-1](#contando-hasta-el-ciclo-n-1)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
-* [Circuito TicN](#circuito-ticn)  
+* [Circuito TicN](#circuito-tic-n)  
 
 
 🚧 TODO 🚧
