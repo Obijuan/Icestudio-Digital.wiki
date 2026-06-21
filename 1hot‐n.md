@@ -3,3 +3,26 @@
 |----|----|---| 
 
 # Contenido
+
+* [Descripción](#descripci%C3%B3n)  
+
+🚧 TODO 🚧
+
+# Ficha: Contador one-hot de N biestables
+
+https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/1hot-n.svg
+
+🚧 TODO 🚧
+
+# Descargas
+
+🚧 TODO 🚧
+
+* **Circuito Icestudio**: [1hot-iii.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-iii/1hot-iii.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-iii/1hot-iii.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/1hot-iii.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/1hot-iii.png?raw=true))  
+
+# Descripción
+
+🚧 TODO 🚧
+
+
