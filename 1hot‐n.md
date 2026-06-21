@@ -9,6 +9,8 @@
 * [Contando hasta el ciclo N-1](#contando-hasta-el-ciclo-n-1)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Circuito TicN](#circuito-ticn)  
+
 
 🚧 TODO 🚧
 
@@ -57,6 +59,16 @@ A partir del ciclo N, el estado siempre es `000...0`, que se corresponde con el 
 Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **1hot-n**, lo que se obtiene es la función **tic-N**: Un pulso mínimo en el **ciclo N-1**. La salida del resot de biestables también devuelve un Tic, que indica el ciclo actual. Así, la salida de $B_0$ es un tic en el ciclo 0, la de $B_1$ en el 1... y la $B_{N-1}$ en el ciclo N-1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/cronograma.svg) 
+
+# Circuito Tic-N
+
+El circuito **Tic-N** es un circuito que **cuenta** ciclos usando codificación 1-hot y que devuelve un tic cuando se ha alcanzado su valor máximo en el **ciclo N-1**
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/STEP-N.svg)  
+
+El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N ciclos**
 
 🚧 TODO 🚧
 
