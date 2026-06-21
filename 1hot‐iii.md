@@ -8,6 +8,8 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo 2](#contando-hasta-el-ciclo-2)  
+* [Estado del circuito](#estado-del-circuito)  
+* [Diagrama de estado](#diagrama-de-estado)  
 
 🚧 TODO 🚧
 
@@ -52,8 +54,21 @@ El circuito tiene 3 biestables, que representan las 3 casillas del tablero. La c
 
 La salida de estos biestables está conectada a los LEDs 2, 1 y 0 respectivamente. Si pudiésemos ver el funcionamiento del circuito a cámara lenta, veríamos cómo en estos LEDs aparece la cuenta 1-hot, en la que el LED de la izquierda avanza hacia la derecha hasta que sale fuera y el contador entra en overflow
 
-En esta animación veríamos esta cuenta:
+En esta **animación** veríamos esta cuenta:
 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/cuenta-2.gif)  
+
+# Estado del circuito
+
+El estado del circuito está definido por sus **2 biestables**. En total este circuito puede tener 2²=4 estados, pero de ellos sólo 2 son válidos. Los que se corresponden a los valores `10` y `01`. El estado `00` es el que indica overflow, y el `11` nunca puede ocurrir en este circuito
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/estado.svg)  
+
+# Diagrama de estado
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/diagrama-estado.svg)  
+
+El estado final es el de overflow, donde permanece **indefinidamente** hasta que se quite la alimentación
 
 🚧 TODO 🚧
 
