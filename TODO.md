@@ -1,4 +1,3 @@
-- [ ] 1hot-iii
 - [ ] 1hot-n
 - [ ] 1hot-ii-timer. La señal max es siempre un pulso. ¡Nuestro primer evento!
 - [ ] 1hot-iii-timer
