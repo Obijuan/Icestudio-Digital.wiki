@@ -81,11 +81,7 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
-
-Es similar al del circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/meassure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/measure.png)  
 
 # Recursos
 
