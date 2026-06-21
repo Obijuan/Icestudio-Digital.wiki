@@ -6,6 +6,7 @@
 
 * [Ficha: Contador one-hot de N biestables](#ficha-contador-one-hot-de-n-biestables)  
 * [Descripción](#descripci%C3%B3n)  
+* [Contando hasta el ciclo N-1](#contando-hasta-el-ciclo-n-1)  
 
 🚧 TODO 🚧
 
