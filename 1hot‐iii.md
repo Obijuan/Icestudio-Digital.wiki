@@ -60,9 +60,11 @@ En esta **animación** veríamos esta cuenta:
 
 # Estado del circuito
 
-El estado del circuito está definido por sus **2 biestables**. En total este circuito puede tener 2²=4 estados, pero de ellos sólo 2 son válidos. Los que se corresponden a los valores `10` y `01`. El estado `00` es el que indica overflow, y el `11` nunca puede ocurrir en este circuito
+🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/estado.svg)  
+El estado del circuito está definido por sus **3 biestables**. En total este circuito puede tener 2³=8 estados, pero de ellos sólo 3 son válidos. Los que se corresponden a los valores `100`, `010` y `001`. El estado `000` es el que indica overflow
+
+![]()  
 
 # Diagrama de estado
 
