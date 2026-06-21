@@ -64,11 +64,9 @@ Cuando tomamos la salida del último biestable (el del extremo derecho) del circ
 
 El circuito **Tic-N** es un circuito que **cuenta** ciclos usando codificación 1-hot y que devuelve un tic cuando se ha alcanzado su valor máximo en el **ciclo N-1**
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/Tic-N.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/STEP-N.svg)  
-
-El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N ciclos**
+El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N-1 ciclos**
 
 🚧 TODO 🚧
 
