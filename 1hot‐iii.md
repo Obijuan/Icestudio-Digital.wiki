@@ -66,9 +66,7 @@ El estado del circuito está definido por sus **3 biestables**. En total este ci
 
 # Diagrama de estado
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/diagrama-estado.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/diagrama-estado.svg)  
 
 El estado final es el de overflow, donde permanece **indefinidamente** hasta que se quite la alimentación
 
