@@ -7,6 +7,8 @@
 * [Ficha: Contador one-hot de N biestables](#ficha-contador-one-hot-de-n-biestables)  
 * [Descripción](#descripci%C3%B3n)  
 * [Contando hasta el ciclo N-1](#contando-hasta-el-ciclo-n-1)  
+* [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧
 
@@ -42,6 +44,24 @@ En esta **animación** veríamos esta cuenta:
 
 Observamos cómo se produce la cuenta 1-hot. En cada ciclo la marca se desplaza una posición a la derecha, hasta que en el ciclo N-1 llega al biestable N. En el ciclo N y siguientes el contador entra en overflow
 
+# Diagrama de estados
+
+🚧 TODO 🚧
+
+Este es el **diagrama de estado** del circuito **unary-n**. El estado inicial es `000...0` (Hay N `0`s, que representa la cuenta 0 (ciclo 0)  
+Es una generalización de los diagramas que hemos visto en los circuitos [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) y [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/diagrama-estados.svg)  
+
+A partir del ciclo N, el estado siempre es `111...1`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+
+# Cronograma
+
+🚧 TODO 🚧
+
+Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **unary-n**, lo que se obtiene es la función **step-N**: Un escalón en el **ciclo N**. Esta es la señal que se utiliza como **arranque** o inicialización de otros circuitos
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cronograma.svg) 
 
 🚧 TODO 🚧
 
