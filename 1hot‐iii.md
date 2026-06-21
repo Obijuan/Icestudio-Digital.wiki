@@ -60,13 +60,13 @@ En esta **animación** veríamos esta cuenta:
 
 # Estado del circuito
 
-🚧 TODO 🚧
-
 El estado del circuito está definido por sus **3 biestables**. En total este circuito puede tener 2³=8 estados, pero de ellos sólo 3 son válidos. Los que se corresponden a los valores `100`, `010` y `001`. El estado `000` es el que indica overflow
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/estado.svg)  
 
 # Diagrama de estado
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/diagrama-estado.svg)  
 
