@@ -48,7 +48,11 @@ La salida del Biestable B0 es la **señal MAX**, que ya conocemos. Indica que el
 
 El circuito tiene 3 biestables, que representan las 3 casillas del tablero. La casilla izquierda es la cuenta 0 y la derecha la cuenta 2. En esta figura se representa la evolución del estado a medida que transcurren los ciclos
 
-(Todo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/cuenta-1.svg)  
+
+La salida de estos biestables está conectada a los LEDs 2, 1 y 0 respectivamente. Si pudiésemos ver el funcionamiento del circuito a cámara lenta, veríamos cómo en estos LEDs aparece la cuenta 1-hot, en la que el LED de la izquierda avanza hacia la derecha hasta que sale fuera y el contador entra en overflow
+
+En esta animación veríamos esta cuenta:
 
 
 🚧 TODO 🚧
