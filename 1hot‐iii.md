@@ -85,12 +85,10 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # Recursos
 
-🚧 TODO 🚧
-
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  5       |  7680  | Celdas lógicas |
-|  IO      |  3       |  256   | Bloques de E/S |
+|  LC      |  6       |  7680  | Celdas lógicas |
+|  IO      |  4       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
