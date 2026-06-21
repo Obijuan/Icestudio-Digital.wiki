@@ -86,8 +86,6 @@ Esta fórmula es muy **importante** porque nos permite determinar **cuántos bie
 
 # Caso de estudio: Contador unario de 13 Biestables
 
-🚧 TODO 🚧
-
 Vamos a estudiar el caso particular de **un contador 1hot** de **13 biestables D** del sistema. Como tiene 13 biestables (N=13), nos permite contar hasta el ciclo 12 (N-1). Aplicando la fórmula anterior, podemos calcular la duración de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 13 biestables escribimos que $N=13$
 
 Sustituyendo en la fórmula tenemos que:
