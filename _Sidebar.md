@@ -100,6 +100,7 @@
 ### Contador one-hot
 072. [1hot-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii)🔵  
 073. [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii)  
+074. [1hot-n](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n)🚧  
 
 🚧 TODO 🚧
 
