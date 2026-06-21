@@ -11,7 +11,7 @@
 
 # Ficha: Contador one-hot de N biestables
 
-https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/1hot-n.svg
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/1hot-n.svg)  
 
 # Descargas
 
