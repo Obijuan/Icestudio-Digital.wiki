@@ -46,14 +46,11 @@ Observamos cómo se produce la cuenta 1-hot. En cada ciclo la marca se desplaza 
 
 # Diagrama de estados
 
-🚧 TODO 🚧
+Este es el **diagrama de estado** del circuito **1hot-n**. El estado inicial es `100...0` (que representa la cuenta 0 (ciclo 0)  
 
-Este es el **diagrama de estado** del circuito **unary-n**. El estado inicial es `000...0` (Hay N `0`s, que representa la cuenta 0 (ciclo 0)  
-Es una generalización de los diagramas que hemos visto en los circuitos [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii) y [unary-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90iii)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/diagrama-estados.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/diagrama-estados.svg)  
-
-A partir del ciclo N, el estado siempre es `111...1`, y no se producen más cambios: Ya no hay movimiento de marcas en el tablero 
+A partir del ciclo N, el estado siempre es `000...0`, que se corresponde con el **overflow**, y no se producen más cambios: Ya no hay movimiento de la marca en el tablero 
 
 # Cronograma
 
