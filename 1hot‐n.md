@@ -56,9 +56,9 @@ A partir del ciclo N, el estado siempre es `000...0`, que se corresponde con el 
 
 🚧 TODO 🚧
 
-Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **unary-n**, lo que se obtiene es la función **step-N**: Un escalón en el **ciclo N**. Esta es la señal que se utiliza como **arranque** o inicialización de otros circuitos
+Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **1hot-n**, lo que se obtiene es la función **tic-N**: Un pulso mínimo en el **ciclo N-1**
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cronograma.svg) 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/cronograma.svg) 
 
 🚧 TODO 🚧
 
