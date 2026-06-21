@@ -88,15 +88,17 @@ Esta fórmula es muy **importante** porque nos permite determinar **cuántos bie
 
 🚧 TODO 🚧
 
-Vamos a estudiar el caso particular de **un contador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la duración de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables escribimos que $N=12$
+Vamos a estudiar el caso particular de **un contador 1hot** de **13 biestables D** del sistema. Como tiene 13 biestables (N=13), nos permite contar hasta el ciclo 12 (N-1). Aplicando la fórmula anterior, podemos calcular la duración de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 13 biestables escribimos que $N=13$
 
 Sustituyendo en la fórmula tenemos que:
 
-$$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
+$$D = \frac{N-1}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
-Este circuito empieza a contar en el ciclo 0 y enciendo los leds en los siguientes ciclos. El último LED (D0) se activa con la señal MAX, cuando han transcurrido exactamente **1µs** (un micro-segundo)
+Este circuito empieza a contar en el ciclo 0 y se emite un tic por el LED (D0) cuando se activa la señal max, es decir, cuando ha transcurrido exactamente **1µs** (un micro-segundo)
 
-Este es el primer circuito con el que podemos medir este tiempo de 1µs. Esta es la pinta que tiene en **Icestudio**:
+Esta es la pinta que tiene en **Icestudio**:
+
+🚧 TODO 🚧
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
 
