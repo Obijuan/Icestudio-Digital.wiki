@@ -46,6 +46,9 @@ La salida del Biestable B0 es la **señal MAX**, que ya conocemos. Indica que el
 
 # Contando hasta el ciclo 2
 
+El circuito tiene 3 biestables, que representan las 3 casillas del tablero. La casilla izquierda es la cuenta 0 y la derecha la cuenta 2. En esta figura se representa la evolución del estado a medida que transcurren los ciclos
+
+(Todo)  
 
 
 🚧 TODO 🚧
