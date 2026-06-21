@@ -77,11 +77,7 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # Cronograma
 
-🚧 TODO 🚧
-
-Es mismo que para el circuito [shift](https://github.com/Obijuan/Icestudio-Digital/wiki/shift)
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii/cronograma-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii/cronograma-1.svg)  
 
 # Medición con el analizador lógico
 
