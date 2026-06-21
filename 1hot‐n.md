@@ -96,17 +96,17 @@ Este circuito empieza a contar en el ciclo 0 y se emite un tic por el LED (D0) c
 
 Esta es la pinta que tiene en **Icestudio**:
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/1hot-13.png)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/unary-12-1.png)  
+Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para detectar el **Bit-Bang** y el **reloj**
 
-Para comprobar su funcionamiento realizamos las **mediciones** con el **analizador lógico**. Incluimos las señales de **time0**, para deterctar el **Bit-Bang** y el **reloj**
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/measure.png)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/measure-1.png)  
-
-Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **step-12** está a `0` durante **1µs** (En la captura del analizador la señal se llama s_1us)  
+Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 12**. Midiendo el tiempo con el propio analizador vemos que efectivamente la señal **D** está a `0` durante **1µs** 
 
 # Recursos
+
+🚧 TODO 🚧
 
 En cada celda lógica hay un biestable D. Por tanto para implementar un contador unario de N biestables necesitamos al menos **N celdas lógicas**. Debido a la inclusión de la constante `1`, necesitamos un bloque adicional, porque lo que, de manera general (y aproximada) el número celdas lógicas utilizadas por un contador unario de N marcas es de **N+1**
 
