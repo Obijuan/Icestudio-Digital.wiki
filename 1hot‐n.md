@@ -29,6 +29,7 @@ Con este esquema podemos construir **cualquier** contador 1-hot, de cualquier n�
 
 Como tenemos **N biestables**, hay **N casillas** por donde la marca se puede desplazar. Dado que en el biestable de la izquierda debe haber una marca inicial, este contador sólo puede **contar hasta N-1**. En esta figura se representa la evolución del estado a medida que transcurren los ciclos. En vez de los valores `1` y `0` se utiliza la marca 🟢️ y su ausencia
 
+Los biestables los numeramos empezando por el de la izquierda, que es el N-1, hasta el de la derecha, que es el 0
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/cuenta-1.svg)  
 
