@@ -7,6 +7,7 @@
 * [Ficha: Contador 1-hot de 3 marcas](#ficha-contador-one-hot-de-3-marcas)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Contando hasta el ciclo 2](#contando-hasta-el-ciclo-2)  
 
 🚧 TODO 🚧
 
