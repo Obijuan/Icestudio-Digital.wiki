@@ -4,6 +4,7 @@
 
 # Contenido
 
+* [Ficha: Contador one-hot de N biestables](#ficha-contador-one-hot-de-n-biestables)  
 * [Descripción](#descripci%C3%B3n)  
 
 🚧 TODO 🚧
@@ -11,8 +12,6 @@
 # Ficha: Contador one-hot de N biestables
 
 https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/1hot-n.svg
-
-🚧 TODO 🚧
 
 # Descargas
 
