@@ -38,13 +38,10 @@ Las salidas de los biestable están conectados a LEDs. Si pudiésemos ver el fun
 
 En esta **animación** veríamos esta cuenta:
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/cuenta-2.gif)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n/cuenta-2.gif)  
+Observamos cómo se produce la cuenta 1-hot. En cada ciclo la marca se desplaza una posición a la derecha, hasta que en el ciclo N-1 llega al biestable N. En el ciclo N y siguientes el contador entra en overflow
 
-Observamos cómo se produce la cuenta unaria. En cada ciclo aparece una marca nueva, hasta que en el ciclo N se genera la marca N, y se enciende el LED. En los ciclos sucesivos el LED permanece encendido
-
-Mirando el LED0 sabemos cuánto se ha alcanzado el final de la cuenta, y por tanto sabemos cuánto tiempo ha pasado desde el inicio del circuito. ¡Lo que tenemos es un cronómetro unario!
 
 🚧 TODO 🚧
 
