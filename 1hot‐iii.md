@@ -21,5 +21,31 @@
 
 # Descripción
 
+Contador **1-hot** de **3 marcas**, que se incrementa en cada ciclo. Comienza en el ciclo 0, alcanza su valor máximo en el ciclo 2 y luego entra en **overflow** (Valores inválidos)
+
+* **Ciclo 0**: 🟢️▪️▪️ (100)
+* **Ciclo 1**: ▪️🟢️▪️ (010)
+* **Ciclo 2**: ▪️▪️🟢️ (001) Valor máximo
+* **Ciclo 3**: ▪️▪️▪️ (000) Overflow
+* **Ciclo 4**: ▪️▪️▪️ (000) Overflow
+
+El circuito tiene **3 biestables**, una para cada "casilla" por donde se mueve la marca. En esta tabla se muestra la evolución del estado
+
+| Biestable B2 | Bietable B1 | Biestable B0 | Descripción |
+|--------------|-------------|--------------|-------------|
+|  1           | 0           |  0           | Estado inicial. Cuenta a 0 |
+|  0           | 1           |  0           | Desplazamiento a la derecha. Cuenta a 1 |
+|  0           | 0           |  1           | Desplazamiento a la derecha. Cuenta a 2. Valor máximo alcanzado |
+|  0           | 0           |  0           | Tablero vacío. Overflow. Valor inválido. Etado final |
+|  0           | 0           |  0           | ... |
+
+El contador alcanza su **valor máximo** en el **ciclo 2**, con el valor `001`. A partir del siguiente ciclo la ficha sale del tablero, por lo que el tablero queda vacío y ya no hay más desplazamientos. Es un valor erróneo, que en este caso indica que el contador ha hecho **overflow**. Permanece en este estado indefinidamente, hasta que se quite la alimentación
+
+La salida del Biestable B0 es la **señal MAX**, que ya conocemos. Indica que el contador ha llegado a su valor máximo. Es un **tic** para indicar el evento de **cuenta máxima alcanzada**
+
+# Contando hasta el ciclo 2
+
+
+
 🚧 TODO 🚧
 
