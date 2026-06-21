@@ -92,15 +92,9 @@ El estado final es el de overflow, donde permanece **indefinidamente** hasta que
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Codificación 1-hot**: Representación de números unarios en los que sólo hay una marca. Esta marca es un puntero o ficha cuya posición indica el número
-* **Contador 1-hot**: Un circuito que cuenta ciclos utilizando la codificación 1-hot
-* Este circuito es la base del **pensamiento espacial** y de los **autómatas**
+No hay conceptos nuevos en este circuito. Es una extensión del contador unario de 2 marcas
 
 # Enlaces
-
-🚧 TODO 🚧
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
