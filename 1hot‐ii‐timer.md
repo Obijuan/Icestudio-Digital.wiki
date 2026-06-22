@@ -4,3 +4,7 @@
 
 # Contenido
 
+🚧 TODO 🚧
+* Temporizador 1hot de 2 biestables
+  * Cuenta hasta 1, y avisa por max
+  * Entra en overflow
