@@ -123,46 +123,32 @@ Aproximadamente podemos medir un tiempo similar al del circuito [unario-n](https
 
 # Problemas a resolver
 
-🚧 TODO 🚧
+Utilizar contadores 1-hot en vez de los unario nos permite tener circuitos más simplificados y el poder usar el "pensamiento espacial" basado en la abstracción del **tablero** y **las fichas**. Con esta nueva abstración podemos abordar problemas más complejos
 
-Ya sabemos hacer circuitos para **contar**. Y más concretamente para contar **ciclos**. PERO nos encontramos con la limitación de que sólo podemos contar hasta **7680**, que en tiempo es igual a 640µs
+Sin embargo, los contadores 1-hot no aportan soluciones directas a los problemas presentados con el circuito [unario-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary‐n):
 
-Además, esta cuenta se realiz **una única vez**, comenzando en el **Bit-Bang**. Pero una vez alcanzado el valor máximo, ya NO PODEMOS VOLVER A CONTAR
-
-Así que nos surgen los siguientes **PROBLEMAS**:
-
-* **Problema de la cuenta única**:  ¿Cómo hacer para que una cuenta se pueda repetir más de una vez?
 * **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
+  * **Problema del tiempo relativo**: ¿Cómo podemos medir un intervalo de tiempo? (y no sólo absoluto, desde el Bit-Bang)
+  * **Problema del tiempo máximo**: ¿Cómo podemos hacer para medir un tiempo mayor a 640µs?
 
-Son problemas generales, pero de momento como lo único que sabemos es **contar tiempo**, estos problemas los aplicamos a la medida del tiempo, y los podemos reformular de la siguiente manera:
-
-* **Problema del tiempo relativo**: ¿Cómo podemos medir un intervalo de tiempo? (y no sólo absoluto, desde el Bit-Bang)
-* **Problema del tiempo máximo**: ¿Cómo podemos hacer para medir un tiempo mayor a 640µs?
-
-Añadimos, además, otros problemas importantes:
-
+Gracias a la nueva abstracción del pensamiento espacial tablero-ficha, la codificación 1hot nos permitirá abordar estos problemas:
 * **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?. Su comportamiento es capturar el dato de la entrada en cada ciclo del sistema...
 * **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
 * **Problema de la alta velocidad**: ¿Cómo hacer circuitos que funcionen más lentamente para que los humanos podamos ver su evolución?
 
-Y de manera **más concreta**, nos podemos hacer las siguientes preguntas (son aplicación de lo anterior):
+Como ya vimos, estos problemas generales conducen a estos más concretos:
 
 * **Problema del segundo**: ¿Cómo podemos medir un intervalo de tiempo de 1 segundo?
 * **Problema de la señal de 1Hz**: ¿Cómo podemos generar una señal de frecuencia 1Hz? (Periodo total de 1 segundos. Medio seugundo a nivel alto y medio a nivel bajo, que se repita indefinidamente)
 
-Si hacemos un cálculo rápido para entender el **problema del segundo**, con lo que sabemos ahora, tendríamos que utilizar **12 millones de Biestables D** para construir un contador unario que active una señal al cabo de 1 segundo
+Aunque usamos la codificación 1hot, estos contadores siguen siendo unarios. Y por ello siguen teniendo la limitación de NO ESCALAR: se necesitan muchísimos biestables para realizar cuentas grandes
 
-Estos problemas aparecen porque **la cuenta unaria es muy limitada**. Es muy sencilla y fácil de implementar, pero tiene esta **limitación** de que **NO ESCALA**. Se necesitan muchísimos biestables para realizar cuentas grandes. Aunque el sistema unario lo seguiremos usando, por su simplicidad, necesitamos nuevas ideas para superar estas limitaciones
+Pero esta codificación nos va a permitir desarrollar los primeros **autómatas** con los que abordar los problemas anteriores, y seguir creciendo en complejidad
 
 # Conceptos nuevos
 
-Al **generalizar** el contador unario de 2 y 3 marcas, nos encontramos con que ***aparecen problemas nuevos**, que de momento no podemos resolver con lo que tenemos:
-
-* **Problema de la cuenta única**:  ¿Cómo hacer para que una cuenta se pueda repetir más de una vez?
-* **Problema de la cuenta máxima**: ¿Cómo hacer para aumentar nuestra cuenta?
-* **Problema del almacenamiento persistente**: ¿Cómo podemos hacer para que un biestble almacena la misma información durante más de un ciclo?
-* **Problema de la cuenta de eventos**: ¿Cómo podemos contar otras cosas que no sea ciclos?
-* **Problema de la alta velocidad**: ¿Cómo hacer circuitos que funcionen más lentamente para que los humanos podamos ver su evolución?
+* **Contador 1hot de N biestables**: Contador de N biestables (N casillas) en el que la ficha se desplaza de izquierda a derecha, avanzando un biestable en cada ciclo. Esta es la base del pensamiento espacial
+* **Pensamiento espacial**: Diseñar circuitos basados en la idea de que hay una única ficha (bit a 1) desplazándose por las casillas del circuito (biestables D). Según en la casilla donde se encuentre la ficha, el circuito tiene un comportamiento u otro, realizando diferentes acciones
 
 # Enlaces
 
@@ -177,9 +163,3 @@ Al **generalizar** el contador unario de 2 y 3 marcas, nos encontramos con que *
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
-🚧 TODO 🚧
-
-
