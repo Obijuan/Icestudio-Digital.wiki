@@ -76,7 +76,7 @@ El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en 
 
 # Midiendo el tiempo
 
-La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N-1**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
+La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N-1**. Pero si lo medimos en segundos, la duración **D** es de:
 
 $$D = (N-1).T = \frac{N-1}{F_{sys}}$$
 
