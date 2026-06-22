@@ -72,7 +72,7 @@ El circuito **Tic-N** es un circuito que **cuenta** ciclos usando codificación 
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/Tic-N.svg)  
 
-El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representanmos mediante **D**. Es un tiempo igual a **N-1 ciclos**
+El tiempo que está la señal a nivel bajo, que es el mismo tiempo que tarda en activarse, lo representamos mediante **D**. Es un tiempo igual a **N-1 ciclos**
 
 # Midiendo el tiempo
 
