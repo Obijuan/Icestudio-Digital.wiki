@@ -62,7 +62,7 @@ A partir del ciclo N, el estado siempre es `000...0`, que se corresponde con el 
 
 # Cronograma
 
-Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **1hot-n**, lo que se obtiene es la función **tic-N**: Un pulso mínimo en el **ciclo N-1**. La salida del resot de biestables también devuelve un Tic, que indica el ciclo actual. Así, la salida de $B_0$ es un tic en el ciclo 0, la de $B_1$ en el 1... y la $B_{N-1}$ en el ciclo N-1
+Cuando tomamos la salida del último biestable (el del extremo derecho) del circuito **1hot-n**, lo que se obtiene es la función **tic-N**: Un pulso mínimo en el **ciclo N-1**. La salida del resto de biestables también devuelve un Tic, que indica el ciclo actual. Así, la salida de $B_0$ es un tic en el ciclo 0, la de $B_1$ en el 1... y la $B_{N-1}$ en el ciclo N-1
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n/cronograma.svg) 
 
