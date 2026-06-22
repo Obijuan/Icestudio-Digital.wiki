@@ -2,6 +2,8 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
+https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii%E2%80%90timer
+
 # Contenido
 
 * [Ficha: Contador one-hot de N biestables](#ficha-contador-one-hot-de-n-biestables)  
