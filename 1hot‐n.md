@@ -115,15 +115,15 @@ Desde el analizador vemos que efectivamente la señal se pone a 1 en el **ciclo 
 
 La **cuenta máxima** ($N_{max}$) a la que se puede llegar con $N$ biestables es $N-1$. Podemos contar un ciclo menos que con el contador [unario-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary‐n). Sabiendo que en total tenemos **7680 celdas lógicas** en la placa **Alhambra-II**, llegamos a la conclusión de que **como mucho** podríamos contar hasta **7679** ciclos
 
-🚧 TODO 🚧
-
 Si esto lo pasamos a tiempo (calculando $$D_{max}$$), tenemos que **el tiempo máximo** que se puede medir es :
 
 $$D_{max} = \frac{N_{max}}{F_{sys}} = \frac{7679}{12Mhz} = 640x10^{-6} = 640µs$$ (Aprox...)
 
-¡¡Sólo podemos medir un tiempo igual a **640µs** (aprox.)!!
+Aproximadamente podemos medir un tiempo similar al del circuito [unario-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary‐n), es decir, de unos **640µs** (aprox.)!!
 
 # Problemas a resolver
+
+🚧 TODO 🚧
 
 Ya sabemos hacer circuitos para **contar**. Y más concretamente para contar **ciclos**. PERO nos encontramos con la limitación de que sólo podemos contar hasta **7680**, que en tiempo es igual a 640µs
 
