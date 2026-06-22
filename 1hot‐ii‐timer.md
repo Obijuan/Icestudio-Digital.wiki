@@ -8,3 +8,5 @@
 * Temporizador 1hot de 2 biestables
   * Cuenta hasta 1, y avisa por max
   * Entra en overflow
+* La señal max es siempre un pulso. ¡Nuestro primer evento!
+
