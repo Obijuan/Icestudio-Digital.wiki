@@ -1,4 +1,3 @@
-- [ ] 1hot-ii-timer. La señal max es siempre un pulso. ¡Nuestro primer evento!
 - [ ] 1hot-iii-timer
 - [ ] 1hot-iv-timer. Contar que se implememtan con regs de desplazamiento
 - [ ] 1hot-n-timer
