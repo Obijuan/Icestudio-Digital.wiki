@@ -1,0 +1,8 @@
+# Circuito 076-1hot-iii-timer
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii%E2%80%90timer) | Navegar por los circuitos | 🔵 |
+|----|----|---| 
+
+# Contenido
+
+🚧 TODO 🚧
+
