@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Temporizador 1-hot de 2 biestables](#ficha-temporizador-1-hot-de-2-biestables)  
+
 # Ficha: Temporizador 1-hot de 2 biestables
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/1hot-ii-timer.svg)  
