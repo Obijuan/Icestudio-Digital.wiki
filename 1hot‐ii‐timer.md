@@ -2,6 +2,8 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
+https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer
+
 # Contenido
 
 * [Ficha: Temporizador 1-hot de 2 biestables](#ficha-temporizador-1-hot-de-2-biestables)  
