@@ -57,31 +57,24 @@ El tic se pone a `1` cuando el contador a alcanzado su **valor máximo**
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
-
 Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/meassure-1.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/meassure.png)  
 
 # Recursos
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  3       |  7680  | Celdas lógicas |
-|  IO      |  3       |  256   | Bloques de E/S |
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Señal MAX**: Es la señal que se pone a `1` cuando el contador alcanza **su valor máximo** (En los siguientes ciclos saturará)
-* **Temporizador de ciclos**: Circuito que cuenta ciclos y nos informa cuando ha alcanzado el valor máximo
+* No hay conceptos nuevos
 
 # Enlaces
-
-🚧 TODO 🚧
 
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
