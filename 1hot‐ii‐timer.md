@@ -5,6 +5,8 @@
 # Contenido
 
 * [Ficha: Temporizador 1-hot de 2 biestables](#ficha-temporizador-1-hot-de-2-biestables)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Temporizador 1-hot de 2 biestables
 
@@ -12,10 +14,10 @@
 
 # Descargas
 
-🚧 TODO 🚧
+* **Circuito Icestudio**: [unary-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii-timer/1hot-ii-timer.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii-timer/1hot-ii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/1hot-ii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/1hot-ii-timer.png?raw=true))  
 
-* **Circuito Icestudio**: [unary-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/unary-ii-timer/unary-ii-timer.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/unary-ii-timer.png?raw=true))  
+# Descripción
 
 🚧 TODO 🚧
 * Temporizador 1hot de 2 biestables
