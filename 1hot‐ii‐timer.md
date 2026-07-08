@@ -22,7 +22,7 @@
 
 # Descargas
 
-* **Circuito Icestudio**: [unary-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii-timer/1hot-ii-timer.ice?raw=true)  
+* **Circuito Icestudio**: [1hot-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii-timer/1hot-ii-timer.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-ii-timer/1hot-ii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/1hot-ii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/1hot-ii-timer.png?raw=true))  
 
 # Descripción
@@ -39,25 +39,21 @@ La señal `max`, que nos informa que se ha alcanzado la cuenta máxima, es un `t
 
 # Diagrama de estados
 
-🚧 TODO 🚧
+Este es el **diagrama de estado** del circuito **1hot-ii-timer**, que es similar al de [1hot-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
 
-Este es el **diagrama de estado** del circuito **unary-ii-timer**, que es similar al de [unary-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90ii). El estado inicial es `00`, que representa la cuenta 0 (ciclo 0)
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/diagrama-estado.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/diagrama-estado.svg)  
-
-En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y luego al estado final `11` (ciclo 2 en unario). En este estado es cuando se activa la señal MAX para indicar que han transcurrido los 2 ciclos
+En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y se activa la señal `max` para indicar que se ha llegado a la cuenta máxima. En el siguiente ciclo se produce el **desbordamiento** (overflow)
 
 # Cronograma
 
-🚧 TODO 🚧
+La salida del circuito **1hot-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
 
-La salida del circuito **unary-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/cronograma-1.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-ii-timer/cronograma.svg)  
+La señal MAX es la que se saca de **B0**. Es un tic en el ciclo 1
 
-La señal MAX es la que se saca de **B0**. Es un escalón en el ciclo 2. O lo que es lo mismo, un escalón en el ciclo 1 al que se le aplica un retraso de 1 ciclo
-
-Esta señal se pone a `1` cuando el contador a alcanzado su **valor máximo**. Nos está indicado en qué ciclo el bit `1` que se desplaza llega al biestable de más  a la derecha, y por tanto ya no se podrá propagar más
+El tic se pone a `1` cuando el contador a alcanzado su **valor máximo**
 
 # Medición con el analizador lógico
 
