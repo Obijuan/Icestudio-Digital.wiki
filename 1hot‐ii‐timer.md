@@ -19,6 +19,10 @@
 
 # Descripción
 
+Este circuito es prácticamente igual a [1hot-ii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii), pero la cuenta es interna y no se muestra hacia el exterior. El circuito informa a través de la señal `max` que la cuenta ha alcanzado su **valor máximo**. Por `max` aparece un `tic` en el **ciclo 1**
+
+
+
 🚧 TODO 🚧
 * Temporizador 1hot de 2 biestables
   * Cuenta hasta 1, y avisa por max
