@@ -57,11 +57,10 @@ Este es el resultado:
 
 # Recursos
 
-🚧 TODO 🚧
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  4       |  7680  | Celdas lógicas |
+|  LC      |  5       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
@@ -83,9 +82,4 @@ Este es el resultado:
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
-
-
-
-
-🚧 TODO 🚧
 
