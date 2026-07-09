@@ -39,11 +39,9 @@ En el siguiente ciclo se pasa al estado `010` (ciclo 1), y en el siguiente al `0
 
 # Cronograma
 
-🚧 TODO 🚧
+La salida del circuito **1hot-iii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
 
-La salida del circuito **1hot-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/cronograma-1.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/cronograma.svg)  
 
 La señal MAX es la que se saca de **B0**. Es un tic en el ciclo 1
 
@@ -55,9 +53,11 @@ Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **t
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/meassure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/measure.png)  
 
 # Recursos
+
+🚧 TODO 🚧
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
