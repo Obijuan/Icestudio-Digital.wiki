@@ -33,13 +33,13 @@ Temporizador unario de 3 biestables, que cuenta hasta el ciclo 2, y activa la se
 
 Este es el **diagrama de estado** del circuito **1hot-iii-timer**, que es similar al de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii). El estado inicial es `000`, que representa la cuenta 0 (ciclo 0)
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/diagrama-estado.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/diagrama-estado.svg)  
-
-En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y se activa la señal `max` para indicar que se ha llegado a la cuenta máxima. En el siguiente ciclo se produce el **desbordamiento** (overflow)
+En el siguiente ciclo se pasa al estado `010` (ciclo 1), y en el siguiente al `001` (ciclo 2) y se activa la señal `max` para indicar que se ha llegado a la cuenta máxima. En el siguiente ciclo se produce el **desbordamiento** (overflow)
 
 # Cronograma
+
+🚧 TODO 🚧
 
 La salida del circuito **1hot-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
 
