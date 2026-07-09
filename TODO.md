@@ -1,4 +1,3 @@
-- [ ] sreg-1hot-iii-timer
 - [ ] 1hot-iv-timer. Contador que se implememtan con regs de desplazamiento
 - [ ] 1hot-n-timer
 - [ ] 1hot-mod2. Señal reset por feedback
