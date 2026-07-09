@@ -27,5 +27,65 @@
 
 # Descripción
 
+Temporizador unario de 3 biestables, que cuenta hasta el ciclo 2, y activa la señal MAX. Se construye a partir del contador 1-hot de 3 biestables, [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii), quedándose sólo con la salida del biestable derecho. El resto de biestables no están conectados hacia el exterior
+
+# Diagrama de estados
+
+Este es el **diagrama de estado** del circuito **1hot-iii-timer**, que es similar al de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii). El estado inicial es `000`, que representa la cuenta 0 (ciclo 0)
+
+🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/diagrama-estado.svg)  
+
+En el siguiente ciclo se pasa al estado `10` (ciclo 1 en unario) y se activa la señal `max` para indicar que se ha llegado a la cuenta máxima. En el siguiente ciclo se produce el **desbordamiento** (overflow)
+
+# Cronograma
+
+La salida del circuito **1hot-ii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/cronograma-1.svg)  
+
+La señal MAX es la que se saca de **B0**. Es un tic en el ciclo 1
+
+El tic se pone a `1` cuando el contador a alcanzado su **valor máximo**
+
+# Medición con el analizador lógico
+
+Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-ii-timer/meassure.png)  
+
+# Recursos
+
+| Recurso  | Cantidad | Máximo | Descripcioin |
+|----------|----------|--------|--------------|
+|  LC      |  4       |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
+
+# Conceptos nuevos
+
+* No hay conceptos nuevos
+
+# Enlaces
+
+* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
+* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
+
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+[![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+
+
+
+
+
 🚧 TODO 🚧
 
