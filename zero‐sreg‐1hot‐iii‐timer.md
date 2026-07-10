@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Representación zero-sreg](#representaci%C3%B3n-zero-sreg)
+* [Temporizadores de 2 ciclos: Unario vs 1hot](#temporizadorescontadores-de-2-ciclos-unario-vs-1hot)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
