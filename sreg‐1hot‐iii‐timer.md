@@ -4,7 +4,7 @@
 
 # Contenido
 
-* [Ficha: Temporizador 1-hot de 3 biestables](#ficha-temporizador-1-hot-de-3-biestables)  
+* [Ficha: Temporizador 1-hot de 3 biestables con registro de desplazamiento](#ficha-temporizador-1-hot-de-3-biestables-con-registro-de-desplazamiento)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Diagrama de estados](#diagrama-de-estados)  
