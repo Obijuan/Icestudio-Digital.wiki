@@ -16,13 +16,13 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-🚧 TODO 🚧
-
 # Ficha: Temporizador 1-hot de 3 biestables con registro de desplazamiento
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.svg)  
 
 # Descargas
+
+🚧 TODO 🚧
 
 * **Circuito Icestudio**: [1hot-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-iii-timer/1hot-iii-timer.ice?raw=true)  
 * **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.png?raw=true))  
