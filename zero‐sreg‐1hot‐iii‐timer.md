@@ -51,7 +51,7 @@ Aunque tiene 3 biestables, sólo cuenta 2 ciclos: transición del 0 al 1, y del 
 
 En la representación zero-sreg aislamos el biestable que representa el `0`, y lo separamos del resto de bits que funcionan igual que en el caso de los unarios: 2 bits cuentan 2 ciclos. Esto nos permite comparar más fácilmente los contadores unarios con los one hot
 
-# Comparando temporizadores unario y 1hot de 2 ciclos
+# Temporizadores/contadores de 2 cislos: Unario vs 1hot
 
 Aunque la codificación de las cuentas es diferente entre contadores unarios y 1hot, su comportamiento es similar. Para contar 2 ciclos necesitamos 2 biestables conectados en serie (un registro de desplazamiento de 2 bits). Lo que cambia es el bit que entra por la izquierda. En el caso de contadores unarios por la izquierda entra un bit constante 1. Sin embargo en los one hots entra un `tic`: un `1` en el ciclo 0 que luego se transforma en un `0`
 
