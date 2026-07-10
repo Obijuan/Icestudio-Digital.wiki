@@ -55,17 +55,19 @@ En la representación zero-sreg aislamos el biestable que representa el `0`, y l
 
 Aunque la codificación de las cuentas es diferente entre contadores unarios y 1hot, su comportamiento es similar. Para contar 2 ciclos necesitamos 2 biestables conectados en serie (un registro de desplazamiento de 2 bits). Lo que cambia es el bit que entra por la izquierda. En el caso de contadores unarios por la izquierda entra un bit constante 1. Sin embargo en los one hots entra un `tic`: un `1` en el ciclo 0 que luego se transforma en un `0`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/unario-vs-1hot.svg)  
 
-🚧 TODO 🚧
+En la figura vemos la diferencia. Es el mismo registro de desplazamiento, de 2 bits. Por lo que la cuenta 2 ciclos. Pero el bit que determina el siguiente valor de la cuenta difiere
+
+Se ve claramente cómo el 1hot tiene en realidad 3 biestables, pero como sólo 2 pertenecen al registro de desplazamiento, la cuenta es sólo hasta 2
 
 # Diagrama de estados
 
-Este es el **diagrama de estado** del circuito **1hot-iii-timer**, que es similar al de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii). El estado inicial es `000`, que representa la cuenta 0 (ciclo 0)
+🚧 TODO 🚧
+
+Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/diagrama-estado.svg)  
-
-En el siguiente ciclo se pasa al estado `010` (ciclo 1), y en el siguiente al `001` (ciclo 2) y se activa la señal `max` para indicar que se ha llegado a la cuenta máxima. En el siguiente ciclo se produce el **desbordamiento** (overflow)
 
 # Cronograma
 
