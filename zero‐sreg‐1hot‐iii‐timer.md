@@ -33,6 +33,10 @@ El segundo subcircuito es un registro de desplazamiento de **2 biestables**. Los
 
 Comienza la cuenta en el ciclo 0, cuando su parte **zero** está a `1`. Se activa la señal `max` cuando se llega al ciclo 2. Cuanta por tanto desde 0 hasta 2, igual que [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
+Esta forma de implementación del temporizador 1hot la denominamos **zero-sreg**, por la conexión en serie de estas dos partes: El zero y el registro de desplazamiento
+
+# Representación zero-sreg
+
 🚧 TODO 🚧
 
 # Diagrama de estados
