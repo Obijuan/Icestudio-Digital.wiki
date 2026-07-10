@@ -27,9 +27,11 @@
 
 # Descripción
 
-🚧 TODO 🚧
+Temporizador unario de 3 biestables, implementando con un **registro de desplazamiento**. Este circuito es equivalente a [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer): su comportamiento es exactamente el mismo. Pero los dos biestables de menor peso se han **encapsulado** en un registro de desplazamiento, haciendo que sea más compacto y más fácil de entender
 
-Temporizador unario de 3 biestables, que cuenta hasta el ciclo 2, y activa la señal MAX. Se construye a partir del contador 1-hot de 3 biestables, [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii), quedándose sólo con la salida del biestable derecho. El resto de biestables no están conectados hacia el exterior
+Comienza la cuenta en el ciclo 0, con un valor de `0`, y activa la señal `max` cuando se llega al ciclo 2. Cuanta por tanto desde 0 hasta 2, igual que [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
+
+🚧 TODO 🚧
 
 # Diagrama de estados
 
