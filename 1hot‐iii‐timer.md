@@ -1,5 +1,5 @@
 # Circuito 076-1hot-iii-timer
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii%E2%80%90timer) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90ii%E2%80%90timer) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) |
 |----|----|---| 
 
 # Contenido
