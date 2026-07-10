@@ -22,12 +22,12 @@
 
 # Descargas
 
-🚧 TODO 🚧
-
-* **Circuito Icestudio**: [1hot-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/1hot-iii-timer/1hot-iii-timer.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/1hot-iii-timer.png?raw=true))  
+* **Circuito Icestudio**: [sreg-1hot-ii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.png?raw=true))  
 
 # Descripción
+
+🚧 TODO 🚧
 
 Temporizador unario de 3 biestables, que cuenta hasta el ciclo 2, y activa la señal MAX. Se construye a partir del contador 1-hot de 3 biestables, [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii), quedándose sólo con la salida del biestable derecho. El resto de biestables no están conectados hacia el exterior
 
