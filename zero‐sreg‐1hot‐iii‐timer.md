@@ -16,7 +16,7 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-# Ficha: Temporizador 1-hot de 3 biestables con registro de desplazamiento
+# Ficha: Temporizador 1-hot de 3 biestables con implementación zero-sreg
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/sreg-1hot-iii-timer/sreg-1hot-iii-timer.svg)  
 
