@@ -68,21 +68,19 @@ En esta animación se muestra el funcionamiento de ambos:
 
 # Diagrama de estados
 
-🚧 TODO 🚧
+Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
-Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii)
-
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/diagrama-estados.svg)  
 
 # Cronograma
 
-La salida del circuito **1hot-iii-timer** es la **señal MAX** que se toma del biestable de más a la derecha
+🚧 TODO 🚧
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/cronograma.svg)  
+El cronograma es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
-La señal MAX es la que se saca de **B0**. Es un tic en el ciclo 1
+El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y el registro de desplazamiento
 
-El tic se pone a `1` cuando el contador a alcanzado su **valor máximo**
+![]()  
 
 # Medición con el analizador lógico
 
