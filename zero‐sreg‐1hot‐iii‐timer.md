@@ -74,13 +74,11 @@ Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es 
 
 # Cronograma
 
-🚧 TODO 🚧
-
 El cronograma es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
 El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y el registro de desplazamiento
 
-![]()  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/cronograma.svg)  
 
 # Medición con el analizador lógico
 
@@ -88,10 +86,9 @@ Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **t
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/measure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/measure.png)  
 
 # Recursos
-
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -100,7 +97,7 @@ Este es el resultado:
 
 # Conceptos nuevos
 
-* No hay conceptos nuevos
+* **Implementación zero-sreg**: Es la nomenclatura utilizada para indicar que el contador/timer 1-hot construido se divide en dos la unión en serie de dos partes: Un biestable inicializado a 1 que vale cero a partir del ciclo 1 y un registro de desplazamiento inicializado a 0. Esta representación permite comparar fácilmente los contadores unarios con los 1-hot
 
 # Enlaces
 
@@ -115,9 +112,6 @@ Este es el resultado:
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
-
 
 
 
