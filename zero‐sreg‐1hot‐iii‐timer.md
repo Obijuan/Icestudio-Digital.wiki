@@ -64,7 +64,7 @@ Se ve claramente cómo el 1hot tiene en realidad 3 biestables, pero como sólo 2
 
 En esta animación se muestra el funcionamiento de ambos:
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/unario-vs-1hot-anim.gif)  
 
 # Diagrama de estados
 
@@ -72,7 +72,7 @@ En esta animación se muestra el funcionamiento de ambos:
 
 Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-iii-timer/diagrama-estado.svg)  
+![]()  
 
 # Cronograma
 
