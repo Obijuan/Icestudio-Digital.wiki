@@ -7,4 +7,5 @@
 🚧 TODO 🚧
 
 * tic0: tic inicial, en el ciclo 0. Base para los numeros 1-hot
+* Equivalente a 0sysdff1: https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1
 
