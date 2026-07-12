@@ -1,4 +1,3 @@
-- [ ] tic0: tic inicial, en el ciclo 0. Base para los numeros 1-hot
 - [ ] tic0-sreg-1hot-iii-timer: Equivalente a 1hot-iii-timer, pero implementando con tic0 y srec en serie
 - [ ] 1hot-iv-timer
 - [ ] 1hot-n-timer
