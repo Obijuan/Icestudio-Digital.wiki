@@ -6,3 +6,5 @@
 
 🚧 TODO 🚧
 
+* tic0: tic inicial, en el ciclo 0. Base para los numeros 1-hot
+
