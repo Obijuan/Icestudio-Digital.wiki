@@ -62,6 +62,10 @@ En la figura vemos la diferencia. Es el mismo registro de desplazamiento, de 2 b
 
 Se ve claramente cómo el 1hot tiene en realidad 3 biestables, pero como sólo 2 pertenecen al registro de desplazamiento, la cuenta es sólo hasta 2
 
+En esta animación se muestra el funcionamiento de ambos:
+
+🚧 TODO 🚧
+
 # Diagrama de estados
 
 🚧 TODO 🚧
