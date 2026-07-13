@@ -5,6 +5,8 @@
 # Contenido
 
 * [Ficha: Tic0: Tic en ciclo 0 (encapsulado)](#ficha-tic0-tic-en-ciclo-0-encapsulado)  
+* [Descargas](#descargas)  
+* [Descripción](#descripci%C3%B3n)  
 
 # Ficha: Tic0: Tic en ciclo 0 (encapsulado)
 
@@ -12,10 +14,8 @@
 
 # Descargas
 
-🚧 TODO 🚧
-
-* **Circuito Icestudio**: [0sysdff1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.png?raw=true))  
+* **Circuito Icestudio**: [tic0.ice](https://github.com/Obijuan/Icestudio-Digital/raw/refs/heads/main/Fichas/tic0/tic0.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0.png?raw=true))  
 
 # Descripción
 
