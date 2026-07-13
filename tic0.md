@@ -54,19 +54,7 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 * **Arranque de la señal**: La señal se genera desde el **ciclo 0**. Es decir, en cuanto se alimenta el circuito se genera la señal
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-4.svg)  
-
-Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
-
-
-
-
-
-
-
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/icesignals-tic0-4.svg)  
 
 # Implementación de tic0
 
