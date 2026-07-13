@@ -8,6 +8,7 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Componente tic0](#componente-tic0)  
+* [Implementación de tic0](#implementaci%C3%B3n-de-tic0)  
 * [Cronograma](#cronograma)  
 * [Circuito TIC0](#circuito-tic0)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
