@@ -59,7 +59,19 @@ En esta figura se muestra el significado de todos los iconos situados dentro del
 
 # Implementación de tic0
 
+El componente **tic0** lo usamos como una **caja negra**. Sabemos lo que hace de puertas para fuera, pero puede tener diferentes implementaciones
+
+Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podemos ver la implementación, que en este caso es el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
+
+Esta es su implementación:
+
 🚧 TODO 🚧
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/implementacion-1.png)  
+
+Los pines del bloque se muestran en la izquierda y la derecha como etiquetas oscuras sin nombre (porque no se han asignado nombres a los pines). Estos pines se conectan a los componentes de la implementación mediante etiquetas (pero se podrían conectar directamente)
+
+En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
 
 # Cronograma
 
