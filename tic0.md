@@ -42,9 +42,9 @@ El **componente tic0** se encuentra en la [Colección iceSignals](https://github
 
 En esta figura se muestra el significado de todos los iconos situados dentro del bloque tic0
 
-🚧 TODO 🚧
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/icesignals-tic0-2.svg)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-2.svg)  
+🚧 TODO 🚧
 
 * **Icono corazón**: El corazón ❤️ se usa para indicar un **bombeo de bits**. Es decir, que el componente es un generador que expulsa bits a un ritmo constante. En el caso de prescaler1:2 el bombeo es: 0-1-0-1-0-1-0-..., generándose un bit en cada ciclo de reloj del sistema
 
