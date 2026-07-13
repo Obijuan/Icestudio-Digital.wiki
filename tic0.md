@@ -4,6 +4,8 @@
 
 # Contenido
 
+* [Ficha: Tic0: Tic en ciclo 0 (encapsulado)](#ficha-tic0-tic-en-ciclo-0-encapsulado)  
+
 # Ficha: Tic0: Tic en ciclo 0 (encapsulado)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0.svg)  
