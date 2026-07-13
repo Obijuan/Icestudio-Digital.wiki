@@ -47,51 +47,28 @@ Este circuito es otra implementación del circuito abstracto **TIC0**
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 En esta tabla se representa la evolución del estado del circuito. Sólo hay 2 estados: El inicial, donde la señal vale `1`, y el final donde vale `0`
 
 En esta **tabla** se muestra la **evolución**:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/evolucion-estado.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/evolucion-estado.svg)  
 
 # Diagramas de estados
 
-🚧 TODO 🚧
+Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
-En esta figura se muestra el **diagrama de estados** del circuito **0sysdff1**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/diagrama-estados.svg)  
-
-La lectura del diagrama es la siguiente
-
-* Inicialmente el circuito está en el estado 1 (porque el biestable D vale `1` en el ciclo 0)
-* En el siguiente ciclo se transita al estado 0 (porque ahora el biestable almacena `0`)
-* En el resto de ciclos el biestable sigue estando en el estado 0 (así hasta el infinito...). Nunca sale de él. Por eso se llama **estado final**
-
-Así, de un golpe de vista se puede comprobar la evolución del circuito, y qué es lo que ocurre en cada ciclo
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/diagrama-estados.svg)  
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
+Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
-La señal generada en **D0** es un **tic inicial**. Para medirlo correctamente hay que incluir la señal `time0` (Ver circuito [time0](https://github.com/Obijuan/Icestudio-Digital/wiki/time0)). Además, también incluimos el reloj del sistema (clk)
-
-El circuito completo, que incluye las mediciones de `time0` y `clk`, es el mostrado en esta figura, aunque la única señal que nos interesa medir es la salida del biestable, que en esta medición se saca por el pin `D2`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-2.svg)  
-
-Este es el resultado:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/measure-1.png)  
-
-Tras el **BIT-BANG** la señal `q` se pone a `1`(y el analizador empieza la captura). Al cabo de un ciclo (que dura 83.3ns), la salida `q` se vuelve a poner a `0`. Comprobamos que efectivamente se trata de **un tic inicial**
-
-La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es de 1 ciclo. Antes del Bit-bang el pin está a `1`, pero es debido a la configuración de la FPGA
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/measure.png)  
 
 # Recursos
 
-🚧 TODO 🚧
+Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
+
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -100,21 +77,14 @@ La anchura del pulso se mide desde el **Bit-bang**. Vemos que efectivamente es d
 
 # Conceptos nuevos
 
-🚧 TODO 🚧
-
-* **Pulso**: Señal que está activa **N** ciclos y luego pasa a `0`
-* **Pulso inicial**: Un pulso que arranca en el ciclo 0
-* **Tic**: Un pulso de duración 1 ciclo (N = 1)
-* **Tic inicial**: Un pulso inicial de 1 ciclo
-* **Circuito TIC0**: Circuito que genera un tic inicial. Se puede implementar de diferentes maneras
-
+* **tic0**: Componente que genera un **tic inicial**. Se encuentra en la colección **iceSignals**
 
 # Enlaces
 
 🚧 TODO 🚧
 
-* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
-* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+* [Colección iceSignals](https://github.com/FPGAwars/iceSignals)
+
 
 # Autor
 
