@@ -36,13 +36,13 @@ Este circuito es la base para construir números en **codificación one hot**
 
 # Componente tic0
 
+El **componente tic0** se encuentra en la [Colección iceSignals](https://github.com/FPGAwars/iceSignals). Lo denominamos como **icesignals.tic0**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/icesignals-tic0-1.svg)  
+
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque tic0
+
 🚧 TODO 🚧
-
-El **componente heart-prescaler1:2** se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.prescaler1:2**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2.svg)  
-
-En esta figura se muestra el significado de todos los iconos situados dentro del bloque prescaler1:2
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-2.svg)  
 
@@ -64,7 +64,7 @@ Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el
 
 
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/icesignals-tic0-1.svg)  
+
 
 🚧 TODO 🚧
 
