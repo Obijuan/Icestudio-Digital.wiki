@@ -33,6 +33,14 @@ Circuito que genera un **tic** en el ciclo 0 (tic inicial). Es equivalente al ci
 
 Este circuito es la base para construir números en **codificación one hot**
 
+# Componente tic0
+
+🚧 TODO 🚧
+
+# Implementación de tic0
+
+🚧 TODO 🚧
+
 # Cronograma
 
 El cronograma es el mismo que para el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1). En el ciclo 0 aparece un pulso de 1 periodo de duración. A partir del ciclo 1 la señal permanece a `0`
@@ -74,6 +82,12 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 |----------|----------|--------|--------------|
 |  LC      |  4       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
+
+# Recopilación de componentes
+
+🚧 TODO 🚧
+
+
 
 # Conceptos nuevos
 
