@@ -4,6 +4,19 @@
 
 # Contenido
 
+# Ficha: Tic0: Tic en ciclo 0 (encapsulado)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0.svg)  
+
+# Descargas
+
+🚧 TODO 🚧
+
+* **Circuito Icestudio**: [0sysdff1.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.ice?raw=true)  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/0sysdff1.png?raw=true))  
+
+# Descripción
+
 🚧 TODO 🚧
 
 * tic0: tic inicial, en el ciclo 0. Base para los numeros 1-hot
