@@ -35,19 +35,15 @@ Este circuito es la base para construir números en **codificación one hot**
 
 # Cronograma
 
-🚧 TODO 🚧
+El cronograma es el mismo que para el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1). En el ciclo 0 aparece un pulso de 1 periodo de duración. A partir del ciclo 1 la señal permanece a `0`
 
-Este circuito genera un **tic inicial**. Es decir, se genera un **pulso inicial de anchura 1 ciclo**. La señal está a `1` en el **ciclo 0** y luego pasa a `0` en el ciclo 1. Permanece en reposo durante todo el tiempo de vida del circuito 
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/cronograma.svg)  
 
 # Circuito TIC0
 
-🚧 TODO 🚧
+Este circuito es otra implementación del circuito abstracto **TIC0**
 
-El circuito abstracto **TIC0** es un circuito secuencial que genera por su salida la **funcion tic0**, la cual se cambia de `1` a `0` en el ciclo 1. Se trata de un pulso inicial de 1 ciclo de duración. Por definición, se llama **tic inicial**
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/0sysdff1/tic0.svg)  
-
-Si se conecta un LED a su salida, se verá que está apagado indefinidamente. En realidad está encendido durante el ciclo 0, un ciclo después de encender el circuito, pero es tan rápido que el ojo humano no lo detecta. Para nosotros este circuito es similar a LEDOFF-INF
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/TIC0.svg)  
 
 # Evolución del estado
 
