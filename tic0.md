@@ -38,6 +38,36 @@ Este circuito es la base para construir números en **codificación one hot**
 
 🚧 TODO 🚧
 
+El **componente heart-prescaler1:2** se encuentra en la [colección iceheart](https://github.com/FPGAwars/iceHeart), a partir de la versión 1.1. Por eso lo denominamos como **iceheart.prescaler1:2**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2.svg)  
+
+En esta figura se muestra el significado de todos los iconos situados dentro del bloque prescaler1:2
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-2.svg)  
+
+* **Icono corazón**: El corazón ❤️ se usa para indicar un **bombeo de bits**. Es decir, que el componente es un generador que expulsa bits a un ritmo constante. En el caso de prescaler1:2 el bombeo es: 0-1-0-1-0-1-0-..., generándose un bit en cada ciclo de reloj del sistema
+
+* **Reloj del sistema**: El texto **sys** indica que este componente **es del sistema**. Es decir, que funciona a la velocidad del reloj del sistema. Esto significa que en cada ciclo hay un cambio de estado. Esto lo vemos en el bombeo de los bits: se genera un nuevo bit por ciclo
+
+* **Salida de tics**: Significa que los instantes en los que la señal se pone a `1`, sólo duran 1 ciclo. Los instantes a `0` podrían durar más, aunque en este caso también duran 1 ciclo. El componente se puede ver como un **bombeo de tics**
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-3.svg)
+
+* **Arranque de la señal**: La señal se genera desde el **ciclo 0**. Es decir, en cuanto se alimenta el circuito empiza a generarse esta señal. El valor inicial de arranque es el indicado por su **parámetro**, que por defecto es 0. En el momento de **Bit Bang** arranca la señal con el valor 0
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/iceheart-prescaler1_2-4.svg)  
+
+Si pensamos en el componente **prescaler1:2** como un generador de `tics`, es el de mayor frecuencia: genera un tic cada dos ciclos
+
+
+
+
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/icesignals-tic0-1.svg)  
+
+🚧 TODO 🚧
+
 # Implementación de tic0
 
 🚧 TODO 🚧
