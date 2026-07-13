@@ -7,6 +7,7 @@
 * [Ficha: Tic0: Tic en ciclo 0 (encapsulado)](#ficha-tic0-tic-en-ciclo-0-encapsulado)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Componente tic0](#componente-tic0)  
 * [Cronograma](#cronograma)  
 * [Circuito TIC0](#circuito-tic0)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
