@@ -81,10 +81,8 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 
 # Enlaces
 
-🚧 TODO 🚧
-
 * [Colección iceSignals](https://github.com/FPGAwars/iceSignals)
-
+* [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
 # Autor
 
@@ -95,7 +93,5 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
-
-🚧 TODO 🚧
 
 
