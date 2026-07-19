@@ -95,8 +95,6 @@ Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-
 
 # Medición con el analizador lógico
 
-🚧 TODO 🚧
-
 Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/measure.png)  
@@ -104,7 +102,6 @@ Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-
 # Recursos
 
 Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
-
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
@@ -133,7 +130,5 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
-
 
 
