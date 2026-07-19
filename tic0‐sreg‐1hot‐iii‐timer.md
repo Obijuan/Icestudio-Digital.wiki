@@ -29,17 +29,16 @@
 
 # Descripción
 
-🚧 TODO 🚧  
-Temporizador unario de 3 biestables, equivalente a [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer): su comportamiento es exactamente el mismo. Pero su implementación está divida en dos subcircuitos conectados en serie. El primero es un biestable D conectado a 0, inicializado a 1. Es la parte que representa el **0** en una cuenta 1hot. Inicialmente vale 1, y luego pasa a valer 0. Es el **biestable que representa la posición correspondiente al número 0**
+Temporizador unario de 3 biestables, equivalente a [zero-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer): su comportamiento es exactamente el mismo. Está implementando utilizando el circuito [tic0](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0) conectado en serie con un registro de desplazamiento
 
-El segundo subcircuito es un registro de desplazamiento de **2 biestables**. Los dos biestables de menor peso del circuito [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer) se **encapsulan** en este registro de desplazamiento. De esta forma el circuito es más compacto y más fácil de entender
+En total tiene 3 biestables. Uno para el **tic0** y dos en el **registro de desplazamiento**
 
-Comienza la cuenta en el ciclo 0, cuando su parte **zero** está a `1`. Se activa la señal `max` cuando se llega al ciclo 2. Cuanta por tanto desde 0 hasta 2, igual que [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
+Comienza la cuenta en el ciclo 0, donde aparece un tic inicial que se propaga por el registro de desplazamiento hasta que se activa la señal `max` en el ciclo 2. Cuanta por tanto desde 0 hasta 2, igual que [zero-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer)
 
-Esta forma de implementación del temporizador 1hot la denominamos **zero-sreg**, por la conexión en serie de estas dos partes: El zero y el registro de desplazamiento
+Esta forma de implementación del temporizador 1hot la denominamos **tic0-sreg**, por la conexión en serie de estas dos partes: El tic0 y el registro de desplazamiento
 
 # Representación zero-sreg
-🚧 TODO 🚧
+🚧 TODO 🚧  
 Un temporizador 1-hot de 3 bits realiza esta cuenta:
 
 |Ciclo | Valor | Cuenta   | Descripción |
@@ -68,13 +67,13 @@ En esta animación se muestra el funcionamiento de ambos:
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/unario-vs-1hot-anim.gif)  
 
 # Diagrama de estados
-🚧 TODO 🚧
+🚧 TODO 🚧  
 Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/diagrama-estados.svg)  
 
 # Cronograma
-🚧 TODO 🚧
+🚧 TODO 🚧  
 El cronograma es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
 El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y el registro de desplazamiento
@@ -82,7 +81,7 @@ El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/cronograma.svg)  
 
 # Medición con el analizador lógico
-🚧 TODO 🚧
+🚧 TODO 🚧  
 Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
 Este es el resultado:
@@ -90,18 +89,18 @@ Este es el resultado:
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/measure.png)  
 
 # Recursos
-🚧 TODO 🚧
+🚧 TODO 🚧  
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  5       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
-🚧 TODO 🚧
+🚧 TODO 🚧  
 * **Implementación zero-sreg**: Es la nomenclatura utilizada para indicar que el contador/timer 1-hot construido se divide en dos la unión en serie de dos partes: Un biestable inicializado a 1 que vale cero a partir del ciclo 1 y un registro de desplazamiento inicializado a 0. Esta representación permite comparar fácilmente los contadores unarios con los 1-hot
 
 # Enlaces
-🚧 TODO 🚧
+🚧 TODO 🚧  
 * [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
 * [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
 * [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
