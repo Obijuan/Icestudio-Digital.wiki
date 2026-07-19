@@ -54,10 +54,10 @@ En la representación tc0-sreg aislamos el biestable que representa el `0`, y lo
 Esta representación es similar a la **zero-sreg**, pero permite construir los circuitos de forma un poco **más compacta**
 
 # Diagrama de estados
-🚧 TODO 🚧  
-Este es el **diagrama de estado** del circuito **zero-sreg-1hot-iii-timer**, es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/diagrama-estados.svg)  
+Este es el **diagrama de estado** del circuito **tic0-sreg-1hot-iii-timer**, es el mismo que el de [zero-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer)
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/diagrama-estados.svg)  
 
 # Cronograma
 🚧 TODO 🚧  
