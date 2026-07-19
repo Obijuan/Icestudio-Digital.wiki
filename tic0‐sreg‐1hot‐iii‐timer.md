@@ -68,23 +68,24 @@ El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/cronograma.svg)  
 
 # Medición con el analizador lógico
-🚧 TODO 🚧  
+
 Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **time0**, para detectar el **BIT-BANG**
 
 Este es el resultado:
 
+🚧 TODO 🚧  
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/measure.png)  
 
 # Recursos
-🚧 TODO 🚧  
+
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
 |  LC      |  5       |  7680  | Celdas lógicas |
 |  IO      |  2       |  256   | Bloques de E/S |
 
-# Conceptos nuevos
-🚧 TODO 🚧  
-* **Implementación zero-sreg**: Es la nomenclatura utilizada para indicar que el contador/timer 1-hot construido se divide en dos la unión en serie de dos partes: Un biestable inicializado a 1 que vale cero a partir del ciclo 1 y un registro de desplazamiento inicializado a 0. Esta representación permite comparar fácilmente los contadores unarios con los 1-hot
+# Conceptos nuevos  
+
+* **Implementación tic0-sreg**: Es la nomenclatura utilizada para indicar que el contador/timer 1-hot construido se divide en dos la unión en serie de dos partes: una que genera el tic inicial (tic0) y un registro de desplazamiento inicializado a 0. Esta representación permite comparar fácilmente los contadores unarios con los 1-hot. Es igual que la representación zero-sreg, pero más compacta
 
 # Enlaces
 🚧 TODO 🚧  
