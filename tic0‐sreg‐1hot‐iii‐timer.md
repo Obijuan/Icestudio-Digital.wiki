@@ -38,7 +38,7 @@ Comienza la cuenta en el ciclo 0, donde aparece un tic inicial que se propaga po
 Esta forma de implementación del temporizador 1hot la denominamos **tic0-sreg**, por la conexión en serie de estas dos partes: El tic0 y el registro de desplazamiento
 
 # Representación zero-sreg
-🚧 TODO 🚧  
+
 Un temporizador 1-hot de 3 bits realiza esta cuenta:
 
 |Ciclo | Valor | Cuenta   | Descripción |
@@ -50,9 +50,13 @@ Un temporizador 1-hot de 3 bits realiza esta cuenta:
 
 Aunque tiene 3 biestables, sólo cuenta 2 ciclos: transición del 0 al 1, y del 1 al 2. Sin embargo, con los contadores unarios obtenemos esta cuenta sólo con 2 biestables
 
-En la representación zero-sreg aislamos el biestable que representa el `0`, y lo separamos del resto de bits que funcionan igual que en el caso de los unarios: 2 bits cuentan 2 ciclos. Esto nos permite comparar más fácilmente los contadores unarios con los one hot
+En la representación tc0-sreg aislamos el biestable que representa el `0`, y lo separamos del resto de bits que funcionan igual que en el caso de los unarios: 2 bits cuentan 2 ciclos. Esto nos permite comparar más fácilmente los contadores unarios con los one hot
+
+Esta representación es similar a la **zero-sreg**, pero permite construir los circuitos de forma un poco **más compacta**
 
 # Temporizadores/contadores de 2 ciclos: Unario vs 1hot
+
+🚧 TODO 🚧   
 
 Aunque la codificación de las cuentas es diferente entre contadores unarios y 1hot, su comportamiento es similar. Para contar 2 ciclos necesitamos 2 biestables conectados en serie (un registro de desplazamiento de 2 bits). Lo que cambia es el bit que entra por la izquierda. En el caso de contadores unarios por la izquierda entra un bit constante 1. Sin embargo en los one hots entra un `tic`: un `1` en el ciclo 0 que luego se transforma en un `0`
 
