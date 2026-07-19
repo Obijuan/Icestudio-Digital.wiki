@@ -5,7 +5,7 @@
 # Contenido
 
 🚧 TODO 🚧
-* [Ficha: Temporizador 1-hot de 3 biestables con representacion zero-sreg](#ficha-temporizador-1-hot-de-3-biestables-con-implementaci%C3%B3n-zero-sreg)  
+* [Ficha: Temporizador 1-hot de 3 biestables con representacion tic0-sreg](#ficha-temporizador-1-hot-de-3-biestables-con-implementaci%C3%B3n-zero-sreg)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Representación zero-sreg](#representaci%C3%B3n-zero-sreg)
@@ -19,7 +19,7 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-# Ficha: Temporizador 1-hot de 3 biestables con implementación zero-sreg
+# Ficha: Temporizador 1-hot de 3 biestables con implementación tic0-sreg
 
 🚧 TODO 🚧
 
