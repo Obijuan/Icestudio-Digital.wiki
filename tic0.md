@@ -1,8 +1,6 @@
 # Circuito 078-tic0
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) |
 |----|----|---| 
-
-https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer
 
 # Contenido
 
