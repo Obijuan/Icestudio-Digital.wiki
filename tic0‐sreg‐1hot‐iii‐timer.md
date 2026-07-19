@@ -60,12 +60,12 @@ Este es el **diagrama de estado** del circuito **tic0-sreg-1hot-iii-timer**, es 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/diagrama-estados.svg)  
 
 # Cronograma
-🚧 TODO 🚧  
-El cronograma es el mismo que el de [1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90iii%E2%80%90timer)
+
+El cronograma es el mismo que el de [zero-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer)
 
 El estado se ha separado en sus dos partes mediante un guión `-`: el valor 0 y el registro de desplazamiento
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/cronograma.svg)  
 
 # Medición con el analizador lógico
 🚧 TODO 🚧  
