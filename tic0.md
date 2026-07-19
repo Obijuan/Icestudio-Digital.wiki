@@ -65,15 +65,11 @@ Desde **Icestudio**, pinchando en el componente accedemos a su interior, y podem
 
 Esta es su implementación:
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/heart-prescaler1_2/implementacion-1.png)  
-
-Los pines del bloque se muestran en la izquierda y la derecha como etiquetas oscuras sin nombre (porque no se han asignado nombres a los pines). Estos pines se conectan a los componentes de la implementación mediante etiquetas (pero se podrían conectar directamente)
-
-En la implementación en Icestudio, la señal de reloj es **un pin más**, y hay que conectarlo explícitamente a la entrada de reloj de los componentes usados en la implementación. En este caso sólo al biestable del sistema
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/tic0-icestudio-impl.png)  
 
 # Cronograma
+
+🚧 TODO 🚧
 
 El cronograma es el mismo que para el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1). En el ciclo 0 aparece un pulso de 1 periodo de duración. A partir del ciclo 1 la señal permanece a `0`
 
