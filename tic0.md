@@ -81,8 +81,6 @@ Este circuito es otra implementación del circuito abstracto **TIC0**
 
 # Evolución del estado
 
-🚧 TODO 🚧
-
 En esta tabla se representa la evolución del estado del circuito. Sólo hay 2 estados: El inicial, donde la señal vale `1`, y el final donde vale `0`
 
 En esta **tabla** se muestra la **evolución**:
@@ -90,6 +88,8 @@ En esta **tabla** se muestra la **evolución**:
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/evolucion-estado.svg)  
 
 # Diagramas de estados
+
+🚧 TODO 🚧
 
 Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
