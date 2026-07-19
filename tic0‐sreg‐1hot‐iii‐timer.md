@@ -8,7 +8,6 @@
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
 * [Representación zero-sreg](#representaci%C3%B3n-zero-sreg)
-* [Temporizadores de 2 ciclos: Unario vs 1hot](#temporizadorescontadores-de-2-ciclos-unario-vs-1hot)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Medición con el analizador lógico](#medici%C3%B3n-con-el-analizador-l%C3%B3gico)   
@@ -53,22 +52,6 @@ Aunque tiene 3 biestables, sólo cuenta 2 ciclos: transición del 0 al 1, y del 
 En la representación tc0-sreg aislamos el biestable que representa el `0`, y lo separamos del resto de bits que funcionan igual que en el caso de los unarios: 2 bits cuentan 2 ciclos. Esto nos permite comparar más fácilmente los contadores unarios con los one hot
 
 Esta representación es similar a la **zero-sreg**, pero permite construir los circuitos de forma un poco **más compacta**
-
-# Temporizadores/contadores de 2 ciclos: Unario vs 1hot
-
-🚧 TODO 🚧   
-
-Aunque la codificación de las cuentas es diferente entre contadores unarios y 1hot, su comportamiento es similar. Para contar 2 ciclos necesitamos 2 biestables conectados en serie (un registro de desplazamiento de 2 bits). Lo que cambia es el bit que entra por la izquierda. En el caso de contadores unarios por la izquierda entra un bit constante 1. Sin embargo en los one hots entra un `tic`: un `1` en el ciclo 0 que luego se transforma en un `0`
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/unario-vs-1hot.svg)  
-
-En la figura vemos la diferencia. Es el mismo registro de desplazamiento, de 2 bits. Por lo que la cuenta 2 ciclos. Pero el bit que determina el siguiente valor de la cuenta difiere
-
-Se ve claramente cómo el 1hot tiene en realidad 3 biestables, pero como sólo 2 pertenecen al registro de desplazamiento, la cuenta es sólo hasta 2
-
-En esta animación se muestra el funcionamiento de ambos:
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/unario-vs-1hot-anim.gif)  
 
 # Diagrama de estados
 🚧 TODO 🚧  
