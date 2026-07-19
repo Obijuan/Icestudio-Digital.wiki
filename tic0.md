@@ -89,13 +89,13 @@ En esta **tabla** se muestra la **evolución**:
 
 # Diagramas de estados
 
-🚧 TODO 🚧
-
 Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/diagrama-estados.svg)  
 
 # Medición con el analizador lógico
+
+🚧 TODO 🚧
 
 Es el mismo que el del circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1)
 
