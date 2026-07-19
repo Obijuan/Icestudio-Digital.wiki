@@ -6,3 +6,5 @@
 
 🚧 TODO 🚧
 
+* Equivalente a 1hot-iii-timer, pero implementando con tic0 y srec en serie
+
