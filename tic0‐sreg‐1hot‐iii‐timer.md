@@ -88,9 +88,9 @@ Este es el resultado:
 * **Implementación tic0-sreg**: Es la nomenclatura utilizada para indicar que el contador/timer 1-hot construido se divide en dos la unión en serie de dos partes: una que genera el tic inicial (tic0) y un registro de desplazamiento inicializado a 0. Esta representación permite comparar fácilmente los contadores unarios con los 1-hot. Es igual que la representación zero-sreg, pero más compacta
 
 # Enlaces
-🚧 TODO 🚧  
-* [Colección iceK](https://github.com/FPGAwars/iceK/wiki): Colección para Icestudio. Constantes  
-* [Colección iceFF](https://github.com/FPGAwars/iceFF/wiki): Colección para Icestudio. Biestables  
+
+* [Colección iceSignals](https://github.com/FPGAwars/iceSignals)
+* [Colección iceSRegs](https://github.com/FPGAwars/iceSRegs/wiki): Colección para Icestudio. Registros de desplazamiento
 * [Cuaderno ténico CT18 de FPGAs Libres: Fundamentos. Sistema unario](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT18:-Fundamentos.-Sistema-Unario)  
 
 # Autor
