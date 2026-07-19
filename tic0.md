@@ -69,8 +69,6 @@ Esta es su implementación:
 
 # Cronograma
 
-🚧 TODO 🚧
-
 El cronograma es el mismo que para el circuito [0sysdff1](https://github.com/Obijuan/Icestudio-Digital/wiki/0sysdff1). En el ciclo 0 aparece un pulso de 1 periodo de duración. A partir del ciclo 1 la señal permanece a `0`
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/cronograma.svg)  
@@ -82,6 +80,8 @@ Este circuito es otra implementación del circuito abstracto **TIC0**
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/TIC0.svg)  
 
 # Evolución del estado
+
+🚧 TODO 🚧
 
 En esta tabla se representa la evolución del estado del circuito. Sólo hay 2 estados: El inicial, donde la señal vale `1`, y el final donde vale `0`
 
