@@ -114,7 +114,3 @@ Este es el resultado:
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 
-🚧 TODO 🚧
-
-* Equivalente a 1hot-iii-timer, pero implementando con tic0 y srec en serie
-
