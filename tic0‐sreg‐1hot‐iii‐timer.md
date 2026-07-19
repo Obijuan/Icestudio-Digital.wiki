@@ -26,7 +26,7 @@
 
 🚧 TODO 🚧
 * **Circuito Icestudio**: [zero-sreg-1hot-iii-timer.ice](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/sreg-1hot-iii-timer.ice?raw=true)  
-* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/zero-sreg-1hot-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/zero-sreg-1hot-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/zero-sreg-1hot-iii-timer.png?raw=true))  
+* **Ficha circuito**: ([SVG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/tic0-sreg-1hot-iii-timer.svg?raw=true)) ([PDF](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/tic0-sreg-1hot-iii-timer.pdf?raw=true)) ([PNG](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/tic0-sreg-1hot-iii-timer.png?raw=true))  
 
 # Descripción
 
