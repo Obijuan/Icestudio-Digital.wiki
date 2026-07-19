@@ -101,4 +101,7 @@ Este es el resultado:
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
+🚧 TODO 🚧  
+* Cargar circuito ice en la FPGA
+* Realizar mediciones con el analizador
+* Poner pantallazo de las mediciones con el analizador
