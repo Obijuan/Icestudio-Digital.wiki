@@ -110,9 +110,9 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 
 # Recopilación de componentes
 
-🚧 TODO 🚧
+En esta figura se recopilan todos los componentes que tenemos hasta el momento, incluyendo **tic0**
 
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0/recopilacion-componentes.svg)  
 
 # Conceptos nuevos
 
@@ -130,5 +130,4 @@ Consume los mismos recursos que fel circuito [0sysdff1](https://github.com/Obiju
 # Licencia
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
-
 
