@@ -20,9 +20,7 @@
 
 # Ficha: Temporizador 1-hot de 3 biestables con implementación tic0-sreg
 
-🚧 TODO 🚧
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/zero-sreg-1hot-iii-timer.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/tic0-sreg-1hot-iii-timer.svg)  
 
 # Descargas
 
