@@ -73,7 +73,7 @@ Realizamos la **medición** de la señal MAX. Necesitamos utilizar la señal **t
 
 Este es el resultado:
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/zero-sreg-1hot-iii-timer/measure.png)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/tic0-sreg-1hot-iii-timer/measure.png)  
 
 # Recursos
 
