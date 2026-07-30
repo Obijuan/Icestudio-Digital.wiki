@@ -26,13 +26,22 @@ Su estructura es la misma que la del [Circuito 1hot-n](https://github.com/Obijua
 
 De los **N biestables** del temporizador, **1** se utiliza para generar el **tic** inicial, que se inyecta en un **registro de desplazamiento** a la derecha de **N-1 biestables**, que es por donde se propaga este tic
 
-# Evolución del estado
+# Implementaciones equivalentes
+
+El temporizador 1hot de N biestables tiene **diferentes implementaciones equivalentes**:
+
+* **Implementación sólo con biestables**
+
+
 
 🚧 TODO 🚧  
+* Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables! 
 
-El estado del circuito es el mismo que el de [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n). Está formado por N biestables conectados en serie. El `1` entra por la izquierda en el ciclo 1, y sale por la derecha en el ciclo N
+# Evolución del estado
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/estado-1.svg)  
+El estado del circuito es el mismo que el de [Circuito 1hot-n](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n). Está formado por N biestables conectados en serie
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/estado-1.svg)  
 
 # Diagrama de estados
 
@@ -162,7 +171,3 @@ En cada celda lógica hay un biestable D. Por tanto para implementar un temporiz
 
 [![](https://github.com/Obijuan/Learn-python/raw/refs/heads/main/wiki/Common/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
-
-
-🚧 TODO 🚧  
-* Circuito generico. Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables!  
