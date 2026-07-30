@@ -6,6 +6,7 @@
 * [Ficha: Temporizador 1-hot de N biestables](#ficha-temporizador-1-hot-de-n-biestables)  
 * [Descargas](#descargas)  
 * [Descripción](#descripci%C3%B3n)  
+* [Implementaciones equivalentes](#implementaciones-equivalentes)  
 
 🚧 TODO 🚧  
 
