@@ -3,10 +3,9 @@
 |----|----|---| 
 
 # Contenido
+* [Ficha: Temporizador 1-hot de N biestables](#ficha-temporizador-1-hot-de-n-biestables)  
 
 🚧 TODO 🚧  
-
-
 
 # Ficha: Temporizador 1-hot de N biestables
 
