@@ -1,8 +1,6 @@
 # Circuito 079-tic0-sreg-1hot-iii-timer
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n%E2%80%90timer) |
 |----|----|---| 
-
-https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n%E2%80%90timer
 
 # Contenido
 
