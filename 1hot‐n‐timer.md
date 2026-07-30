@@ -20,11 +20,11 @@
 
 # Descripción
 
-🚧 TODO 🚧  
+Este circuito es un **esquema de circuito** que describe **cómo construir** un temporizador 1hot de **N biestables**, que es capaz de medir un tiempo de **N-1 ciclos**. Transcurrido ese tiempo, el temporizador activa su señal **MAX**. Esto nos permite saber con total precisión cuándo han transcurrido los N-1 ciclos tras el arranque del sistema en el ciclo 0 (el Bit-bang)
 
-Este circuito es un **esquema de circuito** que describe **cómo construir** un temporizador unario capaz de medir un tiempo de **N ciclos**. Transcurrido ese tiempo, el temporizador activa su señal **MAX**. Esto nos permite saber con total precisión cuándo han transcurrido los N ciclos tras el arranque del sistema en el ciclo 0 (el Bit-bang)
+Su estructura es la misma que la del [Circuito 1hot-n](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n), pero se descartan las salidas de todos los biestables salvo la del situado en la derecha. Así, este circuito tiene en realidad una única salida (MAX), que indica cuándo han transcurrido los N-1 ciclos
 
-Su estructura es la misma que la del [Circuito unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n), pero se descartan las salidas de todos los biestables salvo la del situado en la derecha. Así, este circuito tiene en realidad una única salida (MAX), que indica cuándo han transcurrido los N ciclos
+De los **N biestables** del temporizador, **1** se utiliza para generar el **tic** inicial, que se inyecta en un **registro de desplazamiento** a la derecha de **N-1 biestables**, que es por donde se propaga este tic
 
 # Evolución del estado
 
