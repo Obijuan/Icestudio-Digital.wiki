@@ -2,6 +2,8 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
+https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n%E2%80%90timer
+
 # Contenido
 
 * [Ficha: Temporizador 1-hot de 3 biestables con representacion tic0-sreg](#ficha-temporizador-1-hot-de-3-biestables-con-implementaci%C3%B3n-tic0-sreg)  
