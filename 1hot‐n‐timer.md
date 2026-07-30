@@ -4,3 +4,5 @@
 
 # Contenido
 
+🚧 TODO 🚧  
+* Circuito generico. Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables!  
