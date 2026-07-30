@@ -1,4 +1,3 @@
-- [ ] 1hot-n-timer. Circuito generico. Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables!
 - [ ] 1hot-mod2. Señal reset por feedback
 - [ ] 1hot-mod3
 - [ ] 1hot-mod4
