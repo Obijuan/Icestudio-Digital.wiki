@@ -75,51 +75,21 @@ Donde **N** es el **número de biestables** del contador 1-hot y **T** es el per
 
 Esta fórmula es muy **importante** porque nos permite determinar **cuántos biestables** necesitamos para esperar un tiempo **D**, o a la inversa, conocer cuánto tiempo tarda un temporizador unario de **N biestables**
 
-# Caso de estudio: temporizador unario de 12 Biestables
+# Caso de estudio: temporizador 1-hot de 13 Biestables
 
-🚧 TODO 🚧  
-
-Vamos a estudiar el caso particular de **un temporizador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la **duración** de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables, $N=12$
+Vamos a estudiar el caso particular de **un temporizador 1hot** de **13 biestables D** del sistema. Como tiene 13 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la **duración** de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 13 biestables, $N=13$
 
 Sustituyendo en la fórmula tenemos que:
 
-$$D = \frac{N}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
+$$D = \frac{N-1}{F_{sys}} = \frac{12}{12Mhz} = \frac{1}{10^6} = 10^{-6} = {1µs}$$
 
 Este circuito empieza a contar en el ciclo 0 y el LED0 se enciende con la señal MAX, cuando han transcurrido exactamente **1µs** (un micro-segundo)
 
-Para implementar este circuito hay que **conectar 12 biestables del sistema en serie**. Por la izquierda se conecta un `1` constante, para realizar la cuenta en unario. La **señal MAX** se toma del biestable de la derecha
+Esta es la implementación utilizando la representación **tic0-sreg**:
 
-Esta conexión de 12 biestables se puede **implementar de múltiples maneras**, utilizando sólo biestables del sistema o bien **registros de desplazamiento** concatenados
 
-Como ejemplo vamos a mostrar 4 implementaciones, pero habría muchas más:
-
-## Implementación sólo con biestables del sistema
 
 🚧 TODO 🚧  
-
-Se conectan los 12 biestables en serie, dispuestos en 3 filas. Las filas se conectan entre ellas mediante etiquetas. La salida del biestable de la derecha (B0) se muestra en el LED
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp1.png)  
-
-## Implementación con registros de desplazamiento de 2 bits
-
-🚧 TODO 🚧  
-
-En esta implementación se utilizan **6 registros de desplazamiento de 2 bits** (02-sreg-sr-basic) concatenados
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp2.png)  
-
-## Implementación con registros de desplazamiento de 3 bits
-
-En esta implementación se utilizan **4 registros de desplazamiento de 3 bits** (03-sreg-sr-basic) concatenados
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp3.png)  
-
-## Implementación con registros de desplazamiento de 4 bits
-
-En esta implementación se utilizan **3 registros de desplazamiento de 4 bits** (04-sreg-sr-basic) concatenados
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/unary-12-imp4.png)  
 
 ## Mediciones con el analizador lógico
 
