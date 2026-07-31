@@ -31,7 +31,7 @@ De los **N biestables** del temporizador, **1** se utiliza para generar el **tic
 
 El temporizador 1hot de N biestables tiene **diferentes implementaciones equivalentes**:
 
-* **Implementación sólo con biestables**:
+* **Implementación sólo con biestables**: Sólo se utilizan componentes primitivos: Biestables y constantes
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-1.svg)  
 
@@ -39,7 +39,7 @@ El temporizador 1hot de N biestables tiene **diferentes implementaciones equival
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-2.svg)  
 
-* **Implementación tic0-sreg**: Componente tic0 en serie con un registro de desplazamiento a la derecha de N-1 bits
+* **Implementación tic0-sreg**: Componente tic0 en serie con un registro de desplazamiento a la derecha de N-1 bits. Esta es la implemención más compacta y con más abstracciones
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-3.svg)  
 
