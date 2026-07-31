@@ -1,8 +1,8 @@
 # Circuito 080-1hot-n-timer
-| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) | Navegar por los circuitos | 🔵 |
+| [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) | Navegar por los circuitos | [Next ➡️](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90mod2) |
 |----|----|---| 
 
-https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90mod2
+
 
 # Contenido
 * [Ficha: Temporizador 1-hot de N biestables](#ficha-temporizador-1-hot-de-n-biestables)  
