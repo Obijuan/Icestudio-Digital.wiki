@@ -8,6 +8,7 @@
 * [Descripción](#descripci%C3%B3n)  
 * [Implementaciones equivalentes](#implementaciones-equivalentes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
+* [Diagrama de estados](#diagrama-de-estados)  
 
 🚧 TODO 🚧  
 
