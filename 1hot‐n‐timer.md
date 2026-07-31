@@ -41,8 +41,7 @@ El temporizador 1hot de N biestables tiene **diferentes implementaciones equival
 
 * **Implementación tic0-sreg**: Componente tic0 en serie con un registro de desplazamiento a la derecha de N-1 bits
 
-🚧 TODO 🚧  
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-3.svg)  
 
 # Evolución del estado
 
