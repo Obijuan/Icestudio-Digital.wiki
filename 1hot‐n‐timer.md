@@ -20,7 +20,6 @@
 * [Autor](#autor)  
 * [Licencia](#licencia)  
 
-🚧 TODO 🚧  
 
 # Ficha: Temporizador 1-hot de N biestables
 
