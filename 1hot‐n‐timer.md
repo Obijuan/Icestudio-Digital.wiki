@@ -66,17 +66,17 @@ El cronograma sólo incluye una señal, la correspondiente a la salida del tempo
 
 # Midiendo el tiempo
 
-🚧 TODO 🚧  
+La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N-1**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
 
-La señal **MAX** tarda un tiempo **D** en activarse desde que se enciende el circuito. Este tiempo, medido en ciclos es **N**. Pero si lo medimos en tiempo, la duración **D** en **segundos** es de:
+$$D = (N-1).T = \frac{N-1}{F_{sys}}$$
 
-$$D = N.T = \frac{N}{F_{sys}}$$
-
-Donde **N** es el **número de biestables** del contador unario y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
+Donde **N** es el **número de biestables** del contador 1-hot y **T** es el periodo de cada ciclo. Este periodo es la inversa de la frecuencia del reloj del sistema $F_{sys}$
 
 Esta fórmula es muy **importante** porque nos permite determinar **cuántos biestables** necesitamos para esperar un tiempo **D**, o a la inversa, conocer cuánto tiempo tarda un temporizador unario de **N biestables**
 
 # Caso de estudio: temporizador unario de 12 Biestables
+
+🚧 TODO 🚧  
 
 Vamos a estudiar el caso particular de **un temporizador unario** de **12 biestables D** del sistema. Como tiene 12 biestables, nos permite contar hasta el ciclo 12. Aplicando la fórmula anterior, podemos calcular la **duración** de esta señal. Como se está utilizando la placa **Alhambra-II**, sabemos que $F_{sys}=12Mhz$, y al tener 12 biestables, $N=12$
 
