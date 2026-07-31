@@ -6,3 +6,5 @@
 
 🚧 TODO 🚧
 
+* Señal reset por feedback
+
