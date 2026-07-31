@@ -33,7 +33,7 @@ El temporizador 1hot de N biestables tiene **diferentes implementaciones equival
 
 * **Implementación sólo con biestables**
 
-
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-1.svg)  
 
 🚧 TODO 🚧  
 * Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables! 
