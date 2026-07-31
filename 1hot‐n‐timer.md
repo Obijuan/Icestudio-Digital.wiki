@@ -93,13 +93,11 @@ Esta es la implementación utilizando la representación **tic0-sreg**:
 
 ## Mediciones con el analizador lógico
 
-🚧 TODO 🚧  
+Todas las implementaciones son equivalentes. En este pantallazo se muestran las mediciones para la implementación **tic0-sreg**
 
-Todas las implementaciones son equivalentes. En este pantallazo se muestran las mediciones para la primera implementación
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/measure.png)  
 
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/measure-1.png)  
-
-Comprobamos que efectivamente el temporizador se activa transcurrido 1µs
+Comprobamos que efectivamente el temporizador se activa transcurrido **1µs**
 
 # Limitaciones en el tiempo medido
 
