@@ -2,6 +2,8 @@
 | [⬅️ Prev](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) | Navegar por los circuitos | 🔵 |
 |----|----|---| 
 
+https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90mod2
+
 # Contenido
 * [Ficha: Temporizador 1-hot de N biestables](#ficha-temporizador-1-hot-de-n-biestables)  
 * [Descargas](#descargas)  
