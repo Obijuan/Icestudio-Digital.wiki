@@ -57,11 +57,9 @@ El diagrama de estados es el miso que el de [Circuito 1hot-n](https://github.com
 
 # Cronograma
 
-🚧 TODO 🚧  
+El cronograma sólo incluye una señal, la correspondiente a la salida del temporizador: MAX. Se activa una vez que han transcurrido los N-1 ciclos
 
-El cronograma sólo incluye una señal, la correspondiente a la salida del temporizador: MAX. Se activa una vez que han transcurrido los N ciclos
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/cronograma.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/cronograma.svg)  
 
 # Midiendo el tiempo
 
