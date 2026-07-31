@@ -106,7 +106,8 @@
 077. [zero-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/zero%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer) 
 078. [tic0](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0)🟡     
 079. [tic0-sreg-1hot-iii-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/tic0%E2%80%90sreg%E2%80%901hot%E2%80%90iii%E2%80%90timer)    
-080. [1hot-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n%E2%80%90timer)🚧  
+080. [1hot-n-timer](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n%E2%80%90timer)
+081. [1hot-mod2](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90mod2)🚧  
 
 🚧 TODO 🚧
 
