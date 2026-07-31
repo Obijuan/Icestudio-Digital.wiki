@@ -87,9 +87,7 @@ Este circuito empieza a contar en el ciclo 0 y el LED0 se enciende con la señal
 
 Esta es la implementación utilizando la representación **tic0-sreg**:
 
-
-
-🚧 TODO 🚧  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/caso-estudio-13-biestables.png)  
 
 ## Mediciones con el analizador lógico
 
