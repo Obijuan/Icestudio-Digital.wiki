@@ -31,12 +31,18 @@ De los **N biestables** del temporizador, **1** se utiliza para generar el **tic
 
 El temporizador 1hot de N biestables tiene **diferentes implementaciones equivalentes**:
 
-* **Implementación sólo con biestables**
+* **Implementación sólo con biestables**:
 
 ![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-1.svg)  
 
+* **Implementación zero-sreg**: Se usa un biestable que almacena el tic inicial, que luego se propaga a la derecha por el registro de desplazamiento
+
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/implementacion-2.svg)  
+
+* **Implementación tic0-sreg**: Componente tic0 en serie con un registro de desplazamiento a la derecha de N-1 bits
+
 🚧 TODO 🚧  
-* Mostrar las 3 implementaciones. Ficha: Representacion tic0-sreg. Dentro: con biestables! 
+
 
 # Evolución del estado
 
