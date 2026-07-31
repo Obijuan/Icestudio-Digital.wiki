@@ -10,6 +10,7 @@
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
+* [Midiendo el tiempo](#midiendo-el-tiempo)  
 
 🚧 TODO 🚧  
 
