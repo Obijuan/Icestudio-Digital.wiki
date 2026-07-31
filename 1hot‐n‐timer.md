@@ -15,6 +15,10 @@
 * [Mediciones con el analizador lógico](#mediciones-con-el-analizador-l%C3%B3gico)  
 * [Limitaciones en el tiempo medido](#limitaciones-en-el-tiempo-medido)  
 * [Recursos](#recursos)  
+* [Conceptos nuevos](#conceptos-nuevos) 
+* [Enlaces](#enlaces)  
+* [Autor](#autor)  
+* [Licencia](#licencia)  
 
 🚧 TODO 🚧  
 
