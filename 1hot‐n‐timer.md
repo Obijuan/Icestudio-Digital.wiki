@@ -114,12 +114,12 @@ Este tiempo es similar al del circuito [unary-n-timer](https://github.com/Obijua
 
 🚧 TODO 🚧  
 
-En cada celda lógica hay un biestable D. Por tanto para implementar un temporizador unario de N biestables necesitamos al menos **N celdas lógicas**. Debido a la inclusión de la constante `1`, necesitamos un bloque adicional, porque lo que, de manera general (y aproximada) el número celdas lógicas utilizadas por un temporizador unario de N marcas es de **N+1**
+En cada celda lógica hay un biestable D. Por tanto para implementar un temporizador 1hot de N biestables necesitamos al menos **N celdas lógicas**. Debido a la inclusión de la constante `0`, necesitamos un bloque adicional, porque lo que, de manera general (y aproximada) el número celdas lógicas utilizadas por un temporizador unario de N marcas es de **N+2**
 
 | Recurso  | Cantidad | Máximo | Descripcioin |
 |----------|----------|--------|--------------|
-|  LC      |  N+1     |  7680  | Celdas lógicas |
-|  IO      |  N+1     |  256   | Bloques de E/S |
+|  LC      |  N+2     |  7680  | Celdas lógicas |
+|  IO      |  2       |  256   | Bloques de E/S |
 
 # Conceptos nuevos
 
