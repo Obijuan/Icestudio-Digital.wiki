@@ -51,11 +51,9 @@ El estado del circuito es el mismo que el de [Circuito 1hot-n](https://github.co
 
 # Diagrama de estados
 
-🚧 TODO 🚧  
+El diagrama de estados es el miso que el de [Circuito 1hot-n](https://github.com/Obijuan/Icestudio-Digital/wiki/1hot%E2%80%90n)
 
-El diagrama de estados es el miso que el de [unary-n](https://github.com/Obijuan/Icestudio-Digital/wiki/unary%E2%80%90n)
-
-![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/unary-n-timer/diagrama-estados.svg)  
+![](https://github.com/Obijuan/Icestudio-Digital/blob/main/Fichas/1hot-n-timer/diagrama-estados.svg)  
 
 # Cronograma
 
