@@ -9,6 +9,7 @@
 * [Implementaciones equivalentes](#implementaciones-equivalentes)  
 * [Evolución del estado](#evoluci%C3%B3n-del-estado)  
 * [Diagrama de estados](#diagrama-de-estados)  
+* [Cronograma](#cronograma)  
 
 🚧 TODO 🚧  
 
