@@ -11,6 +11,7 @@
 * [Diagrama de estados](#diagrama-de-estados)  
 * [Cronograma](#cronograma)  
 * [Midiendo el tiempo](#midiendo-el-tiempo)  
+* [Caso de estudio: Temporizador 1-hot de 13 biestables](#caso-de-estudio-temporizador-1-hot-de-13-biestables)  
 
 🚧 TODO 🚧  
 
