@@ -1,4 +1,3 @@
-- [ ] 1hot-mod2. Señal reset por feedback
 - [ ] 1hot-mod3
 - [ ] 1hot-mod4
 - [ ] 1hot-modn
