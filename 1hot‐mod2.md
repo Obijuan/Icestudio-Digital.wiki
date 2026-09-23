@@ -7,4 +7,6 @@
 🚧 TODO 🚧
 
 * Señal reset por feedback
+* Contador one-hot modulo 2
+
 
