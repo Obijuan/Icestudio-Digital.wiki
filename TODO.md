@@ -4,6 +4,17 @@
 - [ ] 1hot-prescaler1:2
 - [ ] 1hot-prescaler1:3
 - [ ] 1hot-prescaler1:n
+- [ ] Contador 1 hot que se queda en su valor maximo (no contiene valores invalidos). Realimentación mediante OR
+- [ ] Biestable SFF: Una vez activado permanece así para siempre...
+- [ ] Introduccion al DEMUX! Lo necesitamos para las bifurcaciones
+- [ ] Encender un led u otro en funcion de un switch. Mediante bifurcaciones tomamos decisiones
+- [ ] Autómata mínimo: Pasar de un estado inicial a uno final al activarse una señal. Primer elemento que ESPERA!!
+- [ ] Antirrebotes de dos pulsadores: Automata que pasa de 1 a 2, y luego de 2 a 1, con dos botones diferentes. Velocidada humana!
+- [ ] Problema de la inicializacion de biestables: Vuelta al estado inicial... necesitamos MUX
+- [ ] MUX!
+- [ ] Biestable del sistema con entrada de reset!
+- [ ] Multiplexores en cascada... prioridad
+- [ ] Biestable D
 - [ ] Principio de tx serie, rx serie de 2 bits... Los dos bits '01' se transmiten al receptor. Información NO persistente... efírmera... (para volver a realizar la transmisión no nos vale con el reset que conocemos hasta ahora...) El que conocemos lleva a 00... pero ¿Cómo hacemos para llegar al `01`? Necesitamos un reset diferente.. que lleve al estado inicial de cada biestable
 - Introducción del multiplexor, para realizr el reset, en los siguientes circuitos
 - [ ] leds exclusivos: o uno u otro. ¿Cómo llamarlo? ¿Sirena? ¿Secuencia alternante manual de 2 leds?. Pulsador ->O1 -> not > O2
